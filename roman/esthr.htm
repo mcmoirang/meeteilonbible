@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Anouba Meeteilon Bible</title>
+
+<style>
+
+/* BODY */
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    padding-top:115px;
+    background:#ffffff;
+}
+
+/* TOP MENU BAR */
+.top-menu{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:#ffffff;
+    z-index:9999;
+    box-shadow:0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* MENU HEADER */
+.menu-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 12px 10px;
+    background:#ffffff;}
+}
+
+/* TITLE */
+.menu-title{
+    color:#0038b8;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* MENU BUTTON */
+.menu-toggle{
+    font-size:28px;
+    color:#0038b8;
+    cursor:pointer;
+    user-select:none;
+    display:none;
+}
+
+/* TOP LINKS */
+.menu-links{
+    text-align:center;
+    padding:8px 0;
+}
+
+.menu-links a{
+    color:#0038b8;
+    text-decoration:none;
+    padding:8px 12px;
+    display:inline-block;
+    font-size:15px;
+}
+
+.menu-links a:hover{
+    background:#f0f0f0;
+    border-radius:5px;
+}
+
+/* BIBLE MENU */
+.bible-menu{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:5px;
+    padding:8px;
+    background:#ffffff;
+    border-top:1px solid #ddd;
+}
+
+/* THREE COLUMNS */
+.nav-col{
+    flex:1;
+}
+
+/* DROPDOWN */
+.nav-col select{
+    width:100%;
+    padding:8px;
+    font-size:14px;
+    border-radius:5px;
+    border:1px solid #999;
+    box-sizing:border-box;
+    background:#ffffff;
+}
+
+/* CONTENT */
+.content{
+    padding:15px;
+}
+
+/* MOBILE */
+@media screen and (max-width:700px){
+
+    /* SHOW HAMBURGER */
+    .menu-toggle{
+        display:block;
+    }
+
+    /* HIDE MENU */
+    .menu-body{
+        display:none;
+    }
+
+    /* SHOW MENU WHEN ACTIVE */
+    .menu-body.active{
+        display:block;
+    }
+
+    /* KEEP 3 COLUMNS */
+    .bible-menu{
+        flex-direction:row;
+    }
+
+    .nav-col select{
+        font-size:12px;
+        padding:6px;
+    }
+
+    .menu-links a{
+        display:block;
+        border-top:1px solid #eee;
+    }
+}
+
+.auto-style1 {
+	color: #0038b8;
+	font-size: 20px;
+	font-weight: bold;
+	text-align: center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- FIXED TOP MENU -->
+<div class="top-menu">
+
+    <!-- HEADER -->
+    <div class="menu-header">
+
+        <div class="auto-style1">
+            Anouba Meeteilon Bible
+        </div>
+
+        <!-- MENU BUTTON -->
+        <div class="menu-toggle" onclick="toggleMenu()">
+            &#9776;
+        </div>
+
+    </div>
+
+    <!-- AUTO SHOW/HIDE MENU -->
+    <div class="menu-body" id="menuBody">
+
+
+        <!-- THREE COLUMN DROPDOWN -->
+        <div class="bible-menu">
+
+
+            <!-- BOOK -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+                
+                    <option value="">Select</option>
+                    
+            <option value="../index.html">Home</option>
+            <option value="../contentr.html">Roman</option>
+            <option value="../contentb.html">Bengali</option>
+            <option value="../contentm.html">Meetei</option>
+            <option value="../biblestudy.html">Bible Study</option>            
+            
+                </select>
+
+            </div>
+            
+
+            <!-- BOOK -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+
+                    <option value="">Book</option>
+
+            <option value="genr-content.htm">Meihou</option>
+            <option value="exor-content.htm">Khong</option>
+            <option value="levir-content.htm">Lichat</option>
+            <option value="numr-content.htm">Shing</option>
+            <option value="deutr-content.htm">2 W&#257;</option>
+            <option value="joshr-content.htm">Josh</option>
+            <option value="judgr-content.htm">W&#257;yel</option>
+            <option value="ruthr-content.htm">Ruth</option>
+            <option value="1samr-content.htm">1 Sam</option>
+            <option value="2samr-content.htm">2 Sam</option>
+            <option value="1kingr-content.htm">1 Ning</option>
+            <option value="2kingr-content.htm">2 Ning</option>
+            <option value="1chror-content.htm">1 Mee</option>
+            <option value="2chror-content.htm">2 Mee</option>
+            <option value="ezrar-content.htm">Ezra</option>
+            <option value="nehr-content.htm">Neh</option>
+            <option value="esthr-content.htm">Esth</option>
+            <option value="jobr-content.htm">Job</option>
+            <option value="psalmsr-content.htm">Eshei</option>
+            <option value="proverbsr-content.htm">P&#257;o</option>
+            <option value="ecclr-content.htm">P&#257;o Shan</option>
+            <option value="songr-content.htm">Solomon</option>
+            <option value="isar-content.htm">Isaiah</option>
+            <option value="jerr-content.htm">Jer</option>
+            <option value="lamr-content.htm">Teng</option>
+            <option value="ezer-content.htm">Ezek</option>
+            <option value="danr-content.htm">Dan</option>
+            <option value="hosr-content.htm">Hosea</option>
+            <option value="joelr-content.htm">Joel</option>
+            <option value="amosr-content.htm">Amos</option>
+            <option value="obar-content.htm">Oba</option>
+            <option value="jonar-content.htm">Jonah</option>
+            <option value="micr-content.htm">Mic</option>
+            <option value="nahr-content.htm">Nah</option>
+            <option value="habr-content.htm">Hab</option>
+            <option value="zepr-content.htm">Zeph</option>
+            <option value="hagr-content.htm">Hag</option>
+            <option value="zecr-content.htm">Zech</option>
+            <option value="malr-content.htm">Mal</option>
+            <option value="matr-content.html">Mat</option>
+            <option value="mkr-content.html">Mark</option>
+            <option value="lkr-content.html">Luke</option>
+            <option value="jnr-content.html">John</option>
+            <option value="actr-content.html">P&#257;khon</option>
+            <option value="romr-content.html">Rom</option>
+            <option value="1corr-content.html">1 Cor</option>
+            <option value="2corr-content.html">2 Cor</option>
+            <option value="galr-content.html">Gal</option>
+            <option value="ephr-content.html">Eph</option>
+            <option value="philr-content.html">Phil</option>
+            <option value="colr-content.html">Colo</option>
+            <option value="1thesr-content.html">1 Thes</option>
+            <option value="2thesr-content.html">2 Thes</option>
+            <option value="1timr-content.html">1 Tim</option>
+            <option value="2timr-content.html">2 Tim</option>
+            <option value="titr-content.html">Titus</option>
+            <option value="philer-content.htm">Phile</option>
+            <option value="hebr-content.html">Heb</option>
+            <option value="jamr-content.html">Jam</option>
+            <option value="1petr-content.html">1 Pet</option>
+            <option value="2petr-content.html">2 Pet</option>
+            <option value="1jnr-content.html">1 Jn</option>
+            <option value="2jnr-content.htm">2 Jn</option>
+            <option value="3jnr-content.htm">3 Jn</option>
+            <option value="judr-content.htm">Jud</option>
+            <option value="revr-content.html">Phong</option>
+
+                </select>
+
+            </div>
+
+            <!-- CHAPTER -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+
+                    <option value="">Chapter</option>
+
+                    <option value="esthr.htm#EsthR1">1</option>
+                    <option value="esthr.htm#EsthR2">2</option>
+                    <option value="esthr.htm#EsthR3">3</option>
+                    <option value="esthr.htm#EsthR4">4</option>
+                    <option value="esthr.htm#EsthR5">5</option>
+                    <option value="esthr.htm#EsthR6">6</option>
+                    <option value="esthr.htm#EsthR7">7</option>
+                    <option value="esthr.htm#EsthR8">8</option>
+                    <option value="esthr.htm#EsthR9">9</option>
+                    <option value="esthr.htm#EsthR10">10</option>
+                </select>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* MENU SHOW / HIDE */
+function toggleMenu(){
+
+    var menu = document.getElementById("menuBody");
+
+    menu.classList.toggle("active");
+}
+
+/* AUTO HIDE ON TOUCH / SCROLL */
+let lastScrollTop = 0;
+
+window.addEventListener("scroll", function(){
+
+    let menuBar = document.querySelector(".top-menu");
+    let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+    if(scrollTop > lastScrollTop){
+
+        /* HIDE MENU */
+        menuBar.style.top = "-130px";
+
+    } else {
+
+        /* SHOW MENU */
+        menuBar.style.top = "0";
+    }
+
+    lastScrollTop = scrollTop;
+});
+
+</script>
+
+</body>
+</html>
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--p.MSONORMAL
+	{font-size:16.0sp;}
+li.MSONORMAL
+	{font-size:16.0sp;}
+div.MSONORMAL
+	{font-size:16.0sp;}
+
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Roboto Condensed Light";
+	panose-1:2 0 0 0 0 0 0 0 0 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:105%;
+	font-size:12.0pt;
+	font-family:"Roboto Condensed Light";}
+h1
+	{mso-style-link:"Heading 1 Char";
+	margin-top:.25in;
+	margin-right:0in;
+	margin-bottom:4.0pt;
+	margin-left:0in;
+	text-align:center;
+	line-height:105%;
+	page-break-after:avoid;
+	font-size:21.0pt;
+	font-family:"Roboto Condensed Light";
+	font-weight:normal;}
+h2
+	{mso-style-link:"Heading 2 Char";
+	margin-top:8.0pt;
+	margin-right:.25in;
+	margin-bottom:0in;
+	margin-left:.25in;
+	line-height:16.5pt;
+	page-break-after:avoid;
+	font-size:15.0pt;
+	font-family:"Roboto Condensed Light";
+	color:#002060;
+	font-weight:normal;}
+span.Heading1Char
+	{mso-style-name:"Heading 1 Char";
+	mso-style-link:"Heading 1";
+	font-family:"Times New Roman",serif;}
+span.Heading2Char
+	{mso-style-name:"Heading 2 Char";
+	mso-style-link:"Heading 2";
+	color:#002060;}
+.MsoChpDefault
+	{font-size:10.0pt;
+	font-family:"Roboto Condensed Light";}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:.5in .5in .4in .5in;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-IN style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<h1 style='margin-top:.25in;margin-right:.25in;margin-bottom:4.0pt;margin-left:
+.25in'><a name=EsthR></a><a name="_Hlk210125208"></a><span lang=EN-GB>Esther</span></h1>
+
+<h2><span lang=EN-US>Leima Vashti bu Pham Louthokpa</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=EsthR1><span lang=EN-GB
+style='font-size:22.0pt'>1</span></a><span lang=EN-GB>&nbsp;<a name=EsthR1v1><sup>1</sup></a><sup>&nbsp;</sup>Masi
+India tagi Cush ph&#257;oba leib&#257;k 127 gi mapu oina p&#257;llamba Xerxes
+ki matamda thokkhiba thoudokshingni:&nbsp;<a name=EsthR1v2><sup>2</sup></a>&nbsp;Matam
+aduda Ningthou Xerxes na Susa gi sana konungdagi p&#257;llammi;&nbsp;<a
+name=EsthR1v3><sup>3</sup></a>&nbsp;aduga mah&#257;kna p&#257;nba ahumshuba
+chahida mah&#257;kna mah&#257;kki phamn&#257;ibashing amasung
+phamn&#257;ibashinggi ch&#257;klen ama shillammi. Persia amasung Media gi
+l&#257;nmee luchingbashing, ningthouj&#257;shing amasung leib&#257;kki
+phamn&#257;ibashing y&#257;orammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR1v4><sup><span
+lang=EN-GB>4</span></sup></a><span lang=EN-GB>&nbsp;Numit 180 chupna
+mah&#257;kna mah&#257;kki ningthou leib&#257;kki mashing y&#257;mlaba lan-thum
+amasung p&#257;nggal amasung mah&#257;kki chinglemlaba matik magul
+utlammi.&nbsp;<a name=EsthR1v5><sup>5</sup></a>&nbsp;Numitshing asi loiraba
+matungda ningthouna ningthougi konung</span>gi<span lang=EN-GB> leikol</span>da<span
+lang=EN-GB> Susa gi konungda leiriba apikpa amasung achouba meeshinggidamak
+numit taretni chupna ch&#257;klen kh&#257;nglammi.&nbsp;<a name=EsthR1v6><sup>6</sup></a>&nbsp;Leikol
+aduda angouba amasung higok machugi an&#257;nba mem&#257;nba phi angouba
+mem&#257;nba thourina punduna lupa mayekna sh&#257;ba kh&#257;men machugi
+kochina an&#257;nba nungna sh&#257;ba yumbida punduna thamlammi.&nbsp;Mamal
+y&#257;mlaba an&#257;nba angouba, ang&#257;ngba amasung ashangba nungna
+sh&#257;ba leim&#257;i mathakta sana amasung lup&#257;na sh&#257;ba phampham
+leirammi.&nbsp;<a name=EsthR1v7><sup>7</sup></a>&nbsp;Drakha mahi san&#257;gi
+tenggotta pirammi, tenggot adu amana amadagi tong&#257;llammi, amasung
+ningthoushingna drakha mahi mar&#257;ng k&#257;ina leirammi.&nbsp;<a
+name=EsthR1v8><sup>8</sup></a>&nbsp;Ningthougi y&#257;thang matung inna
+meethunglen khudingmak mas&#257;gi ap&#257;mba ma’ongda thaklammi, maramdi
+ningthouna mah&#257;kki man&#257;ishingda meeshing aduna thakningba drakha mahi
+thakpa y&#257;naba y&#257;thang pirammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR1v9><sup><span
+lang=EN-GB>9</span></sup></a><span lang=EN-GB>&nbsp;Leima Vashti na Ningthou
+Xerxes ki ningthougi konungda leiriba nupishinggidamak ch&#257;klen amasu
+thour&#257;ng tourammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR1v10><sup><span
+lang=EN-GB>10</span></sup></a><span lang=EN-GB>&nbsp;Taretnishuba numitta,
+ningthou Xerxes yu y&#257;mna thaktuna ng&#257;oringei matamda, mah&#257;kna
+mah&#257;kki thougal touriba masa onba nipa taret-Mehuman, Biztha, Harbona,
+Bigtha, Abagtha, Zethar amasung Carcas ta y&#257;thang pirammi-<a
+name=EsthR1v11><sup>11</sup></a>&nbsp;mah&#257;kki m&#257;ngda Leima Vashti bu
+ningthougi luhup uptuna mah&#257;kki phajaraba adu meey&#257;m amasung
+phamn&#257;ibashingda utnaba puraknaba y&#257;thang pirammi maramdi mah&#257;k
+yengbada mashak y&#257;mna phajarammi.&nbsp;<a name=EsthR1v12><sup>12</sup></a>&nbsp;Adubu
+man&#257;ishingna ningthougi y&#257;thang adu piruba matamda Leima Vashti
+l&#257;k’u h&#257;iba y&#257;ramde. Adudagi ningthou mei houna sh&#257;orammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR1v13><sup><span
+lang=EN-GB>13</span></sup></a><span lang=EN-GB>&nbsp;Ningthouna
+w&#257;yen-k&#257;nglon amasung achum-ar&#257;n’gi maramda akhang-aheishingda
+T&#257;nabagi chatnabi leiba maramna taknaba, mah&#257;kna matam mashak
+khangba, loushing leiba meeshing,&nbsp;<a name=EsthR1v14><sup>14</sup></a>&nbsp;amasung
+ningthouga y&#257;mna naknaba ningthou leib&#257;kta khw&#257;idagi w&#257;ngba
+pham p&#257;iba Persia amasung Media gi phamn&#257;iba-Carshena, Shethar,
+Admatha, Tarshish, Meres, Marsena amasung Memucan makhoi taretka
+t&#257;nnarammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR1v15><sup><span
+lang=EN-GB>15</span></sup></a><span lang=EN-GB>&nbsp;“W&#257;yen-k&#257;nglon’gi
+matung inna Leima Vashti da kari t&#257;bage?” mah&#257;kna hanglammi.
+“Mah&#257;k ningthou Xerxes ki y&#257;thang ng&#257;ktana masha onba
+nip&#257;shinggi man&#257;kta chatkhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR1v16><sup><span
+lang=EN-GB>16</span></sup></a><span lang=EN-GB>&nbsp;Adudagi Memucan na
+ningthou amasung athoiba phamn&#257;ibashinggi m&#257;ngda p&#257;okhum
+pirakkhi, “Leima Vashti na ningthougi m&#257;yokta ar&#257;nba touba khakta
+natte adubu phamn&#257;ibashing amasung ningthou Xerxes ki leib&#257;k apumbada
+leiriba meeshinggi m&#257;yokta toubani.&nbsp;<a name=EsthR1v17><sup>17</sup></a>&nbsp;Maramdi
+Leimana toukhiba ma’ong adu nupi khudingmakna khanglagani, maram aduna makhoina
+makhoigi mapuroibashingbu ushittana h&#257;igani, ‘Ningthou Xerxes na Leima
+Vashti bu mah&#257;kki m&#257;ngda puraknaba y&#257;thang pikhi, adubu
+mah&#257;k l&#257;k’u h&#257;iba y&#257;khide.&nbsp;<a name=EsthR1v18><sup>18</sup></a>&nbsp;Ngasi
+numit asida Leimana toukhiba lamchat sh&#257;jat adugi maramda t&#257;ba Persia
+amasung Media gi nupishingna ningthougi phamn&#257;ibashingda masiga chap
+m&#257;nnana p&#257;okhum pigani.&nbsp;Ik&#257;i khumnadaba amasung h&#257;iba
+indaba y&#257;mna leigani.</span><a name=EsthR1v19></a></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><sup><span lang=EN-GB>19</span></sup><span
+lang=EN-GB>&nbsp;Maram aduna, karigumba ningthouna y&#257;birabadi,
+mah&#257;kna ningthouna mah&#257;kki y&#257;thang ama pibisanu amasung madu
+louthokpa y&#257;dana Persia amasung Media gi w&#257;yen-k&#257;nglonda iduna
+leisanu, madudi Vashti ningthou Xerxes ki m&#257;ngda amuk hanna changba
+y&#257;roi. Aduga Ningthouna mah&#257;kki mapham mahut shinnaba mangondagi
+hennaba phaba amada pisanu.&nbsp;<a name=EsthR1v20><sup>20</sup></a>&nbsp;Adudagi
+ningthougi yawa adu mah&#257;kki leib&#257;k shinba thungna l&#257;othokpa
+matamda, th&#257;k nemba amasung th&#257;k w&#257;ngba nupi khudingmakna
+makhoigi mapuroibashingbu ik&#257;i khumnagani.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR1v21><sup><span
+lang=EN-GB>21</span></sup></a><span lang=EN-GB>&nbsp;Ningthou amasung
+mah&#257;kki shakn&#257;irabashingna p&#257;ot&#257;k asi y&#257;mna phare
+khallammi, maram aduna Memucan na h&#257;ibagi matung inna ningthouna
+tourammi.&nbsp;<a name=EsthR1v22><sup>22</sup></a>&nbsp;Mah&#257;kna ningthou
+leib&#257;kki mapham khudingda, leib&#257;k khudinggi lon mayekta amasung
+khunja amasung makhoigi londa nipa oibashing makhoigi imunggi makok thongba
+oigadabani h&#257;ina l&#257;othoknaba th&#257;rammi.</span></p>
+
+<h2><a name=EsthR2><span lang=EN-US>Esther bu Leima Oihanba</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>2</span><span
+lang=EN-GB>&nbsp;<a name=EsthR2v1><sup>1</sup></a><sup>&nbsp;</sup>Ningthou
+Xerxes na sh&#257;oba nemtharaba matungda mah&#257;kna Vashti amasung
+mah&#257;kna toukhiba thabakshing amasung mah&#257;kki maramda ningthouna
+loukhiba w&#257;repshing ningshinglammi.&nbsp;<a name=EsthR2v2><sup>2</sup></a>&nbsp;Adudagi
+ningthougi lan&#257;i loinabashing aduna asumna h&#257;irammi, “Ningthougidamak
+phajaraba naha oiriba leish&#257;bishing thina shinbiyu.&nbsp;<a name=EsthR2v3><sup>3</sup></a>&nbsp;Ningthouna
+mah&#257;kki leib&#257;kki lam khudingda phamn&#257;ibashing thambiyu, makhoina
+mashak matou phajarabi leish&#257;bi nupishingbu Susa gi konungda leiba
+nupishinggi leiphamda purak’hallu. Nupishingbu yengshilliba ningthougi masha
+onba nipa Hegai gi makh&#257;da thambiyu; aduga makhoibu mashak-matou phajanaba
+keibisanu.&nbsp;<a name=EsthR2v4><sup>4</sup></a>&nbsp;Adudagi ningthoubu
+p&#257;mjaba nupi macha adu Vashti gi mahutta leima oihansanu.&quot;
+P&#257;ot&#257;k asi ningthouna p&#257;mlammi, amasung mah&#257;k madugi matung
+inna tourammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR2v5><sup><span
+lang=EN-GB>5</span></sup></a><span lang=EN-GB>&nbsp;Susa gi konungda Benjamin
+gi sal&#257;i Jew macha, Kish ki mach&#257;nipa, Shimei gi mach&#257;nipa, Jair
+gi mach&#257;nipa, maming Mordecai kouba ama leirammi,&nbsp;<a name=EsthR2v6><sup>6</sup></a>&nbsp;mah&#257;k
+Judah gi ningthou Jehoiachin ga loinana loi oina Babylon gi ningthou
+Nebuchadnezzar na Jerusalem dagi pukhibashinggi marakta y&#257;orammi.&nbsp;<a
+name=EsthR2v7><sup>7</sup></a>&nbsp;Mordecai gi machan thokpa Hadashah kouba
+nupi ama leirammi, maramdi mah&#257;kpu yoknaba mah&#257;kki mapa nattraga mama
+leiramde.&nbsp;Esther h&#257;ina khangnaba nupi macha asi mashak-matou
+y&#257;mna phajarammi, mah&#257;kki mapa amasung mama shikhraba matungda
+Mordecai na mah&#257;kpu mas&#257;makki mach&#257;nupi oina yoklammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR2v8><sup><span
+lang=EN-GB>8</span></sup></a><span lang=EN-GB>&nbsp;Ningthougi y&#257;thang
+amasung y&#257;wa l&#257;othoklaba matungda nupi macha may&#257;m ama Susa gi
+konungda puduna Hegai gi makh&#257;da thamlammi.&nbsp;Esther bu ningthougi
+konungda puduna nupishinggi leipham p&#257;nnariba Hegai gi makhutta shinnarammi.&nbsp;<a
+name=EsthR2v9><sup>9</sup></a>&nbsp;Mah&#257;kna nupi macha asida y&#257;mna
+luna tourammi aduga mah&#257;kki meenungshi phanglammi. Khudakta mah&#257;kna
+mah&#257;kki mashak-matou phajanaba shem-sh&#257;rammi amasung akhannaba
+chinj&#257;k pijarammi. Mah&#257;kna nupi macha asi yengshinnaba ningthougi
+konungdagi man&#257;i nupi taretta thabak shinnarammi amasung mah&#257;k
+amasung mah&#257;kpu yengshilliba man&#257;i nupishing adu nupi leipham adugi
+khw&#257;idagi phaba maphamda leihallammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR2v10><sup><span
+lang=EN-GB>10</span></sup></a><span lang=EN-GB>&nbsp;Esther na mah&#257;k kari
+leib&#257;ktagi l&#257;kpano amasung hourakphamgi maramda h&#257;idoklamde,
+maramdi Mordecai na mangonda h&#257;idoktanaba h&#257;irakkhi.&nbsp;<a
+name=EsthR2v11><sup>11</sup></a>&nbsp;Mah&#257;kna numit khuding Esther matou
+karamna leiribano amasung mangonda kari thokli h&#257;ibadu khangnaba
+nupishinggi leipham man&#257;kta handok-hanjin chatlammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR2v12><sup><span
+lang=EN-GB>12</span></sup></a><span lang=EN-GB>&nbsp;Nupi macha amana ningthou
+Xerxes ki man&#257;kta changdringei mam&#257;ngda, nupi mach&#257;shing
+mashak-matou phajanaba tha tar&#257;nithoi changna shem-sh&#257;gadabani, tha
+taruk myrr th&#257;o teiduna tha taruk manam nungshiba th&#257;o amasung
+ake-amougi potshing shijinnaduna thour&#257;ng tougadabani.&nbsp;<a
+name=EsthR2v13><sup>13</sup></a>&nbsp;Matou asumna mah&#257;kna ningthougi
+man&#257;kta changgadabani: Mah&#257;kna p&#257;mba pot khudingmak nupishinggi
+leiphamdagi ningthougi konung ph&#257;oba mangonda pirammi.&nbsp;<a
+name=EsthR2v14><sup>14</sup></a>&nbsp;Numid&#257;ngw&#257;iramda mah&#257;k
+mapham aduda chatlammi aduga ayukta atoppa mapham nupishinggi leipham
+p&#257;nnariba, man&#257;i nupishingbu yengshilliba ningthougi masha onba nipa
+Shaashgaz gi man&#257;kta hallak’i. Ningthouna mah&#257;kpu y&#257;mna
+nungshina maming panduna kouraktriba ph&#257;oba mah&#257;k ningthougi
+man&#257;ktagi hallakloi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR2v15><sup><span
+lang=EN-GB>15</span></sup></a><span lang=EN-GB>&nbsp;Esther na (Mordecai na
+yokpa nupi macha, mah&#257;kki makhura Abihail gi mach&#257;nupi) ningthougi
+man&#257;kta chatnaba matam youraklabada, mah&#257;kna nupishinggi leipham
+p&#257;nnariba ningthougi masha onba nipa Hegai na h&#257;ikhiba adu nattana
+atei karisu hanglakkhide. Aduga Esther mah&#257;kpu uba mee khudingdagi
+thouj&#257;l phanglammi.&nbsp;<a name=EsthR2v16><sup>16</sup></a>&nbsp;Ningthou
+Xerxes na p&#257;nba taretshuba chahigi tar&#257;nishuba Tebeth ki th&#257;da,
+mah&#257;kpu ningthougi konung manungda ningthougi man&#257;kta konungda
+purammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR2v17><sup><span
+lang=EN-GB>17</span></sup></a><span lang=EN-GB>&nbsp;Ningthouna atoppa
+nupishingdagi Esther da henna khoid&#257;ba hellammi, amasung mah&#257;kna
+atoppa nupimach&#257;shingdagi ningthougi meenungshi amasung y&#257;biba
+phanglammi. Asumna ningthouna mah&#257;kki makokta luhup uppirammi aduga Vashti
+gi mahutta mah&#257;kpu leima oihankhi.&nbsp;<a name=EsthR2v18><sup>1</sup></a><sup>8&nbsp;</sup>Aduga
+ningthouna </span>Esther gi Ch<span lang=EN-GB>&#257;</span>klen oina ach<span
+lang=EN-GB>ouba ch&#257;klen </span>ama shemduna mah<span lang=EN-GB>&#257;</span>kki<span
+lang=EN-GB> phamn&#257;ibashing amasung loishanggi thoumeeshing</span>bu kour<span
+lang=EN-GB>ammi. Mah&#257;kna mah&#257;kki leib&#257;k apumbada nongma thabak
+lepnaba l&#257;othokkhi amasung ningthougi lan-thumdagi khudolshing </span>mar<span
+lang=EN-GB>&#257;</span>ng k<span lang=EN-GB>&#257;</span>ina <span lang=EN-GB>yenthoklammi.</span></p>
+
+<h2><span lang=EN-US>Sh&#257;rou Shillamba Mordecai na Khangba</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR2v19><sup><span
+lang=EN-GB>19</span></sup></a><span lang=EN-GB>&nbsp;Nupimacha
+leish&#257;bishingna anishuba oina punna l&#257;kpa matamda, Mordecai na
+ningthougi konthongda phamduna leirammi.&nbsp;<a name=EsthR2v20><sup>20</sup></a>&nbsp;Adubu
+Esther na Mordecai na h&#257;irakkhiba adugi matung inna mah&#257;kki
+hourakpham amasung poknaphamgi maramda lottuna thamlammi, maramdi mah&#257;kna
+mah&#257;kpu yokpa matamda toukhiba adugumna mah&#257;kna lottuna thamlammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR2v21><sup><span
+lang=EN-GB>21</span></sup></a><span lang=EN-GB>&nbsp;Mordecai na ningthougi
+konthongda phamduna leiringei matamda, thong changphamda ng&#257;k-shenduna
+leiriba ningthougi angam-athou ani-Bigthana amasung Teresh na y&#257;mna
+sh&#257;orammi aduga ningthou Xerxes pu h&#257;tnaba sh&#257;rou shillammi.&nbsp;<a
+name=EsthR2v22><sup>22</sup></a>&nbsp;Adubu Mordecai na sh&#257;rou adugi
+mat&#257;ngda khangladuna Leima Esther da h&#257;irammi, madu mah&#257;kna
+ningthouda amuk p&#257;o thamduna Mordecai gi maphamda th&#257;gatpa
+phongdokkhi.&nbsp;<a name=EsthR2v23><sup>2</sup></a><sup>3&nbsp;</sup>Aduga
+p&#257;o adu thijilluba matungda chummi h&#257;iba khanglaba matungda
+angam-athou anidu meeh&#257;tphamda thourina punduna y&#257;nduna h&#257;tkhi.
+Masi pumnamak asi ningthougi m&#257;ngda cheith&#257;rol kumb&#257;bagi
+l&#257;irikta iduna lei.</span></p>
+
+<h2><span lang=EN-US>Haman na Jew Mach&#257;shing Mutthatnaba Sh&#257;rou
+Shinba</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=EsthR3><span lang=EN-GB
+style='font-size:22.0pt'>3</span></a><span lang=EN-GB>&nbsp;<a name=EsthR3v1><sup>1</sup></a><sup>&nbsp;</sup>Thoudokshing
+asigi matungda Ningthou Xerxes na Agag macha Hammedatha ki mach&#257;nipa Haman
+bu shakn&#257;iraba may&#257;mdagi ik&#257;i khumnaraba pham amada
+phamhallammi.&nbsp;<a name=EsthR3v2><sup>2</sup></a>&nbsp;Ningthougi
+phamn&#257;ibashingna konthongda Haman bu khurumduna ik&#257;ikhumnaba utlammi,
+maramdi ningthouna masi mangonda tounaba y&#257;thang pirammi. Adubu Mordecai
+na khurumlamde nattraga mah&#257;kpu ik&#257;i khumnaramde.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR3v3><sup><span
+lang=EN-GB>3</span></sup></a><span lang=EN-GB>&nbsp;Adudagi ningthougi
+konthongda leiba ningthougi angam-thoumeeshingna Mordecai da hanglammi, “Nangna
+karigi ningthougi y&#257;thang ng&#257;ktribano?”&nbsp;<a name=EsthR3v4><sup>4</sup></a>&nbsp;Numit
+khudinggi makhoina mangonda h&#257;irammi adubu mah&#257;kna madu illamde.
+Maram aduna makhoina Haman da Mordecai gi lamchat asi yengduna leiba t&#257;bra
+h&#257;irammi, maramdi mah&#257;kna makhoida mah&#257;k Jew ni h&#257;ina
+tamlammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR3v5><sup><span
+lang=EN-GB>5</span></sup></a><span lang=EN-GB>&nbsp;Mordecai na mangonda
+khurumde nattraga ik&#257;i khumnadaba ubada Haman y&#257;mna
+sh&#257;orammi.&nbsp;<a name=EsthR3v6><sup>6</sup></a>&nbsp;Adum oinamak
+Mordecai gi meeshing kan&#257;no khanglaba matungda mah&#257;kna Mordecai
+khakta h&#257;tnaba w&#257;khal khallammi. Madugi mahutta Haman na Xerxes ki
+ningthou leib&#257;kta leiriba Mordecai gi khunja, Jews mach&#257;shingbu
+mutthatnaba lambi ama thirammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR3v7><sup><span
+lang=EN-GB>7</span></sup></a><span lang=EN-GB>&nbsp;Ningthou Xerxes na
+p&#257;nba chahi tar&#257;nithoishuba chahigi, ah&#257;nba tha, Nisan
+th&#257;da, makhoina numit ama amasung tha ama khandoknaba Haman gi m&#257;ngda
+shel k&#257;plammi. Aduga shel adu tar&#257;nithoi shungba tha, Adar th&#257;da
+t&#257;rammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR3v8><sup><span
+lang=EN-GB>8</span></sup></a><span lang=EN-GB>&nbsp;Adudagi Haman na Ningthou
+Xerxes ta h&#257;irammi, “Nah&#257;kki ningthou leib&#257;kki leib&#257;k
+khudingda leiriba phurupshinggi marakta phurup ama y&#257;ori, makhoigi
+chatnabishing adu atoppa phurupshingdagi tong&#257;lli amasung ningthougi w&#257;yen-k&#257;nglonshing
+ng&#257;kte; makhoibu karisu thoush&#257;dana thamba h&#257;ibasi ningthougi
+aphaba oiroi.&nbsp;<a name=EsthR3v9><sup>9</sup></a>&nbsp;Karigumba ningthougi
+aningba oirabadi makhoibu mutthatnaba w&#257;rol ama th&#257;dokpiyu, aduga
+eina thabak asi p&#257;ngthoknaba meeshingda ningthougi lan thamphamdagi lupa
+mayek talent lishing tara th&#257;dagani.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR3v10><sup><span
+lang=EN-GB>10</span></sup></a><span lang=EN-GB>&nbsp;Asumna ningthouna
+mah&#257;kki khutta shiriba mah&#257;kki chum namnaba khudop adu louthoktuna
+Jews mach&#257;shinggi yeknaba Agag macha Hammedatha gi mach&#257;nipa Haman da
+pirammi.&nbsp;<a name=EsthR3v11><sup>11</sup></a>&nbsp;Ningthouna Haman da
+h&#257;irammi, “Shel adu thammu, amasung nangna p&#257;mba ma’ongda phurup
+aduda tou.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR3v12><sup><span
+lang=EN-GB>12</span></sup></a><span lang=EN-GB>&nbsp;Madugi matungda
+ah&#257;nba th&#257;gi tar&#257;humdoishuba numitta ningthougi che shubashing
+koukhatlammi. Haman na ningthougi leib&#257;k mapushingda, leing&#257;k
+mapushingda, tong&#257;n tong&#257;nba leib&#257;kshing amasung tong&#257;n
+tong&#257;nba phurupki phamn&#257;ibashing pikhiba y&#257;thang pumnamak
+makhoina leib&#257;k khudinggi mayek amasung phurupshing adugi maronda irammi.
+H&#257;iribashing asi Ningthou Xerxes, mas&#257;gi mingda irammi amasung
+mah&#257;k mas&#257;gi khudopna chum namlammi.&nbsp;<a name=EsthR3v13><sup>13</sup></a>&nbsp;Ningthougi
+leib&#257;k khudingda leiriba Jew macha – naha amasung ahal, nupi amasung
+ang&#257;ngshingbu, tar&#257;nithoishuba tha, Adar th&#257;gi
+tar&#257;nithoishuba numit aduda, mutthatnaba, h&#257;tnaba amasung
+m&#257;nghannaba amasung makhoigi mapot-machei munduna puraknaba y&#257;wa adu
+th&#257;rammi.&nbsp;<a name=EsthR3v14><sup>14</sup></a>&nbsp;Y&#257;wa adugi
+w&#257;rol adu namthoktuna leib&#257;k khudingda w&#257;yen-k&#257;nglon oina
+pirammi amasung leib&#257;k khudinggi meeshingda khanghan’gadabani aduga
+makhoina numit aduda p&#257;ngthoknaba shem-sh&#257;duna leigadabani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR3v15><sup><span
+lang=EN-GB>15</span></sup></a><span lang=EN-GB>&nbsp;Ningthougi y&#257;thang
+y&#257;mna thuna p&#257;ngthokpa y&#257;naba y&#257;wa adu Susa gi konungda
+th&#257;rakkhi. Ningthou amasung Haman na thaknaba phamduna leirammi adubu Susa
+gi achouba khullen kari tougani khangdaduna chamamnaduna leirammi.</span></p>
+
+<h2><a name=EsthR4><span lang=EN-US>Mordecai na Esther da Mateng P&#257;ngnaba
+Nonjaba</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>4</span><span
+lang=EN-GB>&nbsp;<a name=EsthR4v1><sup>1</sup></a><sup>&nbsp;</sup>Mordecai na
+may&#257;m asigi maramda khanglaba matungda mah&#257;kna mah&#257;kki shetliba
+maphi sheg&#257;iraduna, bora kh&#257;o shettuna ut teiduna achouba khullen
+aduda chatkhi aduga khonjel houna amasung pukning shokna tength&#257;duna
+kaplammi.&nbsp;<a name=EsthR4v2><sup>2</sup></a>&nbsp;Adubu mah&#257;kna
+ningthougi konthong ph&#257;oba chatlammi, maramdi bora kh&#257;o shetpa mee
+kana amattana mapham adu ph&#257;oba changba y&#257;ramde.&nbsp;<a
+name=EsthR4v3><sup>3</sup></a>&nbsp;Ningthougi y&#257;wa amasung y&#257;thang
+l&#257;kkhiba leib&#257;k khudingda Jews mach&#257;shinggi marakta chara
+henduna, kaptuna amasung tength&#257;duna kaplammi. Mee may&#257;m ama bora
+kh&#257;o shettuna amasung ut teiduna leirammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR4v4><sup><span
+lang=EN-GB>4</span></sup></a><span lang=EN-GB>&nbsp;Esther gi man&#257;i
+nupishing amasung masha onba nip&#257;shing l&#257;ktuna Mordecai gi maramda
+p&#257;o tamba matamda, mah&#257;k pukning shoklammi. Mah&#257;kna bora
+kh&#257;o shetliba adugi mahutta shetnaba maphi th&#257;rammi adubu mah&#257;kna
+madu shetlu h&#257;iba y&#257;ramde.&nbsp;<a name=EsthR4v5><sup>5</sup></a>&nbsp;Adudagi
+Esther na mah&#257;kpu thougal tounaba ningthougi masha onba nip&#257;shinggi
+maraktagi ama kouraduna Mordecai na thengnariba aw&#257;ba adu karino amasung
+karigino h&#257;iba khangnaba y&#257;thang pirammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR4v6><sup><span
+lang=EN-GB>6</span></sup></a><span lang=EN-GB>&nbsp;Asumna Hathach na
+ningthougi konthong mam&#257;ngda leiba achouba khullen’gi lamlongda Mordecai
+gi man&#257;kta chatlammi.&nbsp;<a name=EsthR4v7><sup>7</sup></a>&nbsp;Mordecai
+na mangonda thokkhiba thodokshing, Jews mach&#257;shingbu m&#257;nghannaba
+Haman na ningthougi lan’geidagi pigani h&#257;ina w&#257;shakkhiba shenpham
+y&#257;ona mangonda tamlammi.&nbsp;<a name=EsthR4v8><sup>8</sup></a>&nbsp;Mah&#257;kna
+Esther da utnaba amasung mangonda shandokna t&#257;knaba makhoibu
+m&#257;nghannaba y&#257;wa adugi namthokpa che ama mangonda pirammi, amasung
+mah&#257;kna mangonda ningthougi man&#257;kta chattuna ch&#257;nbiba utpinaba
+h&#257;irunaba h&#257;irammi.</span><a name=EsthR4v9></a></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><sup><span lang=EN-GB>9</span></sup><span
+lang=EN-GB>&nbsp;Hathach na hallaktuna Mordecai na h&#257;irakkhiba adu Esther
+da tamlammi.&nbsp;<a name=EsthR4v10><sup>10</sup></a>&nbsp;Adudagi mah&#257;kna
+Mordecai da h&#257;irunaba mangonda t&#257;klammi,&nbsp;<a name=EsthR4v11><sup>11</sup></a>&nbsp;“Ningthougi
+phamn&#257;ibashing amasung ningthou leib&#257;kshinggi meeshingna khang’i
+madudi nipa nattraga nupi amana ningthougi man&#257;kta kourakpa nattana
+ningthougi man&#257;kta l&#257;kpa t&#257;rabadi, ningthougi k&#257;nglon ama
+lei: Mee adu shibagi cheir&#257;k pigadabani. Masigi amatta ng&#257;iraba lambi
+ama lei, ningthouna mee aduda san&#257;gi w&#257;yen-chei pigani aduga
+mah&#257;kki punsi kanba ngamgani. Adubu eih&#257;kpu ningthougi man&#257;kta
+chatnaba kourakkhiba adudagi numit kunthra houkhre.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR4v12><sup><span
+lang=EN-GB>12</span></sup></a><span lang=EN-GB>&nbsp;Esther gi w&#257;heishing
+adu Mordecai da p&#257;o pirakpa matamda,&nbsp;<a name=EsthR4v13><sup>13</sup></a>&nbsp;mah&#257;kna
+p&#257;okhum asi th&#257;rakkhi, “Nah&#257;k ningthougi yumda lei h&#257;iduna
+nah&#257;k khakta Jew mach&#257;shinggi maraktagi kanba khan’ganu.<a
+name=EsthR4v14>&nbsp;<sup>14</sup></a>&nbsp;Maramdi houjik nah&#257;kna
+tumminna leirabadi, atoppa mapham amadagi Jews mach&#257;shingbu aw&#257;ba
+koknaba amasung kanbiba l&#257;kkani, adubu nah&#257;k amasung nah&#257;kki
+apokpa nap&#257;gi imung mutkhigani. Asigumba matam asigidamak nah&#257;k
+ningthougi konungda aw&#257;ngba pham phangkhi h&#257;iba kan&#257;na
+khangbage?”</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR4v15><sup><span
+lang=EN-GB>15</span></sup></a><span lang=EN-GB>&nbsp;Adudagi Esther na Mordecai
+da p&#257;okhum asi th&#257;rakkhi.&nbsp;<a name=EsthR4v16><sup>16</sup></a>&nbsp;“Chatlu,
+Susa da leiriba Jew mach&#257;shing koukhatlu amasung eigidamak chara hellu.
+Numit humni, ahing-nungthil kari amatta ch&#257;roidabani. Ei amasung eigi
+in&#257;i nupishing nah&#257;kna chara henbagum ch&#257;ra hen’gani. Masi
+loiraba matungda eisu ningthougi man&#257;kta chatkani, masi
+w&#257;yen-k&#257;nglon’gi m&#257;yokta oirabasu. Eina shiba t&#257;rabasu ei
+shigani.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR4v17><sup><span
+lang=EN-GB>17</span></sup></a><span lang=EN-GB>&nbsp;Asumna Mordecai chattuna
+Esther na t&#257;klakkhiba pumnamak p&#257;ngthoklammi.</span></p>
+
+<h2><a name=EsthR5><span lang=EN-US>Esther na Ningthouda Nonjaba</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>5</span><span
+lang=EN-GB>&nbsp;<a name=EsthR5v1><sup>1</sup></a><sup>&nbsp;</sup>Humnishuba
+numitta Esther na mah&#257;kki konunggi phijol shettuna ningthougi shanglen
+mam&#257;ngda leiriba konunggi manung thangba loishangda leptuna leirammi.
+Ningthou changlakphamga m&#257;yoknana shanglenda leiba ningthougi phambalda
+phamduna leirammi.<a name=EsthR5v2>&nbsp;<sup>2</sup></a>&nbsp;Mah&#257;kna
+Leima Esther loishangda leptuna leiba ubada mah&#257;k y&#257;mna pellammi
+aduga mah&#257;kki makhutta leiramba san&#257;gi w&#257;yen-chei adu
+mah&#257;kki makhutta p&#257;irammi. Asumna Esther na l&#257;ktuna
+w&#257;yen-chei adugi machinda shoklammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR5v3><sup><span
+lang=EN-GB>3</span></sup></a><span lang=EN-GB>&nbsp;Adudagi ningthouna
+hanglakkhi, “Leima Esther, kari leire? Nah&#257;kna nonjariba adu karino?
+Ningthou leib&#257;kki sharuk tangkh&#257;i ama ph&#257;oba nangonda
+pigani.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR5v4><sup><span
+lang=EN-GB>4</span></sup></a><span lang=EN-GB>&nbsp;Esther na p&#257;okhum
+pirakkhi, “Ningthouna y&#257;birabadi, Haman ga loinana ningthou ngasi eina
+shinjariba ch&#257;klen amada l&#257;kpiyu.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR5v5><sup><span
+lang=EN-GB>5</span></sup></a><span lang=EN-GB>&nbsp;Ningthouna h&#257;irammi,
+“Esther na nonjariba adu eikhoina tounaba Haman bu khudakta purak’u.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Asumna
+Esther na shilliba ch&#257;klen aduda ningthou amasung Haman chatlammi.&nbsp;<a
+name=EsthR5v6><sup>6</sup></a>&nbsp;Makhoina drakha mahi thaklingei matamda
+ningthouna amuk hanna Esther da hanglammi, “Houjik nah&#257;kna nonjariba adu
+karino? Madu nangonda pigani. Nangna nonjariba adu karino? Ningthou
+leib&#257;kki sharuk tangkh&#257;i ph&#257;oba pigani.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR5v7><sup><span
+lang=EN-GB>7</span></sup></a><span lang=EN-GB>&nbsp;Esther na p&#257;okhum
+pirammi, “Eigi w&#257;kat amasung nonjariba adudi asini:&nbsp;<a name=EsthR5v8><sup>8</sup></a>&nbsp;Karigumba
+ningthouna eingonda meenungshi utpirabadi amasung ningthouna eigi ap&#257;mba
+adu pibirabadi amasung eigi nonjariba asi thunghanbirabadi, eina ningthou
+amasung Haman gidamak shinjariba ch&#257;klen aduda hayeng l&#257;kpisanu.
+Adudagi eina ningthouna hangbiriba w&#257;hang adugi p&#257;okhum
+pijagani.&quot;</span></p>
+
+<h2><span lang=EN-US>Mahan na Mordecai gi Mathakta Mei Houna Sh&#257;oba</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR5v9><sup><span
+lang=EN-GB>9</span></sup></a><span lang=EN-GB>&nbsp;Haman na numit adu
+nungng&#257;ina amasung aw&#257;ngba w&#257;khal nungng&#257;ina leirammi.
+Adubu mah&#257;kna Mordecai ningthougi konthongda ubada mah&#257;k leplamde
+amasung mangonda akiba utkhide h&#257;iba khangbada mah&#257;k Mordecai da mei
+houna sh&#257;orammi.&nbsp;<a name=EsthR5v10><sup>10</sup></a>&nbsp;Adum
+oinamak, Haman mas&#257;bu ph&#257;thaduna mayumda chatkhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Mah&#257;kki
+marupshing amasung mah&#257;kki nupi Zeresh pu kouraduna,&nbsp;<a
+name=EsthR5v11><sup>11</sup></a>&nbsp;Haman na mah&#257;kki leiriba mashing
+y&#257;mlaba lan-thum, mah&#257;kki mach&#257;nip&#257;shing amasung ningthouna
+mah&#257;kpu ik&#257;i khumnabiba amasung ningthouna matou karamna mah&#257;kpu
+atoppa phamn&#257;ibashing amasung phamn&#257;ibashingdagi pham w&#257;ngna
+thambire h&#257;iduna n&#257;pal tourammi.&nbsp;<a name=EsthR5v12><sup>12</sup></a>&nbsp;“Aduga
+masi khakta natte” h&#257;ina Haman na makha t&#257;na h&#257;irammi. “Ei
+khakta Leima Esther na shilliba ch&#257;klen aduda ningthouga loinana chatnaba
+kourakpa meeshak amani. Aduga mah&#257;kna eibusu hayeng ningthouga loinana
+p&#257;okat pirakle.&nbsp;<a name=EsthR5v13><sup>13</sup></a>&nbsp;Adubu Jew
+macha Mordecai na ningthougi konthongda phamliba makhei may&#257;m asina
+eingonda apenba pide.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR5v14><sup><span
+lang=EN-GB>14</span></sup></a><span lang=EN-GB>&nbsp;Mah&#257;kki nupi Zeresh
+amasung mah&#257;kki marupshingna mangonda h&#257;irammi, “Khudup 75
+w&#257;ngba yumbi anida pheirel h&#257;ptuna shemmu aduga ayukta Mordecai bu
+yumbi pheirel aduda y&#257;nduna h&#257;tnaba ningthouda h&#257;iyu. Madugi
+matungda ningthouga loinana numid&#257;nggi nungng&#257;ina ch&#257;klen
+ch&#257;minnou.&quot; P&#257;ot&#257;k asina Haman da har&#257;oba
+ph&#257;ohankhi, aduga mah&#257;kna yumbi ani yungduna mee h&#257;tpham
+shemhankhi.</span></p>
+
+<h2><a name=EsthR6><span lang=EN-US>Mordecai bu Ik&#257;i Khumnaba</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>6</span><span
+lang=EN-GB>&nbsp;<a name=EsthR6v1><sup>1</sup></a><sup>&nbsp;</sup>Ahing adu
+ningthouna tumba ngamlamde;&nbsp;maram aduna mah&#257;kna mah&#257;kki
+leing&#257;kki w&#257;ri iduna thamliba cheith&#257;rol kumb&#257;bagi
+l&#257;irik puraktuna mangonda p&#257;naba y&#257;thang pirammi.&nbsp;<a
+name=EsthR6v2><sup>2</sup></a>&nbsp;L&#257;irik aduda iduna leirammi madudi
+Mordecai na thong ng&#257;klamba ningthougi angam-athou Bigathana amasung
+Teresh makhoi anina Ningthou Xerxes h&#257;tnaba lotna sh&#257;rou shinkhiba
+adu h&#257;idokkhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR6v3><sup><span
+lang=EN-GB>3</span></sup></a><span lang=EN-GB>&nbsp;“Mordecai na toukhiba
+asigidamak kari ik&#257;i khumnaba pikhibage amasung mashak khangbiba
+utkhibage?” ningthouna hanglammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Mah&#257;kpu
+yengshilliba man&#257;ina p&#257;okhum pirakkhi, “Mah&#257;kkidamak karigumba
+amatta toukhidri.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR6v4><sup><span
+lang=EN-GB>4</span></sup></a><span lang=EN-GB>&nbsp;Ningthouna h&#257;irammi,
+“Shanglen asida kana lei?”&nbsp;Matam aduda Haman mah&#257;kna shemkhiba yumbi
+ani yungduna pheirel aduda Mordecai bu thourina y&#257;nduna h&#257;tnaba
+ningthouga w&#257;ri sh&#257;nanaba konunggi map&#257;n th</span>a<span
+lang=EN-GB>ngba shanglenda changlaklammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR6v5><sup><span
+lang=EN-GB>5</span></sup></a><span lang=EN-GB>&nbsp;Mah&#257;kki
+man&#257;ishing aduna p&#257;okhum pirakkhi, “Haman shanglen manungda leptuna
+lei.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>“Mah&#257;kpu
+purak’u” h&#257;ina ningthouna y&#257;thang pirammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR6v6><sup><span
+lang=EN-GB>6</span></sup></a><span lang=EN-GB>&nbsp;Hamna na changlakpa matamda
+ningthouna mangonda hanglammi, “Ningthouna ik&#257;i khumnaba p&#257;mba mee
+aduda kari touba t&#257;i?”&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Matam
+aduda Haman masa matomta khanjakhi, “Eingondagi henba ningthouna ik&#257;i
+khumnaba y&#257;ba kana leibage<a name=EsthR6v7>?”&nbsp;<sup>7</sup></a>&nbsp;Maram
+aduna mah&#257;kna ningthouda p&#257;okhum pirammi, “Ningthouna ik&#257;i
+khumnaba mee adugidamak,&nbsp;<a name=EsthR6v8><sup>8</sup></a>&nbsp;ningthouna
+shetnaba ningthougi phijol amasung ningthouna tongnaba shagol ama, ningthouna
+upnaba luhup ama purak’u h&#257;ina makhoida h&#257;iyu.&nbsp;<a name=EsthR6v9><sup>9</sup></a>&nbsp;Adudagi
+phijol amasung shagol adu ningthougi khw&#257;idagi shakn&#257;iraba ningthouja
+amada shinnou. Ningthouna ik&#257;i khumnaba piba p&#257;mba mee adubu makhoina
+phijol adu shetpiduna mah&#257;kpu achouba khullen’gi lambida chingduna
+mah&#257;kki m&#257;ngda l&#257;oduna chatlu, ‘Ningthouna ik&#257;i khumnaba
+piba p&#257;mba mee aduda asumna toubi!’”</span><a name=EsthR6v10></a></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><sup><span lang=EN-GB>10</span></sup><span
+lang=EN-GB>&nbsp;Ningthouna Haman da y&#257;thang pirammi, “Khudakta chatlu.
+“Nangna houjik h&#257;ikhiba, phijol amasung shagol adu ningthougi konthongda
+phamliba Jew macha Mordecai gidamak purak’u. Nangna p&#257;ot&#257;k pirakkhiba
+w&#257;pham amatta thoush&#257;daba touganu.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR6v11><sup><span
+lang=EN-GB>11</span></sup></a><span lang=EN-GB>&nbsp;Asumna Haman na phijol
+amasung shagol adu purak’hankhi. Mah&#257;kna Mordecai bu phijol adu shetpikhi,
+aduga mah&#257;kpu shagol mathakta phamhanduna achouba khullen’gi lambida
+chingduna, mah&#257;kki m&#257;ngda asumna l&#257;oduna chatlammi, “Ningthouna
+ik&#257;i khumnaba utpa p&#257;mba mee aduda asumna toubi!”</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR6v12><sup><span
+lang=EN-GB>12</span></sup></a><span lang=EN-GB>&nbsp;Madugi matungda Mordecai
+na ningthougi konthongda hallakkhi. Adubu Haman pukning shokladuna makok
+khumjinduna yumda l&#257;kkhi,&nbsp;<a name=EsthR6v13><sup>13</sup></a>&nbsp;aduga
+mangonda tourakkhiba pumnamak mah&#257;kki nupi Zeresh amasung mah&#257;kki
+marupshingda h&#257;irammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Mah&#257;kki
+p&#257;ot&#257;k pibashing amasung mah&#257;kki nupi Zeresh na mangonda
+h&#257;irammi, “Jew macha, Mordecai gi m&#257;ngda nah&#257;k leikha t&#257;ba
+hourakle, mah&#257;kki m&#257;yokta leppa ngamloi – nah&#257;k shukshoi
+shoidana leikha t&#257;ragani!”&nbsp;<a name=EsthR6v14><sup>14</sup></a>&nbsp;Makhoina
+mah&#257;kka w&#257;ri sh&#257;nnaringeida ningthougi masha onba nip&#257;shing
+l&#257;ktuna Hamna bu y&#257;mna thuna Esther na shilliba ch&#257;klen aduda
+puduna chatkhi.</span></p>
+
+<h2><a name=EsthR7><span lang=EN-US>Haman bu T&#257;na Thinduna H&#257;tpa</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>7</span><span
+lang=EN-GB>&nbsp;<a name=EsthR7v1><sup>1</sup></a><sup>&nbsp;</sup>Asumna
+ningthou amasung Haman Leima Esther ga ch&#257;klen ch&#257;ba chatlammi,&nbsp;<a
+name=EsthR7v2><sup>2</sup></a>&nbsp;aduga ninishuba numitta makhoi drakha mahi
+thakpa matamda ningthouna amuk hanna hanglammi, “Leima Esther, nah&#257;kna
+nonjariba adu karino? Madu nangonda pigani. Nah&#257;kna niriba adu karino?
+Ningthou leib&#257;kki tangkh&#257;i ph&#257;oba pigani.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR7v3><sup><span
+lang=EN-GB>3</span></sup></a><span lang=EN-GB>&nbsp;Adudagi Leima Esther na
+p&#257;okhum pirakkhi, “Iningthou, nah&#257;kna eibu ch&#257;nbirabadi, amasung
+nah&#257;kki iningthouna y&#257;birabadi eigi punsi pibiyu – masi eigi
+nonjabani. Eigi meeshingbu kanbiyu – masi eigi nijabani.&nbsp;<a name=EsthR7v4><sup>4</sup></a>&nbsp;Maramdi
+eih&#257;k amasung eigi meeshing m&#257;nghan</span>na<span lang=EN-GB>ba,
+h&#257;tnaba amasung mutthatnaba yonthokle. Karigumba eikhoibu meen&#257;i nupi
+amasung nipa oina yonthoklabadi ei tumminna leiramgani, maramdi asigumba
+aw&#257;ba asi nattana ningthouda apanba piba chumloi.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR7v5><sup><span
+lang=EN-GB>5</span></sup></a><span lang=EN-GB>&nbsp;Ningthou Xerxes na Leima
+Esther da hanglammi, “Mee adu kan&#257;no? Asigumba thabak touba thouna phaba
+mee adu kad&#257;ida lei?”</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR7v6><sup><span
+lang=EN-GB>6</span></sup></a><span lang=EN-GB>&nbsp;Esther na h&#257;irammi,
+“Yeknaba amasung phattaba adu tamthiraba Haman asini.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Adudagi
+Haman na ningthou amasung leimagi m&#257;ngda y&#257;mna
+meep&#257;irammi.&nbsp;<a name=EsthR7v7><sup>7</sup></a>&nbsp;Ningthou mei
+houna sh&#257;oraduna drakha mahi thaklambadagi lepkhatladuna konunggi leikolda
+chatkhi. Adubu Haman di ningthouna tougadaba adu w&#257;rep lepkhre h&#257;iba
+khangladuna mah&#257;kki punsi hingnaba Leima Esther da thounijanaba leihou’i.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR7v8><sup><span
+lang=EN-GB>8</span></sup></a><span lang=EN-GB>&nbsp;Ningthouna konunggi
+leikoldagi ch&#257;klen kh&#257;ngpham shangda hallakpa matamda, Esther na
+phamliba phamb&#257;lda konduna leirammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Ningthouna
+l&#257;othokkhi, “Yumda eiga loinana leiringeida ph&#257;oba mah&#257;kna
+makhut sh&#257;ngduna leimagi hakch&#257;ngda shokpa y&#257;bra?”&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>W&#257;hei
+adu ningthougi chindagi hek thoklakpaga makhoina Haman gi mam&#257;i
+khumjillammi.&nbsp;<a name=EsthR7v9><sup>9</sup></a>&nbsp;Adudagi ningthougi
+thougal touriba masha onba nip&#257;shinggi marakta ama oiriba Harbona na
+h&#257;irammi, “Haman gi yumgi man&#257;kta khudup 75 w&#257;nglaba yumbi ani
+yungduna mee h&#257;tpham shemduna lei. Mah&#257;kna ningthougi mateng p&#257;ngnaba
+wa ng&#257;ngkhiba Mordecai gidamak shemkhi.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Ningthouna
+h&#257;irakkhi, “Maduda mah&#257;kpu thourina y&#257;llu!”&nbsp;<a
+name=EsthR7v10><sup>10</sup></a>&nbsp;Asumna makhoina Hamna bu Mordecai
+h&#257;tnaba shemkhiba mee h&#257;tpham aduda thourina y&#257;nduna
+h&#257;tkhi. Adudagi ningthouna mei houna sh&#257;oramba nemthakhi.</span></p>
+
+<h2><a name=EsthR8><span lang=EN-US>Ningthouna Jew Mach&#257;shinggi Oina Piba
+Y&#257;thang</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>8</span><span
+lang=EN-GB>&nbsp;<a name=EsthR8v1><sup>1</sup></a><sup>&nbsp;</sup>Numit
+adumaktada ningthou Xerxes na Jews mach&#257;shinggi yeknaba ama oiriba Haman
+gi lan-thum adu Leima Esther da pirammi. Aduga Mordecai na ningthougi
+man&#257;kta l&#257;kkhi, maramdi Esther na mah&#257;kka mari thoknaba adu
+t&#257;klammi.&nbsp;<a name=EsthR8v2><sup>2</sup></a>&nbsp;Ningthouna Haman
+dagi amuk lourakkhiba mah&#257;kki chum namnaba khudop adu louthoktuna Mordecai
+da pirammi. Aduga Esther na mah&#257;kpu Haman gi lou-ingkhol yengnanaba pham
+h&#257;plammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR8v3><sup><span
+lang=EN-GB>3</span></sup></a><span lang=EN-GB>&nbsp;Esther na ningthouda amuk
+hanna h&#257;ijarammi, mah&#257;kki khuy&#257;da nonthaduna kaplammi. Jews
+mach&#257;shinggi m&#257;yokta shemkhiba Agag macha Haman gi phattaba
+thour&#257;ng adu mutthatnaba mah&#257;kna mangonda nonjarammi.&nbsp;<a
+name=EsthR8v4><sup>4</sup></a>&nbsp;Adudagi ningthouna san&#257;gi
+w&#257;yen-chei adu Esther da tingthoklammi aduga mah&#257;k hougattuna
+mah&#257;kki m&#257;ngda leplammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR8v5><sup><span
+lang=EN-GB>5</span></sup></a><span lang=EN-GB>&nbsp;Mah&#257;kna h&#257;irammi,
+“Karigumba ningthouna y&#257;birabadi, mah&#257;kna eibu meenungshi utpirabadi
+amasung masi achumba thabak oina khanbirabadi, amasung mah&#257;kna eibu
+penbirabadi, Agag macha Hammedatha ki mach&#257;nipa Haman na ningthougi
+leib&#257;k khudingmakta Jews mach&#257;shingbu m&#257;ng-t&#257;k’hannaba
+thour&#257;ng toukhi amasung ikhiba cherol adu chatnaba y&#257;danaba
+y&#257;thang ama ibiyu.&nbsp;<a name=EsthR8v6><sup>6</sup></a>&nbsp;Maramdi
+eigi meeshinggi mathakta khudongthiba nangba matamda ei karamna yengduna
+leigani? Eigi imung tumna m&#257;nghanba matamda ei karamna yengduna leigani?”</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR8v7><sup><span
+lang=EN-GB>7</span></sup></a><span lang=EN-GB>&nbsp;Ningthou Xerxes na Leima
+Esther amasung Jew macha Mordecai da p&#257;okhum pirakkhi, “Haman na Jews
+mach&#257;shingda l&#257;nd&#257;ba maramna eina mah&#257;kki lan-thum Esther
+da pire, makhoina mah&#257;kpu mee h&#257;tphamda thouri y&#257;nduna h&#257;tkhi.&nbsp;<a
+name=EsthR8v8><sup>8</sup></a>&nbsp;Houjik nakhoina khw&#257;idagi aphabani
+khanba adugi matung inna Jews mach&#257;shinggi mahut shinduna ningthougi
+mingda atoppa y&#257;thang ama iyu amasung ningthougi khudop aduna chum nammu,
+maramdi ningthougi mingda iba amasung mah&#257;kki khudopna chum namlaba che
+amatta onthokpa y&#257;de.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR8v9><sup><span
+lang=EN-GB>9</span></sup></a><span lang=EN-GB>&nbsp;Khudakta ningthougi che
+shubashing kourammi – ahumshuba tha, Sivan gi humni p&#257;nba numitni.
+Makhoina Mordecai gi y&#257;thangshing Jews mach&#257;shingda,
+leing&#257;kpashingda, leing&#257;k mapushing amasung India tagi Cush
+ph&#257;oba t&#257;riba leib&#257;k 127 phamn&#257;ibashingda che irammi.
+H&#257;iriba y&#257;thangshing asi lamshing adugi mayekta amasung phurup
+khudinggi londa amasung Jew mach&#257;shinggi mayekta amasung londa
+irammi.&nbsp;<a name=EsthR8v10><sup>10</sup></a>&nbsp;Mordecai na Ningthou
+Xerxes ki mingda iraduna ningthougi khudopna chum namduna y&#257;mna
+y&#257;ngna chenba ningthougi akhannaba shagol thouba l&#257;nmeeshingda
+y&#257;thangshing adu th&#257;rammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR8v11><sup><span
+lang=EN-GB>11</span></sup></a><span lang=EN-GB>&nbsp;Ningthougi y&#257;thang
+aduna achouba khullen khudingmakta leiriba Jews mach&#257;shing punna tinnabagi
+amasung makhoi mas&#257;bu ng&#257;kthokchabagi matik pirammi;&nbsp;makhoi
+amasung makhoigi nupishing amasung ang&#257;ngshing gi mathakta l&#257;nd&#257;rakpa
+y&#257;ba amasung makhoigi lan-thum munduna pukhiba y&#257;ba phurupshing
+nattraga leib&#257;kshingbu tumna m&#257;nghannaba, h&#257;tnaba, mutthatnaba
+ay&#257;ba pirammi.&nbsp;<a name=EsthR8v12><sup>12</sup></a>&nbsp;Ningthou
+Xerxes ki leib&#257;k khudingmakta Jews mach&#257;shingna masi tounaba
+tar&#257;nithoishuba tha Adahra gi tar&#257;humdoi p&#257;nba numitta
+y&#257;ttuna thamlammi.&nbsp;<a name=EsthR8v13><sup>13</sup></a>&nbsp;Y&#257;thang
+adugi w&#257;rol adu namthoktuna leib&#257;k khudingda w&#257;yen-k&#257;nglon
+oina pigadabani amasung phurup khudinggi meeshingda khanghangadabani maram
+aduna numit aduda Jews mach&#257;shingna makhoigi yeknabashinggi mathakta laman
+khumnaba shem-sh&#257;duna leigadabani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR8v14><sup><span
+lang=EN-GB>14</span></sup></a><span lang=EN-GB>&nbsp;Ningthougi shagolshing
+tongduna p&#257;o pubashingna ningthougi y&#257;thang puduna y&#257;mna
+y&#257;ngna chatkhi. Aduga y&#257;thang Susa gi konungda pirammi.</span></p>
+
+<h2><span lang=EN-US>Jews Mach&#257;shingna M&#257;i P&#257;kpa</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR8v15><sup><span
+lang=EN-GB>15</span></sup></a><span lang=EN-GB>&nbsp;Mordecai na ningthougi
+man&#257;ktagi, higok amasung angouba machugi ningthougi phijol shettuna,
+san&#257;gi achouba luhup ama uptuna kh&#257;men machugi achonba phi shettuna
+l&#257;kkhi. Aduga Susa gi achouba khullenda har&#257;o-nungng&#257;ina thouram
+ama p&#257;ngthokkhi.&nbsp;<a name=EsthR8v16><sup>16</sup></a>&nbsp;Madu Jews
+mach&#257;shinggidamak har&#257;o-nungng&#257;iba amasung ik&#257;i khumnabagi
+matam ama oirammi.&nbsp;<a name=EsthR8v17><sup>17</sup></a>&nbsp;Leib&#257;k
+khudingda amasung achouba khullen khudingda, ningthougi y&#257;thang chatkhiba
+mapham khudingda, Jews mach&#257;shinggi marakta ch&#257;kkh&#257;ng
+kh&#257;ngduna har&#257;orammi. Atop-atoppa phurupki mee kaya ama Jews
+ollakkhi, maramdi Jew mach&#257;shingna makhoibu khudum chanduna thamlammi.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;line-height:normal'><a name=EsthR9><span lang=EN-GB
+style='font-size:22.0pt'>9</span></a><span lang=EN-GB>&nbsp;<a name=EsthR9v1><sup>1</sup></a><sup>&nbsp;</sup>Tha
+tar&#257;nithoishuba Adar gi tar&#257;humdoi p&#257;nba numitta ningthougi
+y&#257;thang adu chatnaba houkhi. Numit asida Jews mach&#257;shinggi
+yeknabashingna makhoibu m&#257;ithiba pigani h&#257;ina th&#257;jaba thamlammi,
+adubu houjikti onna-teinaduna Jews mach&#257;shingbu t&#257;thina toubashinggi
+mathakta Jew mach&#257;shinggi leire.&nbsp;<a name=EsthR9v2><sup>2</sup></a>&nbsp;Jews
+mach&#257;shingna Ningthou Xerxes ki leib&#257;kshinggi manungda leiriba
+makhoigi achouba khullenshingda makhoida mathakta shingnarakpa meeshinggi
+mathakta l&#257;n shoknanaba punna leirammi. Kan&#257;gumba amatta makhoigi
+m&#257;yokta leppa ngamlamde, maramdi Jew nattaba phurupshingna makhoibu
+kirammi.&nbsp;<a name=EsthR9v3><sup>3</sup></a>&nbsp;Leib&#257;kshinggi
+phamn&#257;ibashing, leing&#257;kpashing, leing&#257;k mapushing amasung
+ningthougi thabak shindokpashingna Jew mach&#257;shinggi mateng p&#257;nglammi,
+maramdi makhoina Mordecai bu kirammi.&nbsp;<a name=EsthR9v4><sup>4</sup></a>&nbsp;Mordecai
+konungda maming chatlammi;&nbsp;mah&#257;kki mingchat leib&#257;k khudingda
+yourammi, aduga mah&#257;k adukki matik map&#257;nggal kanba hellammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR9v5><sup><span
+lang=EN-GB>5</span></sup></a><span lang=EN-GB>&nbsp;Jews mach&#257;shingna
+makhoigi yeknabashing th&#257;ngsh&#257;ngna yeithatlammi, makhoibu
+h&#257;ttuna tumna m&#257;nghallammi, asumna makhoibu t&#257;thiba meeshing
+makhoina ap&#257;mba ma’ongda tourammi.&nbsp;<a name=EsthR9v6><sup>6</sup></a>&nbsp;Susa
+gi konung aduda Jews mach&#257;shingna mee ch&#257;manga h&#257;ttuna tumna
+m&#257;nghankhi.&nbsp;<a name=EsthR9v7><sup>7</sup></a>&nbsp;Makhoina
+Parshandatha, Dalphon, Aspatha su h&#257;tkhi,&nbsp;<a name=EsthR9v8><sup>8</sup></a>&nbsp;Poratha,
+Adalia, Aridatha,&nbsp;<a name=EsthR9v9><sup>9</sup></a>&nbsp;Parmashta,
+Arisai, Aridai amasung Vaizatha,&nbsp;<a name=EsthR9v10><sup>10</sup></a>&nbsp;makhoi
+Jews mach&#257;shinggi yeknaba Hammedatha gi mach&#257;nipa Haman gi
+mach&#257;nipa tar&#257;ni. Adubu makhoina lan-thum ph&#257;duna pukhiba meeshinggi
+mathakta khut th&#257;ramde.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR9v11><sup><span
+lang=EN-GB>11</span></sup></a><span lang=EN-GB>&nbsp;Susa gi konungda
+h&#257;tkhiba meeshinggi mashing adu numit adumaktada ningthouda p&#257;o
+pirammi.&nbsp;<a name=EsthR9v12><sup>12</sup></a>&nbsp;Ningthouna Leima Esther
+da h&#257;irammi, “Susa gi konungda leiba Jews mach&#257;shingna mee
+ch&#257;manga amasung Haman gi mach&#257;nipa tara h&#257;tkhi. Makhoina
+ningthougi lemhouriba leib&#257;kshingda kari toukhi? Nah&#257;kna nonjariba
+adu karino? Masisu pigani.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR9v13><sup><span
+lang=EN-GB>13</span></sup></a><span lang=EN-GB>&nbsp;Esther na p&#257;okhum
+pirakkhi, “Karigumba ningthouna y&#257;birabadi, Susa da leiriba Jew
+mach&#257;shingna ngasi t&#257;nthokliba adu hayengsu t&#257;nthoknaba
+ay&#257;ba pibiyu, aduga Haman gi mach&#257;nipa tara mee h&#257;tphamda
+thourina y&#257;nduna h&#257;tpa y&#257;biyu.&quot;</span><a name=EsthR9v14></a></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><sup><span lang=EN-GB>14</span></sup><span
+lang=EN-GB>&nbsp;Maram aduna ningthouna masi tounaba y&#257;thang
+pirammi.&nbsp;Susa da y&#257;thang ama th&#257;doktuna makhoina Haman gi
+mach&#257;nipa tara bu thourina y&#257;nduna h&#257;tkhi.&nbsp;<a
+name=EsthR9v15><sup>15</sup></a>&nbsp;Susa da leiba Jews mach&#257;shing Adar
+th&#257;gi tar&#257;mari p&#257;nba numitta punna tinnaduna Susa da mee
+ch&#257;hum h&#257;tkhi, adubu makhoina lan-thum munduna purakpada
+y&#257;orakpashing h&#257;tlamde.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR9v16><sup><span
+lang=EN-GB>16</span></sup></a><span lang=EN-GB>&nbsp;Matam aduda ningthougi
+leib&#257;kshingda leiba chitthahouba Jews mach&#257;shingsu makhoi mas&#257;bu
+ng&#257;kthoknaba amasung makhoigi yeknabashingdagi ng&#257;kthoknaba punna
+leirammi. Makhoina makhoi lishing humphudra-manga h&#257;tkhi adubu lan-thumda
+khut th&#257;khide.&nbsp;<a name=EsthR9v17><sup>17</sup></a>&nbsp;Masi Adar
+th&#257;gi tar&#257;humdoishuba numitta thokkhi, aduga tar&#257;marishuba
+numitta makhoi potth&#257;khi amasung ch&#257;kkh&#257;ng kh&#257;ngduna
+har&#257;oba phongdokpagi numit oihankhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR9v18><sup><span
+lang=EN-GB>18</span></sup></a><span lang=EN-GB>&nbsp;Adubu Susa da leiba Jews
+mach&#257;shingna tar&#257;humdoi amasung tar&#257;marishuba numitta punna
+tillammi, aduga tara-mang&#257;shuba numitta makhoi potth&#257;khi amasung
+numit adu ch&#257;kkh&#257;ng kh&#257;ngduna har&#257;obagi numit ama oihankhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR9v19><sup><span
+lang=EN-GB>19</span></sup></a><span lang=EN-GB>&nbsp;Maram asina khunggangda
+leiriba khungganggi Jews mach&#257;shingna Adar th&#257;gi tar&#257;marishuba
+numitta har&#257;o-nungng&#257;ibagi amasung ch&#257;kkh&#257;nggi numit ama
+oina, makhoi amana amada khudol pinabagi numit oina p&#257;ngthokli.</span></p>
+
+<h2><span lang=EN-US>Purim Houdokpa</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR9v20><sup><span
+lang=EN-GB>20</span></sup></a><span lang=EN-GB>&nbsp;Mordecai na thoudokshing
+asi ishinduna thamlammi, amasung mah&#257;kna Ningthou Xerxes ki anakpa amasung
+ar&#257;ppa leib&#257;k khudingmakta leiriba Jew mach&#257;shingda aiba
+cheshing th&#257;rammi,&nbsp;<a name=EsthR9v21><sup>21</sup></a>&nbsp;makhoina
+chahi khudinggi Adar th&#257;gi tar&#257;mari amasung tara-mang&#257;shuba
+numit p&#257;ngthoknaba che iduna pirammi,&nbsp;<a name=EsthR9v22><sup>22</sup></a>&nbsp;Jews
+mach&#257;shing makhoigi yeknabashingdagi chellakkhiba matam, makhoigi
+aw&#257;ba har&#257;o-nungng&#257;ibada ollakkhiba numit amasung makhoigi
+tength&#257;ba adu har&#257;o-nungng&#257;ibagi numit ama oina ollakkhiba tha
+oina p&#257;ngthokkadabani. Mah&#257;kna h&#257;iriba numitshing adu
+ch&#257;kkh&#257;ng amasung ch&#257;kkh&#257;ngbagi numit oina
+p&#257;ngthoknaba amasung amana amada chinj&#257;k pijanaba amasung
+l&#257;irabashingda khudol piba numitshing oina p&#257;ngthoknaba mah&#257;kna
+che irammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR9v23><sup><span
+lang=EN-GB>23</span></sup></a><span lang=EN-GB>&nbsp;Asumna Jews
+mach&#257;shingna makhoina houdokkhiba thouram adu makha t&#257;na
+p&#257;ngthokpa, Mordecai na makhoida irakkhiba adu makhoina makha t&#257;na
+p&#257;ngthokpa h&#257;ina y&#257;nakhi.&nbsp;<a name=EsthR9v24><sup>24</sup></a>&nbsp;Maramdi
+Jew macha pumnamakki yeknaba oiriba Agag macha Hammedatha ki mach&#257;nipa
+Hamna na Jews mach&#257;shingbu tumna m&#257;nghannaba sh&#257;rou shillammi
+amasung makhoibu tumna m&#257;nghannaba amasung mutthatnaba amasung
+am&#257;ng-ata thoknaba shel k&#257;plammi.&nbsp;<a name=EsthR9v25><sup>25</sup></a>&nbsp;Adubu
+sh&#257;rou shinba adu ningthouna khanglakpa matamda, mah&#257;kna aiba che
+oina y&#257;thang pikhi madu Haman na Jews mach&#257;shinggi m&#257;yokta
+shinkhiba phattaba thour&#257;ng adu mah&#257;kki makokta t&#257;rare aduga
+mah&#257;k amasung mah&#257;kki mach&#257;nip&#257;shing mee h&#257;tphamda
+thourida y&#257;nduna h&#257;tkhi.&nbsp;<a name=EsthR9v26><sup>26</sup></a>&nbsp;(Maram
+aduna numitshing asi pura h&#257;iba w&#257;heidagi louduna Purim h&#257;ina
+khangnei.) Che asida maram khudinggi maramda iramba maramna amasung makhoina
+ukhiba amasung makhoida thokkhiba thoudokshing adugi maramna,&nbsp;<a
+name=EsthR9v27><sup>27</sup></a>&nbsp;Jews mach&#257;shingna makhoi amasung
+makhoigi ch&#257;rol amasung makhoiga loinaribashingna chatnabi ama oina chahi
+khudinggi numit ani chitthaba toudana ng&#257;kkani h&#257;ina makhoi
+w&#257;rep lourammi.&nbsp;<a name=EsthR9v28><sup>28</sup></a>&nbsp;Numitshing
+asi meerol khudingda imung khudingmakna, leib&#257;k khudingmakta amasung
+achouba khullen khudingmakta ningshinggadabani amasung ng&#257;kkadabani. Aduga
+Purim gi numitshing asi Jews mach&#257;shingna keidoungeida p&#257;ngthokpa
+leploidabani, nattraga makhoigi ch&#257;rolgi marakta numitshing asi
+ningshingba m&#257;nghalloidabani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EsthR9v29><sup><span
+lang=EN-GB>29</span></sup></a><span lang=EN-GB>&nbsp;Maram aduna Abihail gi
+mach&#257;nupi Leima Esther na Jew macha Mordecai ga loinana Purim gi
+mat&#257;ngda anishuba aiba che asi ng&#257;knaba matikka loinana irammi.&nbsp;<a
+name=EsthR9v30><sup>3</sup></a><sup>0&nbsp;</sup>Aduga Mordecai na Xerxes ki
+ningthou leib&#257;kki leib&#257;k 127 da leiba Jew pumnamakta aiba cheshing
+th&#257;rammi,&nbsp;<a name=EsthR9v31><sup>31</sup></a>&nbsp;Jew macha Mordecai
+amasung Leima Esther na makhoigidamak h&#257;iriba Purim gi numitshing
+houdokkhiba amasung makhoi makhoigidamak amasung makhoigi
+ch&#257;rolshinggidamak chara henduna amasung tength&#257;duna
+p&#257;ngthoknaba aphaba ma’ongda amasung shoidana p&#257;ngthoknaba che
+irammi.&nbsp;<a name=EsthR9v32><sup>32</sup></a>&nbsp;Esther na pikhiba
+y&#257;thang aduna Purim gi mat&#257;ngda tougadaba chatnarolshingga chap
+m&#257;nnei, aduga madu ishinduna thamlammi.</span></p>
+
+<h2><a name=EsthR10><span lang=EN-US>Mordecai gi Matik May&#257;i</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>10</span><span
+lang=EN-GB>&nbsp;<a name=EsthR10v1><sup>1</sup></a><sup>&nbsp;</sup>Ningthou
+Xerxes na leib&#257;k apumba, ar&#257;ppada leiriba ch&#257;ngjourel map&#257;n
+ph&#257;oba loipot pinaba y&#257;thang pirammi.&nbsp;<a name=EsthR10v2><sup>2</sup></a>&nbsp;Mah&#257;kki
+p&#257;nggal amasung matik may&#257;igi thabak pumnamak, ningthouna Mordecai da
+pikhiba matik-may&#257;iga y&#257;ona, may&#257;m adu Media amasung Persia gi
+ningthoushinggi cheith&#257;rol kumb&#257;bada iduna leitabra?&nbsp;<a
+name=EsthR10v3><sup>3</sup></a>&nbsp;Jew macha Mordecai na Ningthou Xerxes ki
+anishuba th&#257;kta leirammi, mah&#257;k Jews mach&#257;shinggi marakta makok
+thongba ama oirammi, amasung mah&#257;kki marup-map&#257;ng Jew macha
+kay&#257;na mah&#257;kpu y&#257;mna w&#257;ngna ik&#257;ikhumnaba uhallammi,
+maramdi mah&#257;kna mah&#257;kki meeshinggi y&#257;iphaba oinaba thabak
+tourammi amasung Jew mach&#257;shing y&#257;iphaba oinaba wa ng&#257;nglammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'>&nbsp;</p>
+
+<span style='font-size:11.0pt;font-family:"Roboto Condensed Light"'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'>&nbsp;</p>
+
+</div>
+
+</body>
+
+</html>

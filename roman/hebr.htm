@@ -1,0 +1,2145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Anouba Meeteilon Bible</title>
+
+<style>
+
+/* BODY */
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    padding-top:115px;
+    background:#ffffff;
+}
+
+/* TOP MENU BAR */
+.top-menu{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:#ffffff;
+    z-index:9999;
+    box-shadow:0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* MENU HEADER */
+.menu-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 12px 10px;
+    background:#ffffff;}
+}
+
+/* TITLE */
+.menu-title{
+    color:#0038b8;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* MENU BUTTON */
+.menu-toggle{
+    font-size:28px;
+    color:#0038b8;
+    cursor:pointer;
+    user-select:none;
+    display:none;
+}
+
+/* TOP LINKS */
+.menu-links{
+    text-align:center;
+    padding:8px 0;
+}
+
+.menu-links a{
+    color:#0038b8;
+    text-decoration:none;
+    padding:8px 12px;
+    display:inline-block;
+    font-size:15px;
+}
+
+.menu-links a:hover{
+    background:#f0f0f0;
+    border-radius:5px;
+}
+
+/* BIBLE MENU */
+.bible-menu{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:5px;
+    padding:8px;
+    background:#ffffff;
+    border-top:1px solid #ddd;
+}
+
+/* THREE COLUMNS */
+.nav-col{
+    flex:1;
+}
+
+/* DROPDOWN */
+.nav-col select{
+    width:100%;
+    padding:8px;
+    font-size:14px;
+    border-radius:5px;
+    border:1px solid #999;
+    box-sizing:border-box;
+    background:#ffffff;
+}
+
+/* CONTENT */
+.content{
+    padding:15px;
+}
+
+/* MOBILE */
+@media screen and (max-width:700px){
+
+    /* SHOW HAMBURGER */
+    .menu-toggle{
+        display:block;
+    }
+
+    /* HIDE MENU */
+    .menu-body{
+        display:none;
+    }
+
+    /* SHOW MENU WHEN ACTIVE */
+    .menu-body.active{
+        display:block;
+    }
+
+    /* KEEP 3 COLUMNS */
+    .bible-menu{
+        flex-direction:row;
+    }
+
+    .nav-col select{
+        font-size:12px;
+        padding:6px;
+    }
+
+    .menu-links a{
+        display:block;
+        border-top:1px solid #eee;
+    }
+}
+
+.auto-style1 {
+	color: #0038b8;
+	font-size: 20px;
+	font-weight: bold;
+	text-align: center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- FIXED TOP MENU -->
+<div class="top-menu">
+
+    <!-- HEADER -->
+    <div class="menu-header">
+
+        <div class="auto-style1">
+            Anouba Meeteilon Bible
+        </div>
+
+        <!-- MENU BUTTON -->
+        <div class="menu-toggle" onclick="toggleMenu()">
+            &#9776;
+        </div>
+
+    </div>
+
+    <!-- AUTO SHOW/HIDE MENU -->
+    <div class="menu-body" id="menuBody">
+
+
+        <!-- THREE COLUMN DROPDOWN -->
+        <div class="bible-menu">
+
+
+            <!-- BOOK -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+                
+                    <option value="">Select</option>
+                    
+            <option value="../index.html">Home</option>
+            <option value="../contentr.html">Roman</option>
+            <option value="../contentb.html">Bengali</option>
+            <option value="../contentm.html">Meetei</option>
+            <option value="../biblestudy.html">Bible Study</option>            
+            
+                </select>
+
+            </div>
+            
+
+            <!-- BOOK -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+
+                    <option value="">Book</option>
+
+            <option value="genr-content.htm">Meihou</option>
+            <option value="exor-content.htm">Khong</option>
+            <option value="levir-content.htm">Lichat</option>
+            <option value="numr-content.htm">Shing</option>
+            <option value="deutr-content.htm">2 W&#257;</option>
+            <option value="joshr-content.htm">Josh</option>
+            <option value="judgr-content.htm">W&#257;yel</option>
+            <option value="ruthr-content.htm">Ruth</option>
+            <option value="1samr-content.htm">1 Sam</option>
+            <option value="2samr-content.htm">2 Sam</option>
+            <option value="1kingr-content.htm">1 Ning</option>
+            <option value="2kingr-content.htm">2 Ning</option>
+            <option value="1chror-content.htm">1 Mee</option>
+            <option value="2chror-content.htm">2 Mee</option>
+            <option value="ezrar-content.htm">Ezra</option>
+            <option value="nehr-content.htm">Neh</option>
+            <option value="esthr-content.htm">Esth</option>
+            <option value="jobr-content.htm">Job</option>
+            <option value="psalmsr-content.htm">Eshei</option>
+            <option value="proverbsr-content.htm">P&#257;o</option>
+            <option value="ecclr-content.htm">P&#257;o Shan</option>
+            <option value="songr-content.htm">Solomon</option>
+            <option value="isar-content.htm">Isaiah</option>
+            <option value="jerr-content.htm">Jer</option>
+            <option value="lamr-content.htm">Teng</option>
+            <option value="ezer-content.htm">Ezek</option>
+            <option value="danr-content.htm">Dan</option>
+            <option value="hosr-content.htm">Hosea</option>
+            <option value="joelr-content.htm">Joel</option>
+            <option value="amosr-content.htm">Amos</option>
+            <option value="obar-content.htm">Oba</option>
+            <option value="jonar-content.htm">Jonah</option>
+            <option value="micr-content.htm">Mic</option>
+            <option value="nahr-content.htm">Nah</option>
+            <option value="habr-content.htm">Hab</option>
+            <option value="zepr-content.htm">Zeph</option>
+            <option value="hagr-content.htm">Hag</option>
+            <option value="zecr-content.htm">Zech</option>
+            <option value="malr-content.htm">Mal</option>
+            <option value="matr-content.html">Mat</option>
+            <option value="mkr-content.html">Mark</option>
+            <option value="lkr-content.html">Luke</option>
+            <option value="jnr-content.html">John</option>
+            <option value="actr-content.html">P&#257;khon</option>
+            <option value="romr-content.html">Rom</option>
+            <option value="1corr-content.html">1 Cor</option>
+            <option value="2corr-content.html">2 Cor</option>
+            <option value="galr-content.html">Gal</option>
+            <option value="ephr-content.html">Eph</option>
+            <option value="philr-content.html">Phil</option>
+            <option value="colr-content.html">Colo</option>
+            <option value="1thesr-content.html">1 Thes</option>
+            <option value="2thesr-content.html">2 Thes</option>
+            <option value="1timr-content.html">1 Tim</option>
+            <option value="2timr-content.html">2 Tim</option>
+            <option value="titr-content.html">Titus</option>
+            <option value="philer-content.htm">Phile</option>
+            <option value="hebr-content.html">Heb</option>
+            <option value="jamr-content.html">Jam</option>
+            <option value="1petr-content.html">1 Pet</option>
+            <option value="2petr-content.html">2 Pet</option>
+            <option value="1jnr-content.html">1 Jn</option>
+            <option value="2jnr-content.htm">2 Jn</option>
+            <option value="3jnr-content.htm">3 Jn</option>
+            <option value="judr-content.htm">Jud</option>
+            <option value="revr-content.html">Phong</option>
+
+                </select>
+
+            </div>
+
+            <!-- CHAPTER -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+
+                    <option value="">Chapter</option>
+
+                    <option value="psalmsr.htm#PsR1">1</option>
+                    <option value="psalmsr.htm#PsR2">2</option>
+                    <option value="psalmsr.htm#PsR3">3</option>
+                    <option value="psalmsr.htm#PsR4">4</option>
+                    <option value="psalmsr.htm#PsR5">5</option>
+                    <option value="psalmsr.htm#PsR6">6</option>
+                    <option value="psalmsr.htm#PsR7">7</option>
+                    <option value="psalmsr.htm#PsR8">8</option>
+                    <option value="psalmsr.htm#PsR9">9</option>
+                    <option value="psalmsr.htm#PsR10">10</option>
+                    <option value="psalmsr.htm#PsR11">11</option>
+                    <option value="psalmsr.htm#PsR12">12</option>
+                    <option value="psalmsr.htm#PsR13">13</option>
+                    <option value="psalmsr.htm#PsR14">14</option>
+                    <option value="psalmsr.htm#PsR15">15</option>
+                    <option value="psalmsr.htm#PsR16">16</option>
+                    <option value="psalmsr.htm#PsR17">17</option>
+                    <option value="psalmsr.htm#PsR18">18</option>
+                    <option value="psalmsr.htm#PsR19">19</option>
+                    <option value="psalmsr.htm#PsR20">20</option>
+                    <option value="psalmsr.htm#PsR21">21</option>
+                    <option value="psalmsr.htm#PsR22">22</option>
+                    <option value="psalmsr.htm#PsR23">23</option>
+                    <option value="psalmsr.htm#PsR24">24</option>
+                    <option value="psalmsr.htm#PsR25">25</option>
+                    <option value="psalmsr.htm#PsR26">26</option>
+                    <option value="psalmsr.htm#PsR27">27</option>
+                    <option value="psalmsr.htm#PsR28">28</option>
+                    <option value="psalmsr.htm#PsR29">29</option>
+                    <option value="psalmsr.htm#PsR30">30</option>
+                    <option value="psalmsr.htm#PsR31">31</option>
+                    <option value="psalmsr.htm#PsR32">32</option>
+                    <option value="psalmsr.htm#PsR33">33</option>
+                    <option value="psalmsr.htm#PsR34">34</option>
+                    <option value="psalmsr.htm#PsR35">35</option>
+                    <option value="psalmsr.htm#PsR36">36</option>
+                    <option value="psalmsr.htm#PsR37">37</option>
+                    <option value="psalmsr.htm#PsR38">38</option>
+                    <option value="psalmsr.htm#PsR39">39</option>
+                    <option value="psalmsr.htm#PsR40">40</option>
+                    <option value="psalmsr.htm#PsR41">41</option>
+                    <option value="psalmsr.htm#PsR42">42</option>
+                    <option value="psalmsr.htm#PsR43">43</option>
+                    <option value="psalmsr.htm#PsR44">44</option>
+                    <option value="psalmsr.htm#PsR45">45</option>
+                    <option value="psalmsr.htm#PsR46">46</option>
+                    <option value="psalmsr.htm#PsR47">47</option>
+                    <option value="psalmsr.htm#PsR48">48</option>
+                    <option value="psalmsr.htm#PsR49">49</option>
+                    <option value="psalmsr.htm#PsR50">50</option>
+                    <option value="psalmsr.htm#PsR51">51</option>
+                    <option value="psalmsr.htm#PsR52">52</option>
+                    <option value="psalmsr.htm#PsR53">53</option>
+                    <option value="psalmsr.htm#PsR54">54</option>
+                    <option value="psalmsr.htm#PsR55">55</option>
+                    <option value="psalmsr.htm#PsR56">56</option>
+                    <option value="psalmsr.htm#PsR57">57</option>
+                    <option value="psalmsr.htm#PsR58">58</option>
+                    <option value="psalmsr.htm#PsR59">59</option>
+                    <option value="psalmsr.htm#PsR60">60</option>
+                    <option value="psalmsr.htm#PsR61">61</option>
+                    <option value="psalmsr.htm#PsR62">62</option>
+                    <option value="psalmsr.htm#PsR63">63</option>
+                    <option value="psalmsr.htm#PsR64">64</option>
+                    <option value="psalmsr.htm#PsR65">65</option>
+                    <option value="psalmsr.htm#PsR66">66</option>
+                </select>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* MENU SHOW / HIDE */
+function toggleMenu(){
+
+    var menu = document.getElementById("menuBody");
+
+    menu.classList.toggle("active");
+}
+
+/* AUTO HIDE ON TOUCH / SCROLL */
+let lastScrollTop = 0;
+
+window.addEventListener("scroll", function(){
+
+    let menuBar = document.querySelector(".top-menu");
+    let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+    if(scrollTop > lastScrollTop){
+
+        /* HIDE MENU */
+        menuBar.style.top = "-130px";
+
+    } else {
+
+        /* SHOW MENU */
+        menuBar.style.top = "0";
+    }
+
+    lastScrollTop = scrollTop;
+});
+
+</script>
+
+</body>
+</html>
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--p.MSONORMAL
+	{font-size:16.0sp;}
+li.MSONORMAL
+	{font-size:16.0sp;}
+div.MSONORMAL
+	{font-size:16.0sp;}
+p.AUTO-STYLE3
+	{font-size:16.0sp;}
+li.AUTO-STYLE3
+	{font-size:16.0sp;}
+div.AUTO-STYLE3
+	{font-size:16.0sp;}
+
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Roboto Condensed Light";
+	panose-1:2 0 0 0 0 0 0 0 0 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:105%;
+	font-size:12.0pt;
+	font-family:"Roboto Condensed Light";}
+h1
+	{mso-style-link:"Heading 1 Char";
+	margin-top:.25in;
+	margin-right:0in;
+	margin-bottom:4.0pt;
+	margin-left:0in;
+	text-align:center;
+	line-height:105%;
+	page-break-after:avoid;
+	font-size:21.0pt;
+	font-family:"Roboto Condensed Light";
+	font-weight:normal;}
+h2
+	{mso-style-link:"Heading 2 Char";
+	margin-top:8.0pt;
+	margin-right:.25in;
+	margin-bottom:0in;
+	margin-left:.25in;
+	line-height:16.5pt;
+	page-break-after:avoid;
+	font-size:15.0pt;
+	font-family:"Roboto Condensed Light";
+	color:#002060;
+	font-weight:normal;}
+span.Heading1Char
+	{mso-style-name:"Heading 1 Char";
+	mso-style-link:"Heading 1";
+	font-family:"Times New Roman",serif;}
+span.Heading2Char
+	{mso-style-name:"Heading 2 Char";
+	mso-style-link:"Heading 2";
+	color:#002060;}
+p.auto-style3, li.auto-style3, div.auto-style3
+	{mso-style-name:auto-style3;
+	margin-top:0in;
+	margin-right:.25in;
+	margin-bottom:0in;
+	margin-left:.25in;
+	text-align:justify;
+	text-indent:9.0pt;
+	font-size:12.0pt;
+	font-family:"Roboto Condensed Light";
+	color:black;}
+p.auto-style6, li.auto-style6, div.auto-style6
+	{mso-style-name:auto-style6;
+	margin-top:0in;
+	margin-right:.25in;
+	margin-bottom:0in;
+	margin-left:.25in;
+	text-align:justify;
+	text-indent:9.0pt;
+	font-size:10.0pt;
+	font-family:"Roboto Condensed Light";
+	color:black;}
+span.auto-style11
+	{mso-style-name:auto-style11;
+	font-family:"Roboto Condensed Light";}
+.MsoChpDefault
+	{font-size:10.0pt;
+	font-family:"Roboto Condensed Light";}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:.5in .5in .4in .5in;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-IN style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<h1 style='margin-top:.25in;margin-right:.25in;margin-bottom:4.0pt;margin-left:
+.25in'><a name=HebR></a><a name="_Hlk210125208"></a><span class=auto-style11><span
+lang=EN-GB>Hebrew</span></span></h1>
+
+<p class=auto-style6 align=left style='text-align:left'><em><span
+style='font-size:11.0pt;font-family:"Roboto Condensed Light";color:windowtext'>L&#257;irik
+asigi aiba meeshak adugi maming amasung mah&#257;kki mashak t&#257;kte, adubu
+l&#257;irik asi kan&#257;da ikhibano h&#257;iba mayek y&#257;mna shengna
+khang’i amasung makhoina l&#257;irik asi mayek shengna khangba ngamkhi. Chahi 1200
+rom Khrista kumja 400 dagi 1600 ph&#257;obagi manungda l&#257;irik asi Paul na
+iba l&#257;irik h&#257;ina th&#257;jarammi. Madugi mam&#257;ngda kan&#257;na
+l&#257;irik asi irambano h&#257;iba khangba ngamkhide. Reformation na
+h&#257;ibadi Protestant l&#257;knaba matungda l&#257;irik asi Paul na irambani
+h&#257;iba khangba ngamkhide. Paul na iba l&#257;irikshinggi manungda
+y&#257;oriba tambibashing amasung Hebrew shingda iba l&#257;irik asigi manungda
+y&#257;oriba tambibashing m&#257;nnade. Paul gi l&#257;irik ay&#257;mbada Paul
+na ibani h&#257;ina p&#257;lli, adubu l&#257;irik asida pande. L&#257;irik asi
+Paul ga punna thabak shuminnaramba Barnabas na iramba y&#257;i h&#257;ina
+th&#257;janaba k&#257;nglup amasu lei aduga atoppa kharana Apollos na iramba
+y&#257;i h&#257;ina th&#257;jaba k&#257;nglupsu lei. L&#257;irik asibu iriba
+aiba mah&#257;kki top toppa ama lei madudi mah&#257;kna shijinnariba Greek lon
+asi y&#257;mna w&#257;ngba thakki lonni.</span></em></p>
+
+<p class=auto-style6 align=left style='text-align:left'><em><span
+style='font-size:11.0pt;font-family:"Roboto Condensed Light";color:windowtext'>L&#257;irik
+asi Jerusalem amasung ningnashang Khrista kumja 70 da thug&#257;ikhiba adugi
+mam&#257;ngda iramba y&#257;i. Karigumba Jerusalem amasung ningnashang
+thug&#257;iraba matungda iba oiramlabadi, aiba mah&#257;kna shoidana madugi
+maramda p&#257;llamgani. Aiba mah&#257;kna shijinnariba lon adu houjik oiriba
+w&#257;heishing y&#257;mna toina shijinnei.</span></em></p>
+
+<p class=auto-style6 align=left style='text-align:left'><em><span
+style='font-size:11.0pt;font-family:"Roboto Condensed Light";color:windowtext'>Aiba
+mah&#257;kna ibada atoppa l&#257;irikka m&#257;nnana ide. Mah&#257;kna
+houdokpda Jishu Khrista gi maramda mapung y&#257;mna ph&#257;na amasung matik
+leina phongdok’i. L&#257;irik asida “Pukning thougatpa w&#257;hei” Amasung
+“Pukning chingshinba w&#257;phamshing” shijinnei. Mah&#257;kna ibagi ma’ong asi
+l&#257;irik ama oina ide adubu p&#257;o shandokpagi ma’ongda shemduna irammi.</span></em></p>
+
+<h2><a name=HebR1></a><span class=auto-style11><span lang=EN-US>Mapuren’gi
+Aroiba Wa: Mah&#257;kki Mach&#257;nipa</span></span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span class=auto-style11><span
+style='font-size:22.0pt'>1</span></span>&nbsp;<a name=HebR1v1></a><span
+class=auto-style11><sup>1&nbsp;</sup>Houkhiba matamda Mapurenna eikhoigi
+ipa-ipushingda m&#257;ichoushinggi map&#257;nna mashing kay&#257;rak amasung
+tong&#257;nba ma’ongda wa ng&#257;ngkhi.&nbsp;<a name=HebR1v2></a><sup>2</sup>&nbsp;Adubu
+aroiba numitshingda mah&#257;kki Mach&#257;nip&#257;gi map&#257;nna eikhoida wa
+ng&#257;ngkhi, mah&#257;kpu mah&#257;kna pumnamakki yumlep chara oina pham
+h&#257;ple, amasung mah&#257;kki map&#257;nna t&#257;ibangp&#257;n apumba
+shemkhi.&nbsp;<a name=HebR1v3></a><sup>3&nbsp;</sup>Mach&#257;nipa Mapuren’gi
+matik mang&#257;lgi mamini amasung mah&#257;kki ashengba shaktamni,
+mah&#257;kki p&#257;nggallaba w&#257;heina pumnamak mapham k&#257;idana thammi.
+Mah&#257;kna ayol-ar&#257;n’gi shengdokpa pibiraba matungda, mah&#257;k
+nongmadon’gi Ingam-Ngamba mah&#257;kki khut yet thangbada phamkhi.&nbsp;<a
+name=HebR1v4></a><sup>4&nbsp;</sup>Maram aduna mah&#257;k nongmadon’gi
+p&#257;okholloishingdagi ch&#257;oba henba ming phangduna, mah&#257;k
+nongmadon’gi p&#257;okholloishingdagi ch&#257;oba helli.</span></p>
+
+<h2><span lang=EN-US>Nongmadon’gi P&#257;okholloishingdagi
+Mach&#257;nip&#257;na Ch&#257;oba Helli</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR1v5></a><span
+class=auto-style11><sup>5&nbsp;</sup>Maram asina nongmadon’gi
+p&#257;okholloishinggi maramda Mapurenna h&#257;irammi,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Nang eigi ich&#257;nip&#257;ni;</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>Ngasi ei nanggi napa oire”?</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>Nattraga asumna,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Eina mah&#257;kki mapa oigani,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;aduga mah&#257;k eigi ip&#257;na oigani”?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR1v6></a><span
+class=auto-style11><sup>6&nbsp;</sup>amuk hanna, Mapurenna mah&#257;kki
+ah&#257;nba pokpa t&#257;ibangp&#257;nda purakpa matamda, mah&#257;kna
+h&#257;i,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Mapuren’gi nongmadon’gi p&#257;okholloishing mah&#257;kpu
+khurumsanu.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR1v7></a><span
+class=auto-style11><sup>7&nbsp;</sup>Nongmadon’gi p&#257;okholloishinggi
+maramda mah&#257;kna h&#257;i,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Mah&#257;kki nongmadon’gi p&#257;okholloishingbu mah&#257;kna
+thaw&#257;ishing oina shemmi,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Amasung mah&#257;kki man&#257;ishingbu ch&#257;kliba mei
+oina.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR1v8></a><span
+class=auto-style11><sup>8&nbsp;</sup>Adubu Mach&#257;nip&#257;gi maramda
+mah&#257;kna h&#257;i,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“He Mapuren, nah&#257;kki phamb&#257;l, lomba n&#257;idana leigani;</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Achumbagi cheishu adu nah&#257;kki ningthou leib&#257;kki
+cheishu oigani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR1v9></a><span
+class=auto-style11><sup>9&nbsp;</sup>Nangna y&#257;irol chenba nungshire
+amasung phattaba tukatchei;</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Maram asina, Mapuren, nanggi Mapurenna, nangbu nanggi
+loinabashinggi</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>Mathakta har&#257;obagi thauga loinana teibire.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR1v10></a><span
+class=auto-style11><sup>10&nbsp;</sup>Mah&#257;kna asisu h&#257;i,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Ahoubada, Ipuren, nah&#257;kna m&#257;lemgi phamp&#257;k shemmi,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;aduga nongmadon apumba nanggi khutki thabakni.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR1v11></a><span
+class=auto-style11><sup>11&nbsp;</sup>Makhoi m&#257;ngkhigani, adubu
+nah&#257;kti leingdana leigani;</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Makhoi phina sheg&#257;irakapgum sheg&#257;igani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR1v12></a><span
+class=auto-style11><sup>12&nbsp;</sup>Nah&#257;kna makhoibu thourigum
+konshin’gani;</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Shetliba phigumna makhoi hongkhigani.</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>Adubu nah&#257;kti leingdana lei,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;aduga nah&#257;kki chahi loiba n&#257;iroi.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR1v13></a><span
+class=auto-style11><sup>13&nbsp;</sup>Karamba nongmadon’gi p&#257;okholloida
+Mapurenna h&#257;irammi,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Eigi khut yet thangbada phammu</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;eina nanggi yeknabashingbu</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>Nanggi khongnetpham oina shemdriba ph&#257;oba”?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR1v14></a><span
+class=auto-style11><sup>14&nbsp;</sup>Ar&#257;n-khubham phangduna
+p&#257;llugadaba makhoigi thougal touba th&#257;rakpa nongmadon’gi
+p&#257;okholloi khudingmak thougal touriba thaw&#257;ishing nattra?</span></p>
+
+<h2><a name=HebR2></a><span class=auto-style11><span lang=EN-US
+style='color:windowtext'>Chekshinnaba H&#257;iba</span></span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span class=auto-style11><span
+style='font-size:22.0pt'>2</span></span>&nbsp;<a name=HebR2v1></a><span
+class=auto-style11><sup>1&nbsp;</sup>Maram asina, eikhoi leikha t&#257;danaba,
+eikhoina t&#257;khiba adu y&#257;mna chekshinba t&#257;i.&nbsp;<a name=HebR2v2></a><sup>2&nbsp;</sup>Maramdi
+nongmadon’gi p&#257;okholloishinggi map&#257;nna ng&#257;ngkhiba
+w&#257;heishing adu lengdana lei, amasung ar&#257;nba amasung h&#257;iba
+indabashing makhoina phangpham thokpa cheir&#257;k phangle,&nbsp;<a
+name=HebR2v3></a><sup>3&nbsp;</sup>asuk ch&#257;oba ar&#257;n-khubham eikhoina
+thoush&#257;drabadi, eikhoi matou karamna n&#257;nthokkani? Ar&#257;n-khubham
+asi, ah&#257;nbada Ipurenna l&#257;othokle, mah&#257;kki maramda t&#257;khiba
+makhoina eikhoida khanghalle.&nbsp;<a name=HebR2v4></a><sup>4&nbsp;</sup>Khudam
+uttuna, angakpa amadi angakpa thabakshing touduna amasung Thaw&#257;i
+Ashengbagi khudol mah&#257;kki aningbagi matung inna pibiduna Mapurenna masi
+utle.</span></p>
+
+<h2><span lang=EN-US>Jishu Meeoiba Oihalle</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR2v5></a><span
+class=auto-style11><sup>5&nbsp;</sup>T&#257;ibangp&#257;nda l&#257;knaba
+shinkhiba adu nongmadon’gi p&#257;okholloishingda natte, masigi maramda
+eikhoina ng&#257;ngli.&nbsp;<a name=HebR2v6></a><sup>6&nbsp;</sup>Adubu
+kan&#257;gumba amana phongdoklaba mapham ama lei:</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Karamba meeoibano nah&#257;kna makhoigidamak khanbiba,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;nangna kanbiba meegi Mach&#257;nip&#257;do?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR2v7></a><span
+class=auto-style11><sup>7&nbsp;</sup>Nah&#257;kna mah&#257;kpu nongmadon’gi
+p&#257;okholloishingdagi khajik nemna shemkhi;</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;nah&#257;kna makhoibu matik-mang&#257;l amasung
+ik&#257;i-khumnabaga loinana luhup upkhi</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR2v8></a><span
+class=auto-style11><sup>8&nbsp;</sup>Amasung pot pumnamak makhoigi khuya
+kh&#257;da thamkhi.&quot;</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><a name=HebR2v9></a><span
+style='color:windowtext'>Makhoigi khuya kh&#257;da pot pumnamak thambada,
+makhoigi oiba pot amatta Mapurenna chitthade. Adum oina houjik matam asida, pot
+khudingmak makhoigi oiba eikhoina uba ngamde. <sup>9</sup> Adubu nongmadon’gi
+p&#257;okholloishingdagi khajik nemna matam kharagidamak shemkhiba, eikhoina
+uba ngammi, houjikti matik mang&#257;l amasung ik&#257;i khumnabaga loina luhup
+uple maramdi mah&#257;k ashiba nangkhi, maram asina Mapuren’gi thouj&#257;lna
+mah&#257;kna mee pumnamakkidamak ashiba mah&#257;o tangkhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR2v10></a><span
+class=auto-style11><sup>10&nbsp;</sup>Matik mang&#257;lda mach&#257;nipa
+amasung macha nupi may&#257;m purakpa asida, Mapuren’gidamak amasung
+mah&#257;kki map&#257;nna leiriba pumnamak maram chap ch&#257;na, mah&#257;kna
+aw&#257;ba kh&#257;ngkhiba adugi map&#257;nna makhoigi ar&#257;n-khubham
+thour&#257;ng l&#257;ngbire.&nbsp;<a name=HebR2v11></a><sup>11&nbsp;</sup>Adubu
+meebu ashengba oihalliba mah&#257;k amasung ashengba oiraba makhoi imung amatta
+oire. Aduna makhoibu ichin-in&#257;o amasung ichal-iche h&#257;ina Jishu na
+kouba ik&#257;ikhide.&nbsp;<a name=HebR2v12></a><sup>12&nbsp;</sup>Mah&#257;kna
+h&#257;i,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Eina nanggi ming eigi ichin-in&#257;o amasung ichal-icheshingda
+l&#257;othokkani;</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>Meey&#257;m tinnaba maphamda eina nanggi th&#257;gat eshei
+shakkani.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR2v13></a><span
+class=auto-style11><sup>13&nbsp;</sup>Aduga<sup>&nbsp;</sup>amuk hanna,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;“Eigi th&#257;jaba mangonda thamgani.&quot;</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>Aduga amuk mah&#257;kna h&#257;i,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;“Ei asida lei, amasung ang&#257;ngshing asi Mapurenna
+eingonda pibire.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR2v14></a><span
+class=auto-style11><sup>14&nbsp;</sup>Ang&#257;ngshing hakch&#257;ng amasung ee
+y&#257;oba maramna, mah&#257;kna meeoiba makhoida sharuk y&#257;khi madudi
+mah&#257;kki shibana ashibagi p&#257;nggal p&#257;iriba mah&#257;kki
+p&#257;nggal thudeknabani – madu, phattaba mabuni –&nbsp;<a name=HebR2v15></a><sup>15&nbsp;</sup>ashibagi
+akibana ph&#257;duna thamliba makhoibu th&#257;doknabani.&nbsp;<a
+name=HebR2v16></a><sup>16&nbsp;</sup>Maram asina mah&#257;kna mateng
+p&#257;ngkhiba adu nongmadon’gi p&#257;okholloishinggidamak amatta natte, adubu
+Abraham gi macha-mashushing makhoigidamakni.&nbsp;<a name=HebR2v17></a><sup>17&nbsp;</sup>Maram
+asigidamak maram khudingda meeoiba amaga chap m&#257;nnana, mah&#257;k makhoiga
+m&#257;nnaba oirakpa t&#257;khi, maramdi mah&#257;k Mapurenda meenungshi heiba
+amasung th&#257;jaba y&#257;ba athoiba am&#257;iba oinabani, aduga mah&#257;kna
+meeshinggi ayol-ar&#257;n’gidamak ushin oiba ngamnabani.&nbsp;<a name=HebR2v18></a><sup>18&nbsp;</sup>Maramdi
+mah&#257;kpu themba matamda mah&#257;k aw&#257;ba kh&#257;ngkhi, athemba
+nangliba makhoigi mateng mah&#257;kna p&#257;ngba ngammi.</span></p>
+
+<h2><a name=HebR3></a><span class=auto-style11><span lang=EN-US
+style='color:windowtext'>Jishu na Moses tagi Ch&#257;oba Helli</span></span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span class=auto-style11><span
+style='font-size:22.0pt'>3</span></span>&nbsp;<a name=HebR3v1></a><span
+class=auto-style11><sup>1&nbsp;</sup>Maram asina, nongmadondagi kourakpada
+sharuk y&#257;riba, ashengba ichin-in&#257;osha, Jishu da nakhoigi pukning
+w&#257;khal thammu, mangonda eikhoigi p&#257;khon chatpa amasung athoiba
+am&#257;iba oibagi pham asibu mashing th&#257;bi.&nbsp;<a name=HebR3v2></a><sup>2&nbsp;</sup>Moses
+na Mapuren’gi shangda th&#257;jaba y&#257;ba ama oikhibagumna, Jishu
+mah&#257;kpu pham h&#257;ppiba mangonda th&#257;jaba chetna thamkhi.&nbsp;<a
+name=HebR3v3></a><sup>3&nbsp;</sup>Yum sh&#257;ba meena yum adudagi thoidok
+hendokna ik&#257;i khumnaba phangbagum, Moses tagi thoidok hendokna Jishu na
+ik&#257;i khumnabagi matik ch&#257;ba phangkhi.&nbsp;<a name=HebR3v4></a><sup>4</sup>&nbsp;Maramdi
+yum khuding kan&#257;gumba amana sh&#257;i, adubu Mapurendi pumnamakpu
+sh&#257;biba mapuni.&nbsp;<a name=HebR3v5></a><sup>5 “</sup>Mapuren’gi shang
+pumnamakta Moses th&#257;jaba y&#257;ba man&#257;i ama oikhi,” Mapurenna tungda
+kari h&#257;igani h&#257;ibagi Sh&#257;khi Piba mah&#257;kna pukhi.&nbsp;<a
+name=HebR3v6></a><sup>6&nbsp;</sup>Adubu Khrista di Mapuren’gi shanggi mathakta
+leiriba mach&#257;nipa oiduna achetpa th&#257;jaba y&#257;ba ama oikhi. Aduga
+karigumba eikhoina eikhoigi th&#257;jariba amasung matik mang&#257;lgi tarang
+tarangna ningjaba aduda chetna konduna leirabadi, eikhoi mah&#257;kki shang adu
+oire.</span></p>
+
+<h2><span lang=EN-US>Th&#257;jadabashinggi M&#257;yokta Chekshinnaba H&#257;iba</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR3v7></a><span
+class=auto-style11><sup>7&nbsp;</sup>Aduna, Thaw&#257;i Ashengbana
+h&#257;ibagum:</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Ngasi, karigumba nakhoina mah&#257;kki khonjel t&#257;raba,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'>&nbsp;<a name=HebR3v8></a><span
+class=auto-style11><sup>8&nbsp;</sup>Nakhoigi thammoi kan’ganu</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>Nakhoina h&#257;iba indringeida toukhibagum,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Leikangl&#257;da nakhoigi ch&#257;ngyeng toukhiba matamda,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR3v9></a><span
+class=auto-style11><sup>9&nbsp;</sup>mapham aduda nakhoigi napa-napushingna
+eibu ch&#257;ngyeng toukhi,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Makhoina chahi niphu eina toukhiba adu urabasu.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR3v10></a><span
+class=auto-style11><sup>10&nbsp;</sup>Aduna eina meerol aduda sh&#257;okhi.</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Eina h&#257;irammi, ‘Makhoigi thammoi matam apumbada
+leithoktuna chatli,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>Amasung makhoina eigi lambishing khangba ngamde.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR3v11></a><span
+class=auto-style11><sup>11&nbsp;</sup>Aduna eigi sh&#257;obada eina
+w&#257;shaktuna l&#257;othokkhi,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;‘Makhoi keidoungeida eigi potth&#257;bada changloi.&quot;”</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR3v12></a><span
+class=auto-style11><sup>12&nbsp;</sup>Ichin-in&#257;osha, masi yeng’u, madudi
+nakhoi kana amata, ahingba Mapurendagi m&#257;i onduna chatkhigadaba,
+ayol-ar&#257;n chenba, th&#257;jadaba thammoi chen’ganu.&nbsp;<a name=HebR3v13></a><sup>13&nbsp;</sup>Adubu
+“Ngasi” Kouba numit leiriba makhei, numit khuding amana amabu pukning
+thougatnou, adu oirabadi ayol-ar&#257;n’gi lounambana nakhoi kana amatagi
+pukning kalhanba ngamloi.&nbsp;<a name=HebR3v14></a><sup>14&nbsp;</sup>Eikhoina
+hourakpadagi th&#257;jaba aduda aroiba ph&#257;oba chetna konduna leirabadi,
+eikhoi Khrista da sharuk y&#257;naba l&#257;kle.&nbsp;<a name=HebR3v15></a><sup>15&nbsp;</sup>Ashumna
+h&#257;ikhibagum:</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;“Ngasi, karigumba nakhoina mah&#257;kki khonjel
+t&#257;rabadi,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;nakhoigi thammoi kalhandraba</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;nakhoina h&#257;iba indaba matamda toukhibagum.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR3v16></a><span
+class=auto-style11><sup>16&nbsp;</sup>H&#257;iba t&#257;raga h&#257;iba
+inkhidaba makhoi adu kan&#257;no? Makhoi Moses na Egypt tagi puthoklakkhiba
+meeshingdu nattra?&nbsp;<a name=HebR3v17></a><sup>17&nbsp;</sup>Aduga<sup>&nbsp;</sup>mah&#257;kna
+makhoibu chahi niphu chupna sh&#257;okhiba nattra? Madu ayol-ar&#257;n touduna,
+makhoigi hakch&#257;ng leikangl&#257;da m&#257;ngkhiba meeshingdu nattra?&nbsp;<a
+name=HebR3v18></a><sup>18&nbsp;</sup>Makhoida Mapuren’gi h&#257;iba indrabadi
+mah&#257;kki potth&#257;bada makhoi keidoungeida changloi h&#257;ina Mapurenna
+h&#257;ikhidabra?&nbsp;<a name=HebR3v19></a><sup>19&nbsp;</sup>Makhoigi
+th&#257;jadaba maramna, makhoi changba ngamkhide h&#257;iba eina uba ngammi.</span></p>
+
+<h2><a name=HebR4></a><span class=auto-style11><span lang=EN-US
+style='color:windowtext'>Mapuren’gi Meeshinggidamak Potth&#257;ba Numit</span></span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span style='font-size:22.0pt'>4&nbsp;</span><a
+name=HebR4v1></a><sup>1&nbsp;</sup>Maram asina, mah&#257;kki potth&#257;bada
+changbagi w&#257;shak adu houjiksu leiriba maramna, eikhoi kana amatta Madudagi
+leihoudanaba eikhoi chekshinasi.&nbsp;<a name=HebR4v2></a><sup>2&nbsp;</sup>Maramdi
+makhoina phangkhibagum, eikhoida apha-w&#257;p&#257;o adu l&#257;othoklare:
+adubu makhoina t&#257;khiba w&#257;p&#257;o adu karisu k&#257;nnade, maramdi
+h&#257;iba inkhiba makhoigi th&#257;jaba adu makhoina sharuk
+y&#257;khide.&nbsp;<a name=HebR4v3></a><sup>3&nbsp;</sup>Mapurenna
+h&#257;ikhibagum, houjik th&#257;jaraba eikhoina potth&#257;ba aduda changle,</p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Aduna eigi ash&#257;obada eina w&#257;shak ama l&#257;othokkhi,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;‘Makhoi eigi potth&#257;bada keidoungei changloi.&quot;”</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>Adum oinamak t&#257;ibangp&#257;n leishembagi houduna mah&#257;kki
+thabak loishille.&nbsp;<a name=HebR4v4></a><sup>4&nbsp;</sup>Maramdi
+w&#257;heishing asi mapham amada taretnishuba numitki maramda mah&#257;kna
+h&#257;irammi, “Taretnishuba numitta Mapurenna mah&#257;kki thabak pumnamaktagi
+potth&#257;khi.&quot;&nbsp;<a name=HebR4v5></a><sup>5&nbsp;</sup>Aduga<sup>&nbsp;</sup>amuk
+hanna mathakki w&#257;heida mah&#257;kna h&#257;irammi, “Makhoi eigi
+potth&#257;bada khak changloi.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR4v6></a><span
+class=auto-style11><sup>6&nbsp;</sup>Maram asina potth&#257;ba aduda mee khara
+changgadaba leiba, amasung mam&#257;ngda apha-w&#257;p&#257;o shandokkhiba
+makhoina makhoigi h&#257;iba indaba maramna changba ngamkhide,&nbsp;<a
+name=HebR4v7></a><sup>7&nbsp;</sup>Mapurenna akhannaba numit ama amuk hanna
+leppire, madu “Ngasi” h&#257;ina koubire. Masi matam kuina leiraba matung David
+ki map&#257;nna mah&#257;kna toukhi, mam&#257;ngda pankhraba w&#257;heida:</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Ngasi, karigumba nakhoina mah&#257;kki khonjel t&#257;rabadi,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;nakhoigi thammoi kalhan’ganu.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR4v8></a><span
+class=auto-style11><sup>8&nbsp;</sup>Maramdi karigumba Joshua na makhoida
+potth&#257;ba piramllabadi, Mapurenna atoppa numit amagi maramda
+h&#257;iramloi.&nbsp;<a name=HebR4v9></a><sup>9&nbsp;</sup>Aduna Mapuren’gi
+meeshinggidamak potth&#257;ba numit ama leiri;&nbsp;<a name=HebR4v10></a><sup>10&nbsp;</sup>maramdi
+Mapuren’gi potth&#257;bada changba mee khuding, Mapurenna mah&#257;kki
+thabakshingdagi potth&#257;khibagum, makhoisu makhoigi thabaktagi
+potth&#257;i.&nbsp;<a name=HebR4v11></a><sup>11&nbsp;</sup>Maram asina
+potth&#257;ba aduda changnaba ngamba makhei hotnasi, aduna h&#257;iba indaba
+makhoigi matou iduna kana amatta m&#257;ngdasanu.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR4v12></a><span
+class=auto-style11><sup>12&nbsp;</sup>Maramdi Mapuren’gi w&#257;di ahingbani
+amasung thabak toui. Thaw&#257;i amasung y&#257;ibi, lu-tong amasung
+sharu-shay&#257;ng ph&#257;oba kh&#257;idokpa ngamba, maya ani p&#257;nba
+th&#257;ngsh&#257;ng dagi henna thoui; maduna w&#257;khal amasung thammoida
+chelliba pukchel w&#257;yen toui.&nbsp;<a name=HebR4v13></a><sup>13&nbsp;</sup>Khutshemda
+leiriba apumba Mapuren’gi mityengdagi lotpa ngamde. Mah&#257;kki mityeng
+m&#257;ngda pot pumnamak ih&#257;ng h&#257;ngdoktuna lei amasung lotpa ngamde,
+mangonda eikhoina toukhiba thabak khudinggi maram pigani.</span></p>
+
+<h2><span lang=EN-US>Jishu Khw&#257;idagi Ch&#257;oba Athoiba Am&#257;ibani</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR4v14></a><span
+class=auto-style11><sup>14&nbsp;</sup>Maram asina, nongmadonda k&#257;khraba
+eikhoigi achouba athoiba am&#257;iba, Mapuren’gi mach&#257;nipa Jishu leiba
+maramna, eikhoi eikhoina phangjaraba th&#257;jaba aduda chetna konduna
+leisi.&nbsp;<a name=HebR4v15></a><sup>15&nbsp;</sup>Maramdi eikhoigi ashonbada
+mateng p&#257;ngba ngamloidaba athoiba am&#257;iba eikhoigi leitaba natte,
+adubu eikhoina thengnakhiba athemba pumnamak thengnaraba – adum oinamak
+ayol-ar&#257;n amatta toukhidaba, ama eikhoigi lei.&nbsp;<a name=HebR4v16></a><sup>16&nbsp;</sup>Aduna
+eikhoi Mapuren’gi thouj&#257;lgi phamb&#257;l aduda achetpa th&#257;jabaga
+loinana changjasi, aduga eikhoigi aw&#257;tpa matamda eikhoigi iteng
+p&#257;ngnaba eikhoina meenungshi amasung thouj&#257;l phangba ngamgani.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;line-height:normal'><a name=HebR5></a><span
+class=auto-style11><span style='font-size:22.0pt'>5</span></span>&nbsp;<a
+name=HebR5v1></a><span class=auto-style11><sup>1&nbsp;</sup>Athoiba am&#257;iba
+khuding meeshinggi maraktagi khalli amasung Mapuren ga mari leinaba pinaba,
+khudol katnaba amasung ayol-ar&#257;n’gi ushin katnaba, meeshinggi mahut
+shinaba pham h&#257;ppi.&nbsp;<a name=HebR5v2></a><sup>2&nbsp;</sup>Khangdaba
+amasung th&#257;doktuna chatliba meeshingda mah&#257;kna mateng p&#257;ngba
+ngammi, maramdi mah&#257;k mash&#257;mak sholli.&nbsp;<a name=HebR5v3></a><sup>3&nbsp;</sup>Maram
+asina mah&#257;k mash&#257;gi ayol-ar&#257;n amasung meegi
+ayol-ar&#257;n’gidamak ushin mah&#257;kna katli.&nbsp;<a name=HebR5v4></a><sup>4&nbsp;</sup>Aduga<sup>&nbsp;</sup>kana
+amattana mash&#257;gi mathakta ik&#257;i khumnaba asi loude, adubu Aron na
+phangkhibagum, Mapurenna kourakpada mah&#257;kna madu phang’i.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR5v5></a><span
+class=auto-style11><sup>5&nbsp;</sup>Masiga m&#257;nnaba ma’ongda, Khrista na
+athoiba am&#257;iba ama oibagi matik mang&#257;l mash&#257;na loukhide. Adubu
+Mapurenna mangonda h&#257;irammi,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Nang eigi ich&#257;nip&#257;ni;</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Ngasi ei nanggi napa oire.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR5v6></a><span
+class=auto-style11><sup>6&nbsp;</sup>Aduga<sup>&nbsp;</sup>mah&#257;kna atoppa
+mapham amada h&#257;i,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Nang matam apumbagi oiba am&#257;iba amani,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Melchizedek ki marida.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR5v7></a><span
+class=auto-style11><sup>7</sup>&nbsp;Jishu na m&#257;lemda hinglingeigi
+matamda, Jishu na kappa amasung mitta pi t&#257;duna mah&#257;kpu shibadagi
+kanbiba ngamgadaba mangonda h&#257;ijaba amasung nonjabaga loinana nijakhi,
+aduga mah&#257;kki h&#257;iba t&#257;khi maramdi mah&#257;kna ik&#257;i
+khumnabaga loinana shinnakhi.&nbsp;<a name=HebR5v8></a><sup>8&nbsp;</sup>Macha
+nipa aduna mah&#257;k h&#257;iba inba oijarabasu, mah&#257;kna khangkhiba
+aw&#257;ba adudagi h&#257;iba inba tamkhi&nbsp;<a name=HebR5v9></a><sup>9</sup>&nbsp;amasung
+mapung ph&#257;ba oiramlabasu, mah&#257;kki h&#257;iba inba pumnamakkidamak
+lomba n&#257;idaba ar&#257;n-khubhamgi mach&#257;k adu mah&#257;k
+oirakkhi&nbsp;<a name=HebR5v10></a><sup>10&nbsp;</sup>amasung Melchizedek ki
+marida mah&#257;kpu Mapurenna athoiba am&#257;iba oinaba shinkhi.</span></p>
+
+<h2><span lang=EN-US>Turibashingbu Chekshinba H&#257;iba</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR5v11></a><span
+class=auto-style11><sup>11&nbsp;</sup>Masigi maramda eikhoina h&#257;igadaba
+y&#257;mna lei, adubu masi nakhoida mayek shengnaba hotnaba y&#257;mna w&#257;i
+maramdi nakhoi khangba ngamnaba hotnade.&nbsp;<a name=HebR5v12></a><sup>12&nbsp;</sup>Th&#257;ngei
+shengna,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN>Houjik
+nakhoi tambiba mee oipham thoklabani, nakhoidi kan&#257;gumba amana makoktagi
+houduna Mapuren’gi icham chamba achumbashing adu tambiba mathou t&#257;ri.
+Nakhoi shanggom thakpa t&#257;ri, akanba chinj&#257;k ch&#257;ba ngamloi!&nbsp;<a
+name=HebR5v13></a><sup>13&nbsp;</sup>Shanggom thaktuna hingliba makhoi,
+ang&#257;ng macha oiri, y&#257;irol chenbagi maramda tambiba loushinba
+ngamloi.&nbsp;<a name=HebR5v14></a><sup>14&nbsp;</sup>Adubu akanba
+chinj&#257;kti mapung ph&#257;rabashing makhoigidamakni, makhoi phattabadagi
+aphaba kh&#257;idokpa ngamnaba leppa leitana mash&#257;bu tambi</span>.</p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;line-height:normal'><a name=HebR6></a><span
+class=auto-style11><span style='font-size:22.0pt'>6&nbsp;</span><a
+name=HebR6v1></a><sup>1&nbsp;</sup>Maram asina, ashibada chingba pukning
+hongbagi yumpham oiriba thabak adu amuk hanna hotnadanaba, eikhoi Khrista gi
+maramda icham chamba tambiba, amasung Mapurenda th&#257;jabadagi, mapung
+ph&#257;baromdagi mang thana changshinsi,&nbsp;<a name=HebR6v2></a><sup>2&nbsp;</sup>isha
+shengdokpa, khut thamba, ashiba hinggatpa, amasung lomba n&#257;idaba
+w&#257;yen h&#257;iribashing asidagi mang thana chatnaba hotnasi.&nbsp;<a
+name=HebR6v3></a><sup>3&nbsp;</sup>Mapurenna ay&#257;ba pibirabadi, eikhoina
+madu tougani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR6v4></a><span
+class=auto-style11><sup>4&nbsp;</sup>Mang&#257;l phangluraba, nongmadon’gi
+khudol mah&#257;o tangluraba, Thaw&#257;i Ashengbada sharuk y&#257;ruraba
+meeshinggidamak masi oithokpa y&#257;roi,&nbsp;<a name=HebR6v5></a><sup>5&nbsp;</sup>Mapuren’gi
+y&#257;w&#257;gi aphaba amasung tungda l&#257;kkadaba matamgi p&#257;nggal
+mah&#257;o tanglaba&nbsp;<a name=HebR6v6></a><sup>6&nbsp;</sup>amasung leikha
+t&#257;duna turaba meeshing asibu, amuk pukning honghanba keidoungeida ngamloi.
+Makhoigi am&#257;ngba oinaba, makhoina Mapuren’gi Mach&#257;nip&#257;bu amuk
+hanna h&#257;tli amasung mah&#257;kpu meey&#257;m m&#257;ngda ik&#257;iba
+nanghalli.&nbsp;<a name=HebR6v7></a><sup>7&nbsp;</sup>Nonggi ishing thakpa lam
+aduda nong toina chui amasung mahei-maronggi katnapot aduna kannanaba
+th&#257;khiba makhoigidamak mahei marong loknaba makhoina Mapuren’gi
+thouj&#257;l phang’i.&nbsp;<a name=HebR6v8></a><sup>8&nbsp;</sup>Adubu
+tingkhanggi mahei-maronggi katnapot thokpa lam arembani amasung tumna
+m&#257;nghankhiba y&#257;bagi khudong thiba lei. Aroibada madu meina tumna
+ch&#257;kkani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR6v9></a><span
+class=auto-style11><sup>9&nbsp;</sup>Eikhoina asumna ng&#257;lbasu, nungshiraba
+marupshing, nakhoigi mat&#257;ngda aphaba maram – ar&#257;n-khubhamga mari
+leinaba maramshing, lei h&#257;iba eikhoi th&#257;jei.&nbsp;<a name=HebR6v10></a><sup>10&nbsp;</sup>Mapuren
+achumba toudaba natte; adubu nakhoigi thabak amasung nakhoina meegi mateng
+p&#257;ngkhiba amasung leptana p&#257;ngliba mateng aduna mangonda utliba
+nungshiba adu mah&#257;kna k&#257;othokloi.&nbsp;<a name=HebR6v11></a><sup>11&nbsp;</sup>Aroiba
+ph&#257;ona nakhoi khudingna masi hei-shingna nakhoi khudingna utpa eikhoina
+p&#257;mmi, aduga nakhoina tarang tarangna ningjariba adu mapung ph&#257;na uba
+ngamgani.&nbsp;<a name=HebR6v12></a><sup>12&nbsp;</sup>Nakhoi natan tanba
+eikhoina p&#257;mde, adubu w&#257;shaklambashing adubu th&#257;jaba amasung
+kh&#257;ngba kanbagi map&#257;nna phangba ngamkhiba makhoigi matou tammu.</span></p>
+
+<h2><span lang=EN-US>Mapuren’gi W&#257;shak Shoidana Oigani</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR6v13></a><span
+class=auto-style11><sup>13&nbsp;</sup>Leishemba mapuna Abraham da w&#257;shakpa
+matamda, mangondagi henna ch&#257;oba kana amatta leitaba maramna mah&#257;k
+mash&#257;mak panduna w&#257;shakkhi,&nbsp;<a name=HebR6v14></a><sup>14&nbsp;</sup>asumna
+h&#257;irammi, “Eina nangbu shoidana thouj&#257;l pigani amasung nangonda
+ch&#257;rol may&#257;m pigani.&quot;&nbsp;<a name=HebR6v15></a><sup>15&nbsp;</sup>Aduga<sup>&nbsp;</sup>kh&#257;ngba
+kanna ng&#257;iraba matungda, w&#257;shakkhibashing adu Abraham na phangkhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR6v16></a><span
+class=auto-style11><sup>16&nbsp;</sup>Meeshingna w&#257;shakpada makhoidagi
+ch&#257;oba henba kan&#257;gumba panduna w&#257;shaknei, w&#257;shak aduna
+h&#257;iriba wa adu achumba thok’halli amasung marei yetnaba thok’halli.&nbsp;<a
+name=HebR6v17></a><sup>17&nbsp;</sup>Maramdi w&#257;shak amaga loinana ashengba
+oihallaba w&#257;shakkhiba w&#257;pham, hongba n&#257;idraba mah&#257;kki
+thour&#257;ng adu mayek shengna yumlep chara makhoida khanghanba Mapurenna
+p&#257;mmi.&nbsp;<a name=HebR6v18></a><sup>18&nbsp;</sup>Mapurenna masi toukhi
+maramdi hongba y&#257;daba ani khak, maduda Mapurenna oidaba ng&#257;ngba
+h&#257;ibasi oithokte, eikhoigi m&#257;ngda thamliba tarang tarangna ningjaba
+adu phangnaba chenthoklaba eikhoigi pukning y&#257;mna thougatpa
+phangnabani.&nbsp;<a name=HebR6v19></a><sup>19&nbsp;</sup>Thaw&#257;igidamak
+punduna thamba chuk amagum, khongpham chetpa amasung ashoi-ang&#257;m leitaba,
+eikhoigi tarang tarangna ningjaba lei. Masina m&#257;ikhan phi adugi maningda
+leiriba manunggi ashengba mapham aduda pushilli,&nbsp;<a name=HebR6v20></a><sup>20&nbsp;</sup>mapham
+aduda eikhoigi mang th&#257;khiba, Jishu na eikhoigi ihut shinduna changkhi.
+Mah&#257;k Melchizedek ki marida athoiba am&#257;iba ama matam chuppagi oire.</span></p>
+
+<h2><a name=HebR7></a><span class=auto-style11><span lang=EN-US
+style='color:windowtext'>Am&#257;iba Melchizedek</span></span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span style='font-size:22.0pt'>7&nbsp;</span><a
+name=HebR7v1></a><sup>1&nbsp;</sup>Melchizedek Salem gi ningthou amasung
+W&#257;ngthoiraba Mapuren’gi am&#257;iba oirammi. Ningthoushing m&#257;ithiba
+piramlaga hallakpada mah&#257;kna Abraham unakhi amasung mah&#257;kpu
+thouj&#257;l pikhi,&nbsp;<a name=HebR7v2></a><sup>2&nbsp;</sup>aduga<sup>&nbsp;</sup>Abraham
+na mah&#257;kki leijaba apumbagi sharuk tara mangonda pikhi. Ah&#257;nbada,
+Melchizedek ki ming, “y&#257;irol chenbagi ningthou” Koui; aduga, “Salem gi
+ningthou” h&#257;ibadi “ingthabagi ningthou.&quot;&nbsp;<a name=HebR7v3></a><sup>3&nbsp;</sup>Mapa-mama
+leite, P&#257;ri-puri leite, ahouba nattraga aroiba leite, Mapuren’gi
+Mach&#257;nip&#257;gi ma’ong loui, matam apumbagi am&#257;iba ama oikhi.</p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR7v4></a><span
+class=auto-style11><sup>4&nbsp;</sup>Mah&#257;k Kay&#257;muk ch&#257;okhi
+h&#257;iba w&#257;khal khallu: ipu Abraham ph&#257;obana mah&#257;kki
+lan-thumgi sharuk tara thokpa mangonda pikhi.&nbsp;<a name=HebR7v5></a><sup>5&nbsp;</sup>Houjik
+Levi gi ch&#257;rolshing meeshingdagi tara thokpagi ama khomjindanaba
+am&#257;ibashing oigadabani h&#257;ina w&#257;yen-k&#257;nglonna t&#257;k’i –
+madu Israel meey&#257;mdagini – makhoi Abraham gi ch&#257;rolshing
+oirabasu.&nbsp;<a name=HebR7v6></a><sup>6&nbsp;</sup>Adum oinamak mee asi Levi
+gi ch&#257;rol natte, adum oinamak tar&#257;gi sharuk ama Abraham dagi
+khomjinkhi amasung w&#257;shak p&#257;iriba Abraham bu mah&#257;kna
+thouj&#257;l pikhi.&nbsp;<sup>7</sup>&nbsp;Aduga chingnaba leitana, achoubana
+apikpabu thouj&#257;l pi.&nbsp;<a name=HebR7v8></a><sup>8&nbsp;</sup>W&#257;pham
+amada, shiramba meena tar&#257;gi sharuk ama khomkhi; adubu atoppa w&#257;pham
+amadana, hingli h&#257;ina l&#257;othoklamba mah&#257;kna.&nbsp;<a
+name=HebR7v9></a><sup>9&nbsp;</sup>Kan&#257;gumbana asumna h&#257;ibasu
+y&#257;i madudi sharuk tara thokpagi ama khomkhiba Levi na, Abraham gi
+map&#257;nna tara thokpagi sharuk ama pikhi,&nbsp;<a name=HebR7v10></a><sup>10&nbsp;</sup>maramdi
+Melchizedek na Abraham unaba matamda, Levi mah&#257;kki mapa-mapugi
+hakch&#257;ngda leirammi.</span></p>
+
+<h2><span lang=EN-US>Jishu Melchizedek ka M&#257;nnei</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR7v11></a><span
+class=auto-style11><sup>11&nbsp;</sup>Meeshingda pikhiba
+w&#257;yen-k&#257;nglon aduna am&#257;ibagi pham shemkhibani-Levi gi
+ch&#257;roldagi oirakpa am&#257;ibagi map&#257;nna mapung ph&#257;ba
+ngamlabadi, karigidamak atoppa am&#257;iba, Melchizedek ki mari, Aaron gi
+marida nattaba, ama l&#257;kpagi mathou t&#257;khi?&nbsp;<a name=HebR7v12></a><sup>12&nbsp;</sup>Am&#257;ibagi
+pham onba matamda, w&#257;yen-k&#257;nglonsu olli.&nbsp;<a name=HebR7v13></a><sup>13&nbsp;</sup>Mah&#257;kki
+maramda h&#257;iribashing asi atoppa sal&#257;i amagini, aduga k&#257;nglup
+adugi mee amattana khubham aduda thougal toukhide.&nbsp;<a name=HebR7v14></a><sup>14&nbsp;</sup>Maramdi
+eikhoigi Ipuren Judah gi ch&#257;roldagi l&#257;kkhi h&#257;iba mayek sheng’i,
+amasung phurup asiga mari leinana am&#257;ibagi mat&#257;ngda Moses na karisu
+h&#257;ide.&nbsp;<a name=HebR7v15></a><sup>15&nbsp;</sup>Aduna eikhoina
+h&#257;iriba w&#257;pham asi mayek shengle karigumba Melchizedek ka
+m&#257;nnaba am&#257;iba ama l&#257;klabadi,&nbsp;<a name=HebR7v16></a><sup>16&nbsp;</sup>P&#257;ri-purigi
+chatna-k&#257;nglon’gi matung inna am&#257;iba ama oirakpa nattaba adubu
+m&#257;ngba n&#257;idaba punsigi p&#257;nggalda yumpham oiduna oirakkhi.&nbsp;<a
+name=HebR7v17></a><sup>17&nbsp;</sup>Maramdi asumna l&#257;othok’i:</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Nangdi matam apumbagi oiba am&#257;ibani,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Melchizedek ki marida.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR7v18></a><span
+class=auto-style11><sup>18&nbsp;</sup>Mam&#257;ngda leiramba
+chatna-k&#257;nglon adu tong&#257;nna thamle maramdi madu map&#257;nggal sholli
+amasung k&#257;nnade&nbsp;<a name=HebR7v19></a><sup>19&nbsp;</sup>(maramdi
+w&#257;yen-k&#257;nglonna kari amatta mapung ph&#257;hanba ngamde), aduna khara
+henna phaba tarang tarangna ningjaba ama mashak t&#257;kle, madugi
+map&#257;nna eikhoi Mapurenda changjaba ngammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR7v20></a><span
+class=auto-style11><sup>20&nbsp;</sup>Aduga<sup>&nbsp;</sup>madu w&#257;shak
+ama y&#257;odana oide! Mee ateidi w&#257;shak amatta y&#257;odana
+am&#257;ibashing oirak’i,&nbsp;<a name=HebR7v21></a><sup>21&nbsp;</sup>adubu
+mah&#257;kti Mapurenna mangonda w&#257;shak amaga loina h&#257;iba matamda
+oirakkhi:</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Ipurenna w&#257;shakle</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Amasung mah&#257;kki w&#257;khal honglaroi:</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;nang matam chuppada am&#257;iba amani.&quot;”</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'>&nbsp;<a name=HebR7v22></a><span
+class=auto-style11><sup>22&nbsp;</sup>W&#257;shak asigi maramna, aphaba
+w&#257;lepnaba amagidamak Jishu na w&#257;lep shel oirakle.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR7v23></a><span
+class=auto-style11><sup>23&nbsp;</sup>Adugumba am&#257;ibashing y&#257;mna lei,
+makhoigi thabak leppa leitana pubadagi ashibana p&#257;nnaba pi;&nbsp;<a
+name=HebR7v24></a><sup>24&nbsp;</sup>adubu Jishu matam chuppagi hingba maramna,
+mah&#257;k lomba n&#257;idana am&#257;iba oibagi ngammi.&nbsp;<a name=HebR7v25></a><sup>25&nbsp;</sup>Maram
+asina mah&#257;kki map&#257;nna Mapuren’gi n&#257;kta l&#257;kpa makhei
+mah&#257;kna kanbiba ngammi. Maramdi mah&#257;k makhoigidamak matam apumbada
+h&#257;ijabinaba hingli.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR7v26></a><span
+class=auto-style11><sup>26&nbsp;</sup>Asigumba am&#257;iba asina eikhoigi
+aw&#257;tpashing th&#257;nggeishengna piba ngammi – mah&#257;k ashengbani,
+mar&#257;l leite, sheng’i, ayol-ar&#257;n toubashingdagi tong&#257;nna
+kh&#257;idoktuna lei, nongmadon apumbagi mathakta w&#257;ngna th&#257;nggatle.&nbsp;<a
+name=HebR7v27></a><sup>27&nbsp;</sup>Atoppa am&#257;ibashinggumna, mah&#257;k
+numit khudinggi ir&#257;t-pot, mah&#257;k mash&#257;gi ayol-ar&#257;n’gidamak,
+aduga meeshinggi ayol-ar&#257;n’gidamak katpa mathou t&#257;de. Mah&#257;k
+mash&#257;na mash&#257;bu amuktang katthokhiba matamda makhoigi
+ayol-ar&#257;nshinggidamak katle.&nbsp;<a name=HebR7v28></a><sup>28&nbsp;</sup>Maramdi
+w&#257;yen-k&#257;nglonna makhoigi ashonbada am&#257;iba h&#257;ppi; adubu
+w&#257;yen-k&#257;nglon’gi matungda l&#257;kpa, w&#257;shakna, matam apumbagi
+oina mapung ph&#257;na shemlaba, mach&#257;nipa adubu h&#257;ppi.</span></p>
+
+<h2><a name=HebR8></a><span class=auto-style11><span lang=EN-US
+style='color:windowtext'>Anouba W&#257;lepnabagi Athoiba Am&#257;iba</span></span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span class=auto-style11><span
+style='font-size:22.0pt'>8</span></span>&nbsp;<a name=HebR8v1></a><span
+class=auto-style11><sup>1&nbsp;</sup>Houjik eikhoina h&#257;iriba maru oiba
+w&#257;pham adu asini: nongmadonda Ingam-Ngambagi phamb&#257;lgi khut yet
+thangbada phamliba athoiba am&#257;iba ama eikhoigi lei,&nbsp;<a name=HebR8v2></a><sup>2</sup>&nbsp;aduga
+mah&#257;k ashengba mapham, Ipurenna shem-sh&#257;raba achumba l&#257;tnapung,
+meeoibagi icham chambana sh&#257;ba nattaba phamb&#257;lni.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR8v3></a><span
+class=auto-style11><sup>3</sup>&nbsp;Athoiba am&#257;iba khuding khudol pot
+amasung ir&#257;t-pot animak katnaba pham h&#257;ppi, aduna mah&#257;ksu
+karigumba khara katpa mathou t&#257;khi.&nbsp;<a name=HebR8v4></a><sup>4&nbsp;</sup>Karigumba
+mah&#257;k m&#257;lemda leiramlaba, mah&#257;k am&#257;iba ama oiramloi,
+maramdi w&#257;yen-k&#257;nglonna shinba khudol pot katnaba am&#257;ibashing
+leirammi.&nbsp;<a name=HebR8v5></a><sup>5&nbsp;</sup>Makhoina ashengba matam
+aduda thougal toui madu nongmadonda leiriba adugi ma’ongni amasung mamini.
+Maram asina Moses na l&#257;tnapung adu sh&#257;naba hotnaba matamda
+mah&#257;kpu chekshinnaba h&#257;irammi, “Chithekta utkhiba ma’ong aduga chap
+m&#257;nnana sh&#257;gadabani.&quot;&nbsp;<a name=HebR8v6></a><sup>6&nbsp;</sup>Adubu
+th&#257;nggeishengna, Jishu na phangkhiba thougal aduna makhoigi thougaldagi
+ch&#257;oba helli, mah&#257;k w&#257;lepnaba adugi meehutni, mahut aduna ariba
+adudagi ch&#257;oba helli, maramdi anouba w&#257;lepnaba asi henna phaba
+w&#257;shakpada yumpham oiduna sh&#257;gatli.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR8v7></a><span
+class=auto-style11><sup>7</sup>&nbsp;Maramdi karigumba Ah&#257;nbagi
+w&#257;lepnaba aduda ashoiba amatta leitrabadi, atoppa ama thibagi mathou
+t&#257;roi.&nbsp;<a name=HebR8v8></a><sup>8&nbsp;</sup>Adubu Ipurenna
+meeshingda ashoiba thengnakhi amasung h&#257;irammi:</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Numitshing l&#257;kli, Mapurenna l&#257;othok’i,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;eina anouba w&#257;lepnaba</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;shemgadaba matam</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>Israel gi meeshingga</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Amasung Judah gi meeshingga.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR8v9></a><span
+class=auto-style11><sup>9&nbsp;</sup>Madu w&#257;lepnabaga m&#257;nnaroi</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;eina ipa ipushingga loinana shemkhibadu</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>eina makhoigi khut p&#257;iduna</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Egypt tagi map&#257;nda puthoklakpada,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>Maramdi makhoi eigi w&#257;lepnabada</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;chetna th&#257;jaduna leikhide,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Aduna ei makhoidagi m&#257;i onduna leirammi</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>Ipurenna l&#257;othokkhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR8v10></a><span
+class=auto-style11><sup>10&nbsp;</sup>Israel gi meeshingga loinana eina
+shemgadaba w&#257;lepnaba adu asini</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Matam adugi matungda, Ipurenna l&#257;othok’i.</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>Eina eigi w&#257;yen-k&#257;nglon makhoigi w&#257;khalda
+h&#257;pkani</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Amasung makhoigi thammoida igani.</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>Ei makhoigi Mapuren oigani</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;aduga makhoina eigi mee oigani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR8v11></a><span
+class=auto-style11><sup>11&nbsp;</sup>Makhoina makhoigi keiroi leik&#257;ibu
+amuk tambiraroi,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Nattraga amana amada ‘Ipuren khang’u’ h&#257;iroi,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>Maramdi makhoina eibu khanggani,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Makhoigi marakta khw&#257;idagi apikpadagi khw&#257;idagi
+achouba ph&#257;obada.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR8v12></a><span
+class=auto-style11><sup>12&nbsp;</sup>Maramdi eina makhoigi phattabashing
+ng&#257;kpigani</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Amasung makhoigi ayol-ar&#257;n amuk hanna
+ningshingloi.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR8v13></a><span
+class=auto-style11><sup>13&nbsp;</sup>W&#257;lepnaba asibu mah&#257;kna
+“Anouba” Kouduna, ah&#257;nba adu k&#257;nnadaba oihalle; amasung
+k&#257;nnadaba amasung chatnaba y&#257;daba adu m&#257;nghankhigani.</span></p>
+
+<h2><a name=HebR9></a><span class=auto-style11><span lang=EN-US
+style='color:windowtext'>M&#257;lemgi Oiba L&#257;tnapungda Khurumba</span></span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span class=auto-style11><span
+style='font-size:22.0pt'>9</span></span>&nbsp;<a name=HebR9v1></a><span
+class=auto-style11><sup>1&nbsp;</sup>Khurumba amasung m&#257;lemgi oiba
+ashengba maphamgidamak anouba w&#257;lepnabagi chatna-k&#257;nglon
+leirammi.&nbsp;<a name=HebR9v2></a><sup>2&nbsp;</sup>L&#257;tnapung shemduna
+thanammi. Madugi ah&#257;nba k&#257;da th&#257;omei makhong amasung katthoklaba
+tal mathakta thamba phal amaga leirammi; madu ashengba mapham h&#257;ina
+khangnei.&nbsp;<a name=HebR9v3></a><sup>3</sup>&nbsp;Anishuba m&#257;ikhan
+phigi marumda Khw&#257;idagi Ashengba Mapham h&#257;ina kouba ama
+leirammi,&nbsp;<a name=HebR9v4></a><sup>4&nbsp;</sup>Maduda manam nungshiba
+y&#257;oba san&#257;gi chaphu amasung san&#257;na yomba w&#257;lepnabagi
+khubham thanammi. W&#257;lepnabagi khubham aduda san&#257;na sh&#257;ba manna
+gi chaphu, Aaron gi mayol chonglaba cheishu, amasung w&#257;lepnabagi nunggi
+korb&#257;k h&#257;plammi.&nbsp;<a name=HebR9v5></a><sup>5&nbsp;</sup>Khubham
+adugi mathakta matik mang&#257;lgi nongmadon’gi p&#257;okholloi kharub anina
+ushin shinabagi kupshilliba adugi mathakta khanduna leirammi. Adubu masigi
+maramda eikhoi houjik mamut shuna khannaba ngamloi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR9v6></a><span
+class=auto-style11><sup>6&nbsp;</sup>Pumnamak thour&#257;ng l&#257;ngba
+loirabada, am&#257;ibana thougal touba map&#257;n thangba k&#257;da toina
+chang’i.&nbsp;<a name=HebR9v7></a><sup>7&nbsp;</sup>Adubu manung thangba ka
+aduda athoiba am&#257;iba khaktana chang’i, amasung madu chahi amada amuktang
+chang’i, amasung ee y&#257;odaba y&#257;de, madu mah&#257;k mas&#257;gidamak
+amasung meeshinggi khangdana toukhiba ayol-ar&#257;n’gidamakni.&nbsp;<a
+name=HebR9v8></a><sup>8&nbsp;</sup>Thaw&#257;i Ashengbana masigi map&#257;nna
+utli madudi Ah&#257;nbagi l&#257;tnapung adu mathou touriba maramna,
+Khw&#257;idagi Ashengba Mapham adu phongdoktri.&nbsp;<a name=HebR9v9></a><sup>9&nbsp;</sup>Masi
+houjik oiriba phibham asi utnabagi khudam amani, katliba khudol pot amasung
+ir&#257;t-potshing aduna khurumliba meeshinggi pukning w&#257;khal shenghanba
+ngamdri.&nbsp;<a name=HebR9v10></a><sup>10&nbsp;</sup>Makhoi adu
+ch&#257;na-thaknaba amasung l&#257;ining l&#257;ishon gi ch&#257;mthokpa
+khaktani – map&#257;n thonggi chatna-k&#257;nglon aduna anouba adugi matam
+youraktriba ph&#257;oba chatnarammi.</span></p>
+
+<h2><span lang=EN-US>Khrista gi Ee</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR9v11></a><span
+class=auto-style11><sup>11&nbsp;</sup>Adubu houjik leiriba aphaba thabakshing
+asigi athoiba am&#257;iba oina Khrista na l&#257;klamba matamda, meeoibagi
+khutna sh&#257;ba nattaba, t&#257;ibangp&#257;n leishembagi sharuk nattaba,
+henna ch&#257;oba amasung henna mapung ph&#257;na sh&#257;ba unapham shang
+manungda changkhi.&nbsp;<a name=HebR9v12></a><sup>12&nbsp;</sup>Hameng amasung
+shan&#257;ogi eena mah&#257;k changkhide; adubu mah&#257;kna Khw&#257;idagi
+Ashengba Mapham aduda amuktang mash&#257;gi eegi map&#257;nna changkhi, maduna
+lomba n&#257;idaba handokpiba phanghalle.&nbsp;<a name=HebR9v13></a><sup>13&nbsp;</sup>Hameng
+amasung shan l&#257;bagi eena amasung shan h&#257;tamgi ut ch&#257;iduna tou
+toubagi matung inna shengdaba makhoibu shengdok’i aduga makhoi map&#257;n
+thonggi oina sheng’i.&nbsp;<a name=HebR9v14></a><sup>14&nbsp;</sup>Hingliba
+Mapurenbu eikhoina thougal touba y&#257;naba, ashibada t&#257;hanba eikhoigi
+pukning w&#257;khalbu shengdokpa, lomba n&#257;idaba Thaw&#257;igi map&#257;nna
+mash&#257;bu amakpa leitana Mapurenda katkhiba, Khrista gi ee aduna kay&#257;gi
+matik hen’gani!</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR9v15></a><span
+class=auto-style11><sup>15&nbsp;</sup>Maram asigidamak, koubiraba makhoina
+w&#257;shaktuna thamlaba lomba n&#257;idana p&#257;llugadaba mapham phangba
+ngamnaba – mah&#257;kna ushin oina makhoina ah&#257;nba w&#257;lepnaba adugi
+makh&#257;da toukhiba ayol-ar&#257;nshingdagi handokpinabani, Khrista anouba
+w&#257;lepnabagi t&#257;ishinnabani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR9v16></a><span
+class=auto-style11><sup>16&nbsp;</sup>Mash&#257;gi aningba adugi mat&#257;ngda,
+shibikhiba mah&#257;kna karigidamak madu toukhibano h&#257;iba maram t&#257;kpa
+t&#257;i,&nbsp;<a name=HebR9v17></a><sup>17&nbsp;</sup>maramdi kan&#257;gumba
+amana shiraba matungda aningba adu mathou toui; mah&#257;kna hinglingeida
+keidoungeida khennaba leite.&nbsp;<a name=HebR9v18></a><sup>18&nbsp;</sup>Maram
+asina ah&#257;nbagi w&#257;lepnaba adu ee y&#257;odana k&#257;nnaba
+ngamkhide.&nbsp;<a name=HebR9v19></a><sup>19&nbsp;</sup>Moses na
+w&#257;yen-k&#257;nglon’gi sharukshing l&#257;othokpada, shan&#257;ogi ee
+louduna, ishingga y&#257;nshinnaduna, angamba sha matu amasung manam nungshiba
+usha louduna l&#257;irik makol aduda amasung mee pumnamakta ch&#257;ikhi.&nbsp;<a
+name=HebR9v20></a><sup>20&nbsp;</sup>Mah&#257;kna h&#257;irammi, “Masi
+w&#257;lepnabagi eeni, Mapurenna y&#257;thang asina nakhoina ng&#257;knaba
+y&#257;thang pire.&quot;&nbsp;<a name=HebR9v21></a><sup>21&nbsp;</sup>Matou
+asumna, ee aduna l&#257;tnapung amasung tou toubada shijinnaba potchang
+khudingda ee aduna khiktok’i.&nbsp;<a name=HebR9v22></a><sup>22&nbsp;</sup>Th&#257;ngei
+shengna, w&#257;yen-k&#257;nglon’gi matung inna pot khuding shengdokapda ee
+chang’i, aduna ee t&#257;ba y&#257;odana kokpiba amatta leite.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR9v23></a><span
+class=auto-style11><sup>23&nbsp;</sup>Aduna masi changdaba y&#257;de, maramdi
+nongmadon’gi mami oiriba potshing asi katthokpashing asina shengdokpa
+t&#257;rammi, adubu nongmadon’gi oiba potshing asidagi henna phaba
+ir&#257;t--potshing asina shengdok’i.&nbsp;<a name=HebR9v24></a><sup>24&nbsp;</sup>Maramdi
+ashengba mapham adugi mami oiriba, meeoibagi khutna sh&#257;ba shangda Khrista
+changkhide; houjik eikhoigidamak Mapuren’gi m&#257;ngda leppinaba, mah&#257;k
+nongmadon adu makta changkhi.&nbsp;<a name=HebR9v25></a><sup>25&nbsp;</sup>Athoiba
+am&#257;ibana mash&#257;gi nattaba ee puduna chahi khuding hanjin-hanjin
+changbagumna, mah&#257;k nongmadonda changkhide.&nbsp;<a name=HebR9v26></a><sup>26&nbsp;</sup>Adu
+nattrabadi t&#257;ibangp&#257;n leishemkhiba matamdagi Khrista mashing
+kay&#257;rak aw&#257;ba kh&#257;nglamgani. Adubu Khrista masha katthoktuna,
+matam apumbagi oina ayol-ar&#257;n mutthatnaba mah&#257;kna amuktang
+uhanbire.&nbsp;<a name=HebR9v27></a><sup>27&nbsp;</sup>Mee pumnamak amuk shiba
+h&#257;ibasi shoidrabani, amasung adugi matungda w&#257;yen m&#257;ngda
+lepkani,&nbsp;<a name=HebR9v28></a><sup>28&nbsp;</sup>mee may&#257;mgi
+ayol-ar&#257;n pubinaba Khrista katthokle; amasung mah&#257;k amuk anirak shuna
+uhan’gani, ayol-ar&#257;n pubinaba natte, adubu mah&#257;kpu ng&#257;iriba
+makhoida ar&#257;n-khubham puraknabani.</span></p>
+
+<h2><a name=HebR10></a><span class=auto-style11><span lang=EN-US
+style='color:windowtext'>Mee Pumnamakkidamak Khrista na Amuktang Katthokle</span></span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span style='font-size:22.0pt'>10&nbsp;</span><a
+name=HebR10v1></a><sup>1&nbsp;</sup>W&#257;yen-k&#257;nglon asidi l&#257;kliba
+aphaba potki mamini – nakhoi ashengba natte. Maram asina, chahi khuding
+hanjin-hanjin, leppa n&#257;idana chap m&#257;nnaba ir&#257;t-pot katpagi
+map&#257;nna khurumba adugi man&#257;kta l&#257;kpashingbu keidoungeida mapung
+ph&#257;hanba ngamloi.&nbsp;<a name=HebR10v2></a><sup>2&nbsp;</sup>Adu
+nattrabadi, makhoi karigi ir&#257;t-pot katpa lepkhide? Maramdi khurumbashing
+matam chuppagi oina amuktang shenglamgani, makhoigi ayol-ar&#257;n’gi
+maramgidamak pukningda phattaba ph&#257;oramloi.&nbsp;<a name=HebR10v3></a><sup>3</sup>&nbsp;Adubu
+ir&#257;t--potshing katpa aduna chahi amagi manungda langjakhiba makhoigi ayol-ar&#257;n
+ningshingnabani.&nbsp;<a name=HebR10v4></a><sup>4</sup>&nbsp;Shan l&#257;ba
+amasung hamenggi eena ayol-ar&#257;n louthokpa h&#257;ibasi oithokte.</p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR10v5></a><span
+class=auto-style11><sup>5&nbsp;</sup>Maram asina, Khrista na
+t&#257;ibangp&#257;nda l&#257;kpa matamda, mah&#257;kna h&#257;irammi:</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Ir&#257;t pot amasung athenpot eina p&#257;mde,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Adubu eigidamak thour&#257;ng l&#257;nglaba hakch&#257;ng
+ama;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR10v6></a><span
+class=auto-style11><sup>6&nbsp;</sup>meida katpa athenpot amasung
+ir&#257;tpotta</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;nangna khoid&#257;de.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR10v7></a><span
+class=auto-style11><sup>7&nbsp;</sup>Aduga<sup>&nbsp;</sup>eina h&#257;irammi,
+‘Ei asida lei – l&#257;irik makol aduda eigi maramda iduna lei –</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Eigi Mapuren, nah&#257;kki aningba touba ei
+l&#257;kle.&quot;”</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR10v8></a><span
+class=auto-style11><sup>8&nbsp;</sup>Ah&#257;nbada mah&#257;kna h&#257;irammi,
+“Ir&#257;t-pot amasung athenpot, meida katpa athenpot amasung ayol-ar&#257;n’gi
+athen potshing eina p&#257;mde, amasung makhoida apenba leite” – makhoi
+w&#257;yen-k&#257;nglon’gi matung inna katpa oirabasu.&nbsp;<a name=HebR10v9></a><sup>9&nbsp;</sup>Aduga<sup>&nbsp;</sup>mah&#257;kna
+h&#257;irammi, “Ei asida lei, nah&#257;kki aningba touba ei l&#257;kle.&quot;
+Anishuba adu sh&#257;gatnaba mah&#257;kna ah&#257;nba adu tong&#257;nna
+thamkhi.&nbsp;<a name=HebR10v10></a><sup>10&nbsp;</sup>Amasung aningba aduna,
+pumnamakkidamak Jishu Khrista gi hakch&#257;ngbu ir&#257;t--pot oina
+katthokkhiba adugi map&#257;nna eikhoi ashengba oihalle.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR10v11></a><span
+class=auto-style11><sup>11&nbsp;</sup>Numit khuding am&#257;iba khudingna
+leptuna makhoigi l&#257;ininga-l&#257;ishon gi oiba mathou toukhi amasung chap
+m&#257;nnaba ir&#257;t--pot hanjin-hanjin katkhi, maduna makhoigi
+ayol-ar&#257;n kok’hanba ngamkhide.&nbsp;<a name=HebR10v12></a><sup>12&nbsp;</sup>Adubu
+am&#257;iba asina pumnamakkidamak amuktang ayol-ar&#257;n’gidamak
+ir&#257;t--pot ama katpa matamda, mah&#257;k Mapuren’gi khut yetthangbada
+phamkhi,&nbsp;<a name=HebR10v13></a><sup>13&nbsp;</sup>amasung matam adudagi
+mah&#257;kna mah&#257;kki yeknabashing mah&#257;kki khongnetpham oinaba
+ng&#257;iduna lei.&nbsp;<a name=HebR10v14></a><sup>14&nbsp;</sup>Maramdi
+ir&#257;tpa amana ashengba leptana oiribashing makhoibu matam chuppagi oina
+mapung ph&#257;ba oihalle.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR10v15></a><span
+class=auto-style11><sup>15&nbsp;</sup>Thaw&#257;i Ashengbana masigi maramda
+eikhoida khanghalli. Ah&#257;nbada mah&#257;kna h&#257;i:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR10v16></a><span
+class=auto-style11><sup>16 “</sup>Eina nakhoiga loinana shemgadaba
+w&#257;lepnaba adu asini</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Matam adugi matungda, Ipurenna h&#257;i.</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>Eina eigi w&#257;yen-k&#257;nglon makhoigi thammoida
+h&#257;pchinagani,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Amasung eina madu makhoigi pukning w&#257;khalda iduna
+thamgani.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR10v17></a><span
+class=auto-style11><sup>17&nbsp;</sup>Aduga<sup>&nbsp;</sup>mah&#257;kna makha
+t&#257;na h&#257;i:</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Makhoigi ayol-ar&#257;n amasung w&#257;yen y&#257;odaba
+thabakshing</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;eina amuk hanna ningshingloi.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR10v18></a><span
+class=auto-style11><sup>18&nbsp;</sup>Aduna h&#257;iribashing asibu kokpiba
+leiba maphamda, ayol-ar&#257;n’gidamak ir&#257;t- amuk mathou t&#257;raroi.</span></p>
+
+<h2><span lang=EN-US>Th&#257;jaba M&#257;nghanba Leitana Thamnaba Kouba</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR10v19></a><span
+class=auto-style11><sup>19&nbsp;</sup>Maram asina, ichin-in&#257;osha, Jishu gi
+eegi map&#257;nna Khw&#257;idagi Ashengba Maphamda changgani h&#257;ina
+eikhoigi achetpa th&#257;jaba lei,&nbsp;<a name=HebR10v20></a><sup>20&nbsp;</sup>m&#257;ikhum
+phi ph&#257;oduna eikhoigidamak anouba amasung ahingba lambi ama
+h&#257;ngdokle, madu mah&#257;kki hakch&#257;ngni,&nbsp;<a name=HebR10v21></a><sup>21&nbsp;</sup>aduna
+houjik eikhoigi achouba am&#257;iba ama Mapuren’gi shangda leiba maramna,&nbsp;<a
+name=HebR10v22></a><sup>22&nbsp;</sup>th&#257;jabadagi l&#257;kpa purakpa
+pukning shengba amasung achetpa th&#257;jabaga loinana amasung phattaba
+w&#257;khaldagi eikhoigi thammoi ee khikpiduna shengdokpa aduga loinana amasung
+ashengba ishingna eikhoigi hakch&#257;ng ch&#257;mthokpaga loinaba, eikhoi
+Mapuren’gi n&#257;kta changjasi.&nbsp;<a name=HebR10v23></a><sup>23&nbsp;</sup>Eikhoina
+phangjaraba tarang tarangna ningjaba aduda ap&#257;iba w&#257;khal leitana
+chetna eikhoi p&#257;isi, maramdi w&#257;shakkhiba mah&#257;k th&#257;jaba
+y&#257;i.&nbsp;<a name=HebR10v24></a><sup>24&nbsp;</sup>Aduga<sup>&nbsp;</sup>eikhoi
+amana amabu nungshinaba amasung aphaba thabakta matou karamna thougatkadage
+w&#257;khal tousi,&nbsp;<a name=HebR10v25></a><sup>25&nbsp;</sup>mee kharagi
+heinabigumna, tinnaba lepkanu, adubu amana amabu pukning thougatnou – amasung
+numit adu y&#257;mna thuna nakshillakpa nakhoina uba maramna henna toina tou.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR10v26></a><span
+class=auto-style11><sup>26&nbsp;</sup>Eikhoina achumbagi loushing phanglaba
+matungda, karigumba eikhoina khangna-khangna ayol-ar&#257;n tourabadi,
+ayol-ar&#257;n adugidamak ir&#257;tpa amatta leitre,&nbsp;<a name=HebR10v27></a><sup>27&nbsp;</sup>Adubu
+w&#257;yen numitta oigadaba akiba amasung Mapuren’gi yeknabashing meina tumna
+m&#257;nghan’gani.&nbsp;<a name=HebR10v28></a><sup>28&nbsp;</sup>Moses ki
+w&#257;yen-k&#257;nglon ng&#257;ktaba mee ani nattraga ahumna
+piba&nbsp;sh&#257;khigi maramna meenungshi y&#257;odana shikhi.&nbsp;<a
+name=HebR10v29></a><sup>29&nbsp;</sup>Mapuren’gi Mach&#257;nip&#257;bu khongna
+netkhiba, makhoibu shengdokpiba eegi w&#257;lepnaba adubu am&#257;ngba oina
+toukhiba, amasung thouj&#257;lgi Thaw&#257;ibu t&#257;thina toukhiba, makhoi
+adu kay&#257;gi matik tamthiba ma’ongda cheir&#257;k phanggani h&#257;iba
+nakhoi khangbra?&nbsp;<a name=HebR10v30></a><sup>30&nbsp;</sup>Maramdi masi
+h&#257;ikhiba meeshak adu eikhoina khang’i, “Laman khumba eigini; eina laman
+khumgani,” amasung amuk hanna, “Ipurenna mah&#257;kki meeshing w&#257;yen
+tougani.&quot;&nbsp;<a name=HebR10v31></a><sup>31&nbsp;</sup>Ahingba Mapuren’gi
+khutta t&#257;ba h&#257;ibasi y&#257;mna sh&#257;thiba pot amani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR10v32></a><span
+class=auto-style11><sup>32&nbsp;</sup>Nakhoina mang&#257;l phangkhiba
+ng&#257;llingei matam, nakhoina akanba aw&#257;ba thengnakhiba matam adu
+ningshing’u.&nbsp;<a name=HebR10v33></a><sup>33&nbsp;</sup>Karigumba matamda
+nakhoibu meey&#257;m m&#257;ngda ik&#257;iba nangkhi amasung otkhi; aduga
+atoppa matamda asumna aw&#257;ba nangkhiba meeshingga loinana nakhoi
+lepkhi.&nbsp;<a name=HebR10v34></a><sup>34&nbsp;</sup>Ph&#257;dok t&#257;duna
+leiriba meeshingga punna nakhoi aw&#257;ba nangkhi amasung nakhoigi lan-thum
+phajinbada nakhoina har&#257;ona y&#257;jakhi, maramdi henna phaba amasung matam 
+sh&#257;ngnana m&#257;ngdana leigadaba lan phanggani h&#257;iba nakhoi nash&#257;na
+khang’i.&nbsp;<a name=HebR10v35></a><sup>35&nbsp;</sup>Nakhoigi chetna
+th&#257;jaba arembada hundokkanu; mana ch&#257;oba pibigani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR10v36></a><span
+class=auto-style11><sup>36&nbsp;</sup>Nakhoi kh&#257;ngba kanba t&#257;i,
+maramdi nakhoina Mapuren’gi aningba touba loirabada, w&#257;shakkhiba adu
+nakhoina phanggani.&nbsp;<a name=HebR10v37></a><sup>37&nbsp;</sup>Maramdi,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Ng&#257;ih&#257;kki manungda,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;L&#257;kliba mah&#257;k l&#257;kkani</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Amasung thengloi.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'>&nbsp;<a
+name=HebR10v38></a><span class=auto-style11><sup>38&nbsp;</sup>Amasung,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;“Adubu eigi y&#257;irol chenbashing th&#257;jabagi
+map&#257;nna hinggani.</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Amasung eina apenba amatta leite</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Tung handuna chatpa meeshingda.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR10v39></a><span
+class=auto-style11><sup>39&nbsp;</sup>Adubu eikhoi tung handuna chatpa amasung
+m&#257;ngba y&#257;ba mee natte, adubu th&#257;jaba leiba amasung kanbiba
+phanglaba meeni.</span></p>
+
+<h2><a name=HebR11></a><span class=auto-style11><span lang=EN-US
+style='color:windowtext'>Thabak Y&#257;ona Th&#257;jaba</span></span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span class=auto-style11><span
+style='font-size:22.0pt'>11</span></span>&nbsp;<a name=HebR11v1></a><span
+class=auto-style11><sup>1&nbsp;</sup>Houjik karigumba ama eikhoina uba ngamdaba
+adu shoidana phanggani h&#257;ina eikhoina tarang tarangna ningjaba adu
+th&#257;jabani.&nbsp;<a name=HebR11v2></a><sup>2</sup>&nbsp;Th&#257;ina
+mam&#257;ngngeida masigidamak makhoibu mashing th&#257;khi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR11v3></a><span
+class=auto-style11><sup>3</sup>&nbsp;Th&#257;jabagi map&#257;nna
+t&#257;ibangp&#257;n asi Mapuren’gi y&#257;thangda shemkhi h&#257;iba khangba
+ngammi, aduna ukhiba adu uba ngamba adudagi shemkhide.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR11v4></a><span
+class=auto-style11><sup>4</sup>&nbsp;Th&#257;jabagi map&#257;nna Abel na Cain
+dagi henna phaba athenpot Mapurenda purakkhi. Mapurenna mah&#257;kki athen
+potki maramda aphaba h&#257;ibiba matamda, mah&#257;k th&#257;jabagi
+map&#257;nna y&#257;irol chenba oina mashing th&#257;khi. Aduga th&#257;jabagi
+map&#257;nna Abel na houjiksu wa ng&#257;ngli, mah&#257;k shikhraba
+ph&#257;oba.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR11v5></a><span
+class=auto-style11><sup>5&nbsp;</sup>Enoch<sup>&nbsp;</sup>ashiba nangdanaba,
+th&#257;jabagi map&#257;nna mah&#257;kpu punsi asidagi loukhatkhi, “Thibada
+mah&#257;k phangba ngamkhide, maramdi Mapurenna mah&#257;kpu loukhatkhi.&quot;
+Maramdi mah&#257;kpu loukhattringei mam&#257;ngda, mah&#257;kna Mapurenbu
+pelhankhi h&#257;ina mashing th&#257;khi.&nbsp;<a name=HebR11v6></a><sup>6&nbsp;</sup>Aduna
+th&#257;jaba y&#257;odana Mapuren pelhanba oithokte, maramdi mah&#257;kki
+man&#257;kta l&#257;kpa mee khuding mah&#257;k lei h&#257;iba th&#257;jaba
+t&#257;i amasung mah&#257;kpu khour&#257;ngna thijaba meeshingbu mah&#257;kna
+mana pibi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR11v7></a><span
+class=auto-style11><sup>7</sup>&nbsp;Th&#257;jabagi map&#257;nna Noah, mitna
+udabashing adugi maramda chekshinnaba h&#257;ibiba matamda, ashengba akibaga
+loinana mah&#257;kki imung kannaba hij&#257;o ama shemkhi. Mah&#257;kki
+th&#257;jabagi map&#257;nna mah&#257;kna t&#257;ibangp&#257;nbu mar&#257;l
+shikhi amasung th&#257;jaba adu ng&#257;ktuna y&#257;irol chenbagi yumlep chara
+oikhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR11v8></a><span
+class=auto-style11><sup>8&nbsp;</sup>Th&#257;jabagi map&#257;nna Abraham,
+mah&#257;kna konna phangjagadaba mah&#257;kki mareip&#257;k aduna chatnaba
+kouba matamda, mah&#257;k kad&#257;ida chatlibano h&#257;iba khangba
+ngamdrabasu, h&#257;iba inkhi amasung chatkhi.&nbsp;<a name=HebR11v9></a><sup>9&nbsp;</sup>Th&#257;jabagi
+map&#257;nna mah&#257;kna w&#257;shakkhiba lam aduda laml&#257;nba meetop ama
+oina mayum sh&#257;khi; mah&#257;k phina sh&#257;ba yumda leirammi, w&#257;shak
+adugi punna yumlep chara oiminnariba Isaac amasung Jacob su aduga m&#257;nnana
+toukhi.&nbsp;<a name=HebR11v10></a><sup>10&nbsp;</sup>Maramdi yumpham thonduna
+leiraba achouba khullen ama mah&#257;kna thirammi, </span><span
+class=auto-style11><span lang=EN-US>khullen</span> adugi ma’ong matou shemba
+amasung sh&#257;gatpa mah&#257;k Mapurenni.&nbsp;<a name=HebR11v11></a><sup>11&nbsp;</sup>Aduga<sup>&nbsp;</sup>th&#257;jabagi
+map&#257;nna ang&#257;ng pokpagi chahi hellaba Sarah ang&#257;ng pokpa ngamkhi
+maramdi mah&#257;kna w&#257;shak adu puriba th&#257;jaba chetpa meeshak amani
+h&#257;ina Abraham bu mashing th&#257;khi.&nbsp;<a name=HebR11v12></a><sup>12&nbsp;</sup>Aduna
+mee asidagi, ashiba amagum, m&#257;langda leiriba thaw&#257;nmich&#257;k
+amasung ch&#257;ngjourelgi torabanda t&#257;riba mashing thiba ngamlaroidaba
+leingoi mashinggum ch&#257;rolshing l&#257;kkhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR11v13></a><span
+class=auto-style11><sup>13&nbsp;</sup>H&#257;iriba meeoishing asi makhoina
+shiba ph&#257;oba th&#257;jabagi map&#257;nna hingkhi. W&#257;shakkhiba
+potshing adu makhoina phangba ngamkhi; makhoina uba khakta ngamkhi amasung
+ar&#257;ppadagi tar&#257;mna okkhi, makhoi m&#257;lemda meetopni amasung
+laml&#257;nbashingni h&#257;iba makhoina y&#257;jakhi.&nbsp;<a name=HebR11v14></a><sup>14&nbsp;</sup>H&#257;iribashing
+asi h&#257;ikhiba meeshingna uba ngamkhi madudi makhoi mash&#257;gi oiba
+leib&#257;k ama yenglammi.&nbsp;<a name=HebR11v15></a><sup>15&nbsp;</sup>Makhoina
+th&#257;doklamba leib&#257;k adugi maramda makhoi w&#257;khal touramlabadi,
+makhoi handuna chatpa y&#257;bagi khudong ch&#257;ba phanglamba y&#257;i.&nbsp;<a
+name=HebR11v16></a><sup>16&nbsp;</sup>Madugi mahutta, henna phaba
+leib&#257;k ama – nongmadon’gi oiba leib&#257;k, makhoina thirammi. Maram asina
+Mapuren makhoigi Mapurenni h&#257;iba koubada ik&#257;iba leikhide, maramdi
+makhoigidamak achouba khullen ama mah&#257;kna thour&#257;ng touduna thamle.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR11v17></a><span
+class=auto-style11><sup>17&nbsp;</sup>Th&#257;jabagi map&#257;nna Abraham,
+Mapurenna mah&#257;kpu ch&#257;ngyeng touba matamda, Isaac ir&#257;t--pot oina
+katthokkhi. W&#257;shakpa adubu illiba mah&#257;kna mah&#257;kki amatta
+ng&#257;iraba Mach&#257;nipa adu katthokkhi,&nbsp;<a name=HebR11v18></a><sup>18&nbsp;</sup>Mapurenna
+mangonda w&#257;shakkhiba oirabasu, “Ch&#257;rol makha t&#257;rakkadaba
+w&#257;shak adu Isaac ki map&#257;nnani.&quot;&nbsp;<a name=HebR11v19></a><sup>19&nbsp;</sup>Abraham
+na khangba ngamkhi madudi ashiba ph&#257;oba Mapurenna hinggatpa ngammi,
+amasung matou adugumna h&#257;irabada, mah&#257;kna Isaac ashibadagi amuk
+phangkhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR11v20></a><span
+class=auto-style11><sup>20&nbsp;</sup>Th&#257;jabagi map&#257;nna Isaac Jacob
+amasung Esau bu makhoina tungda oirakkadaba maramgi matung inna thouj&#257;l
+pikhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR11v21></a><span
+class=auto-style11><sup>21&nbsp;</sup>Th&#257;jabagi map&#257;nna Jacob,
+mah&#257;kna shiramd&#257;ida, Joseph ki macha khudingda thouj&#257;l pikhi,
+amasung mah&#257;kki cheishu matonda ng&#257;duna khurumkhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR11v22></a><span
+class=auto-style11><sup>22&nbsp;</sup>Th&#257;jabagi map&#257;nna Joseph,
+mah&#257;kna shiramd&#257;ida, Israel shingna Egypt tagi loi chatkadaba adugi
+maramda ng&#257;ngkhi amasung mah&#257;kki sharushing phumbagi mat&#257;ngda
+t&#257;kpikhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR11v23></a><span
+class=auto-style11><sup>23&nbsp;</sup>Th&#257;jabagi map&#257;nna Moses ki
+mama-map&#257;na mah&#257;kpu tha ahum mah&#257;k poklaba matungda lotkhi,
+maramdi mah&#257;k icham chamba ang&#257;ng natte h&#257;iba makhoina ukhi,
+amasung ningthougi y&#257;thang makhoina kikhide.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR11v24></a><span
+class=auto-style11><sup>24&nbsp;</sup>Th&#257;jabagi map&#257;nna Moses,
+mah&#257;k ch&#257;or&#257;kpa matamda, Pharaoh gi macha nupigi macha
+nip&#257;ni h&#257;iba y&#257;khide.&nbsp;<a name=HebR11v25></a><sup>25&nbsp;</sup>Ayol-ar&#257;n’gi
+ap&#257;mbada t&#257;oduna leibagi mahutta, Mapuren’gi meeshingga loinana
+mah&#257;kpu meena thina touba mah&#257;kna y&#257;khi.&nbsp;<a name=HebR11v26></a><sup>26&nbsp;</sup>Egypt
+ki lan-thum mashing th&#257;bagi mahutta, mah&#257;kna Khrista gidamak nangliba
+ik&#257;iba adu karisu khankhide, maramdi mah&#257;kna tungda phanggadaba mana
+adu yenglammi.&nbsp;<a name=HebR11v27></a><sup>27&nbsp;</sup>Th&#257;jabagi
+map&#257;nna mah&#257;kna Egypt th&#257;dokkhi, ningthougi ash&#257;oba thou wa
+shakhide; mah&#257;k kh&#257;ngba kankhi maramdi uba ngamdaba mah&#257;kpu
+mah&#257;kna ukhi.&nbsp;<a name=HebR11v28></a><sup>28&nbsp;</sup>Th&#257;jabagi
+map&#257;nna mah&#257;kna thongda ee teiduna Ar&#257;n-Ch&#257;kkh&#257;ng amasung 
+ngakkhi, maramdi ah&#257;nba pokpashingbu mang-tak’hanba meeshing aduna Israel
+gi ah&#257;nba pokpashing shokpa ngamloi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR11v29></a><span
+class=auto-style11><sup>29&nbsp;</sup>Th&#257;jabagi map&#257;nna meeshingna
+ang&#257;ngba ch&#257;ngjourel l&#257;nduna akangba lamda kumduna chatkhi;
+adubu Egypt mach&#257;shingna hotnaba matamda, makhoi ir&#257;knakhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR11v30></a><span
+class=auto-style11><sup>30&nbsp;</sup>Th&#257;jabagi map&#257;nna Jericho gi
+chekpal, l&#257;nmeeshingna numit taretni koina chatpada tukhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR11v31></a><span
+class=auto-style11><sup>31&nbsp;</sup>Th&#257;jabagi map&#257;nna masha yonbi
+Rahab na l&#257;nj&#257;bashingbu loushinkhi, maram asina h&#257;iba
+indabashingga loinana h&#257;tkhide.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR11v32></a><span
+class=auto-style11><sup>32&nbsp;</sup>Aduna eina kari amuk makha t&#257;na
+h&#257;igani? Gideon, Barak, Samson amasung Jephthah, David ki maramda amasung
+Samuel amasung m&#257;ichoushinggi maramda h&#257;ining&#257;i matam
+leite,&nbsp;<a name=HebR11v33></a><sup>33&nbsp;</sup>th&#257;jabagi
+map&#257;nna makhoina leib&#257;k kaya khudum chankhi, achumba w&#257;yen kaya
+toukhi, amasung w&#257;shakkhiba adu phangkhi; nongsh&#257;shinggi machin
+menkhi,&nbsp;<a name=HebR11v34></a><sup>34&nbsp;</sup>achouba meij&#257;o
+mutthatkhi, amasung th&#257;ngsh&#257;ng may&#257;dagi n&#257;nthokpa ngamkhi;
+makhoigi ashonba akanba oihankhi; amasung makhoi l&#257;nphamda akanba oiduna
+meereib&#257;kki l&#257;nmeeshinggi khongbul likhi.&nbsp;<a name=HebR11v35></a><sup>35&nbsp;</sup>Nupishingna
+makhoigi ashiba mach&#257;shing phangduna hinggatkhi. Aw&#257;ba nangkhiba
+makhoina th&#257;dokpa p&#257;mkhide, maramdi makhoi henna aphaba hinggatpa
+phangba p&#257;mkhi.&nbsp;<a name=HebR11v36></a><sup>36&nbsp;</sup>Makhoi khara
+meena noknakhi amasung thina phukhi, amasung yotling ph&#257;oba th&#257;ngkhi
+amasung ph&#257;dok oina leirammi.&nbsp;<a name=HebR11v37></a><sup>37&nbsp;</sup>Makhoi
+nungna th&#257;duna h&#257;tkhi; makhoi ani thokna sheg&#257;ikhi; makhoi
+th&#257;ngsh&#257;ngna h&#257;tkhi. Makhoi y&#257;ogi ma’un amasung hamenggi
+ma’un shettuna koina chatlammi, ch&#257;dat-p&#257;datpa oirammi, otpa neiba
+nangkhi amasung thina toubikhiba –&nbsp;<a name=HebR11v38></a><sup>38</sup>&nbsp;T&#257;ibangp&#257;n
+makhoigidamak matik ch&#257;khide. Makhoi leikangla amasung
+chingnung-m&#257;nnungda koichat chatkhi, shurung amasung leib&#257;k manungda
+hinglammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR11v39></a><span
+class=auto-style11><sup>39&nbsp;</sup>H&#257;iribashing asi makhoigi
+th&#257;jabagidamak mashing th&#257;khi, adum oinamak w&#257;shakkhibashing adu
+makhoi kana amatta phangkhide,&nbsp;<a name=HebR11v40></a><sup>40&nbsp;</sup>Mapurenna
+eikhoigidamak khara henna phaba karigumba khara thour&#257;ng toubire
+aduna eikhoiga loinana punna leiba khaktada, makhoi mapung ph&#257;han’gani.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;line-height:normal'><a name=HebR12></a><span
+class=auto-style11><span style='font-size:22.0pt'>12&nbsp;</span><a
+name=HebR12v1></a><sup>1&nbsp;</sup>Maram asina, asuk ch&#257;oba Sh&#257;khi
+Pibagi leichinna eikhoibu koishinduna leiba maramna, apanba piba pumnamak
+amasung ir&#257;i l&#257;ina khurou chelhanba ayol-ar&#257;nbu eikhoi hundoksi.
+Aduga eikhoigidamak kh&#257;ktuna thamliba lamjel adu kh&#257;ngba kanbaga
+loinana eikhoi chensi,&nbsp;<a name=HebR12v2></a><sup>2&nbsp;</sup>eikhoigi
+lamy&#257;nba amasung th&#257;jaba mapung ph&#257;hanbiba Jishu da eikhoigi
+mityeng thamsi. Mah&#257;kki m&#257;ngda thamkhiba har&#257;oba adugidamak
+mah&#257;k u-k&#257;ronggi aw&#257;ba kh&#257;ngkhi, ik&#257;iba nangkhi, aduga
+Mapuren’gi khut yet thangbada phamkhi.&nbsp;<a name=HebR12v3></a><sup>3</sup>&nbsp;Ayol-ar&#257;n
+touba meeshingdagi mah&#257;kna khangkhiba otpa neiba adugi maramda khallu, adu
+oirabadi nakhoi pukning choktharoi amasung pukning hantharoi.</span></p>
+
+<h2><span lang=EN-US>Mapurenna Mah&#257;kki Mach&#257;shing W&#257;rak’i</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR12v4></a><span
+class=auto-style11><sup>4</sup>&nbsp;Nakhoina ayol-ar&#257;n m&#257;yoknabada,
+nakhoigi ee t&#257;ba ph&#257;oba nakhoi m&#257;yoknadri.&nbsp;<a
+name=HebR12v5></a><sup>5</sup>&nbsp;Pukning thougatpagi w&#257;hei asi nakhoina
+pumk&#257;o-k&#257;othokle maduna nakhoida t&#257;kli madudi mapa amana macha
+amada takpagum t&#257;k’i? Asumna h&#257;i,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Eigi ich&#257;nipa, Mapuren’gi w&#257;rakpa tar&#257;ina louganu,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Amasung mah&#257;kna nangbu w&#257;rakpa matamda pukning
+hanthaganu,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR12v6></a><span
+class=auto-style11><sup>6&nbsp;</sup>Maramdi Ipurenna nungshibashingda
+mah&#257;kna w&#257;rak’i,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Amasung mah&#257;kna mach&#257;nipa oina loushinjabashingda
+mah&#257;kna cheir&#257;k pi.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR12v7></a><span
+class=auto-style11><sup>7&nbsp;</sup>Thakshi-khasi n&#257;ina aw&#257;ba
+kh&#257;ng-u; Mapurenna nah&#257;kpu mah&#257;kki macha oina toubi. Maramdi
+karamba mach&#257;shingbu makhoigi map&#257;na w&#257;rakte?&nbsp;<a
+name=HebR12v8></a><sup>8&nbsp;</sup>Mee khudingda cheir&#257;k pi – karigumba
+nakhoi cheir&#257;k pidrabadi, nakhoi ashengba mach&#257;nipa amasung macha
+nupishing oidre.&nbsp;<a name=HebR12v9></a><sup>9&nbsp;</sup>Asigi mathakta,
+eikhoi khudingmak hakch&#257;nggi oiba ip&#257;shing lei, makhoina eikhoibu
+w&#257;rak’i amasung eikhoina makhoibu madugidamak ik&#257;i khumnei.
+Thaw&#257;igi Ip&#257;da eikhoi kay&#257;gi matik punsi shinnaba amasung hingba
+t&#257;i!&nbsp;<a name=HebR12v10></a><sup>10&nbsp;</sup>Makhoina aphaba adu
+khanduna, makhoina eikhoibu matam kharagi oina w&#257;rak’i; adubu eikhoina
+Mapuren’gi ashengbada sharuk y&#257;ba y&#257;naba, Mapurenna eikhoibu eikhoigi
+phanaba w&#257;rak’i.&nbsp;<a name=HebR12v11></a><sup>11&nbsp;</sup>W&#257;rakpa
+amatta matam aduda aphaba oina amatta ude, adubu cheina ph&#257;o’i. Adum
+oinamak, tungda, maduna y&#257;irol chenbagi amasung maduna tambiribashingda
+ingthabagi mahei thok’halli.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR12v12></a><span
+class=auto-style11><sup>12&nbsp;</sup>Maram asina, nakhoigi shollaba
+p&#257;mbom amasung shollaba khu’u map&#257;nggal kankhat’hallu.&nbsp;<a
+name=HebR12v13></a><sup>13 “</sup>Nakhoigi khonggi lambi leitem
+m&#257;nnahallu,” maram Aduna khong tekpashing ashonba oidasanu, adubu khong
+tekpa phahallu.</span></p>
+
+<h2><span lang=EN-US>Chekshinnaba amasung Pukning Thougatpa</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR12v14></a><span
+class=auto-style11><sup>14&nbsp;</sup>Mee khudingga tangdu leit&#257;na
+hingnaba amasung ashengba oinaba, ngamba makhei hotnou; ashengba y&#257;odana
+kana amattana Mapuren uba phangloi.&nbsp;<a name=HebR12v15></a><sup>15&nbsp;</sup>Mapuren’gi
+thouj&#257;ldagi kana amatta shotthadanaba yengshillu amasung aw&#257;ba
+thoktanaba amasung may&#257;mbu m&#257;nghandanaba, pukningda chelliba
+akh&#257;ba ch&#257;othok’han’ganu.&nbsp;<a name=HebR12v16></a><sup>16&nbsp;</sup>Lamchat
+n&#257;idana haktinnabada kana amatta y&#257;odanaba nattraga Esau na ch&#257;k
+chara amagidamak mach&#257;nipa ahal ama oibagi phangpham thokpa hak
+yonthokhibagum, Mapuren y&#257;odaba punsi oidanaba yengshillu.&nbsp;<a
+name=HebR12v17></a><sup>17&nbsp;</sup>Nakhoina khangliba aduni, mangonda
+pikhiba thouj&#257;l adu mah&#257;kna phangninglabasu, mangonda pikhide.
+Mamittagi mapi t&#257;duna thouj&#257;l adu phangnaba hotnarabasu, mah&#257;kna
+toukhiba adu mah&#257;kna hongdokpa ngamkhide.</span></p>
+
+<h2><span lang=EN-US>Akibagi Chingj&#257;o amasung Har&#257;obagi Chingj&#257;o</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR12v18></a><span
+class=auto-style11><sup>18&nbsp;</sup>Nakhoina shokpa y&#257;ba amasung meina
+ch&#257;kliba chingj&#257;o aduda nakhoi l&#257;ktri; amamba, amakpa amasung
+nonglei nungshitta;&nbsp;<a name=HebR12v19></a><sup>19&nbsp;</sup>pereshingg&#257;gi
+makhol nattraga ng&#257;ngliba khonjel adubu t&#257;riba makhoina makha
+t&#257;na makhoida wa amuk ng&#257;ngdanaba nonjei,&nbsp;<a name=HebR12v20></a><sup>20&nbsp;</sup>maramdi
+makhoina y&#257;thang adu t&#257;bada khangba ngamde, “Karigumba sha amana
+chingj&#257;o adu shokpada, nungna th&#257;duna h&#257;tkadabani.&quot;&nbsp;<a
+name=HebR12v21></a><sup>21&nbsp;</sup>Uba matamda akibagi mashakni madudi Moses
+na h&#257;irammi, “Ei kibana thak-thak nik’i.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR12v22></a><span
+class=auto-style11><sup>22&nbsp;</sup>Adubu nakhoi Zion gi ching aduda
+l&#257;kle, ahingba Mapuren’gi achouba khullen, nongmadon’gi Jerusalem da.
+Nongmadon’gi p&#257;okholloi lishing lishingna tinba maphamda nakhoi
+l&#257;kle,&nbsp;<a name=HebR12v23></a><sup>23&nbsp;</sup>Ah&#257;nba pokpagi
+shinglupta, makhoigi maming nongmadonda iduna lei. Mapuren, pumnamakki
+w&#257;yen mapugi n&#257;kta nakhoi l&#257;kle, mapung ph&#257;hallaba
+y&#257;irol chenbashinggi Thaw&#257;ida,&nbsp;<a name=HebR12v24></a><sup>24&nbsp;</sup>anouba
+w&#257;lepnaba adugi t&#257;ishinnabiriba Jishu da, amasung Abel dagi henna
+aphaba eena khiklabashinggi n&#257;kta l&#257;kle.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR12v25></a><span
+class=auto-style11><sup>25&nbsp;</sup>Ng&#257;ngliba mangonda nakhoina athingba
+pidaba hotnou. T&#257;ibangp&#257;nda makhoibu chekshinnaba mah&#257;kna
+h&#257;ibada t&#257;khidaba makhoibu n&#257;nthoktuna chenba ngamdrabadi,
+nongmadondagi eikhoida chekshinnaba h&#257;ibiba mah&#257;kki t&#257;drabadi
+eikhoi karamna n&#257;nthoktuna chenba ngamgani?&nbsp;<a name=HebR12v26></a><sup>26&nbsp;</sup>Matam
+aduda mah&#257;kki khonjelna m&#257;lem nik’hankhi, adubu houjik mah&#257;kna
+w&#257;shakle, “amuk hanna eina m&#257;lem asi khakta nik’halloi, adubu
+nongmadonbusu nik’han’gani.&quot;&nbsp;<a name=HebR12v27></a><sup>27 “</sup>amuk
+hanna” h&#257;iba w&#257;hei asina utli madudi khongpham chettabashing
+louthok’i – madu shemkhraba khutshemashingni – khongpham chetna lengdana
+leibashing leihougani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR12v28></a><span
+class=auto-style11><sup>28&nbsp;</sup>Maram asina, nik’hanba ngamloidaba
+ningthou leib&#257;k adu eikhoina phanglabanina, eikhoi th&#257;gatsi, amasung
+Mapurenbu ik&#257;i khumnaba amasung angakpaga loinana khurumsi,&nbsp;<a
+name=HebR12v29></a><sup>29&nbsp;</sup>maramdi eikhoigi “Mapurendi tumna
+ch&#257;k’hanba meini.&quot;</span></p>
+
+<h2><a name=HebR13></a><span class=auto-style11><span lang=EN-US
+style='color:windowtext'>Aroibada Pukning Thougatpa</span></span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span style='font-size:22.0pt'>13&nbsp;</span><a
+name=HebR13v1></a><sup>1&nbsp;</sup>Ichin-in&#257;o amagumna amana amabu
+nungshinou.&nbsp;<a name=HebR13v2></a><sup>2&nbsp;</sup>Laml&#257;nbashingda
+pija-pithakpa k&#257;oganu, maramdi kan&#257;gumba kharadi nongmadon’gi
+p&#257;okholloishingni khanghoudana pija-pithak toukhiba y&#257;o’i.&nbsp;<a
+name=HebR13v3></a><sup>3&nbsp;</sup>Keishum shangda leiriba makhoiga nakhoisu
+leiribani khanduna amasung nakhoina aw&#257;ba nangbagumna aw&#257;ba nangliba
+makhoibu leptana ningshing’u.</p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR13v4></a><span
+class=auto-style11><sup>4</sup>&nbsp;Mee khudingna yum p&#257;nba ik&#257;i
+khumnasanu, amasung yum p&#257;nba shengna leisanu, maramdi Mapurenna
+meetu-meewa l&#257;nnaba amasung lamchatn&#257;idana haktinnabashingbu
+w&#257;yen tougani.&nbsp;<a name=HebR13v5></a><sup>5&nbsp;</sup>Nakhoigi punsi
+shel p&#257;mbadagi l&#257;pna leiyu amasung nakhoigi leiriba aduda penthok’u,
+maramdi Mapurenna h&#257;i,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Eina nakhoibu keidoungeida th&#257;dokloi;</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;Keidoungeida eina nakhoibu langthokloi.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR13v6></a><span
+class=auto-style11><sup>6&nbsp;</sup>Aduga<sup>&nbsp;</sup>eikhoina
+th&#257;jaba chetpaga loinana h&#257;i,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>“Ipuren eigi tengb&#257;ngbani; ei kiroi.</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;M&#257;ngba y&#257;ba asina eingonda kari touba ngamgani?”</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR13v7></a><span
+class=auto-style11><sup>7&nbsp;</sup>Mapuren’gi y&#257;wa ng&#257;ngliba,
+nakhoigi luchingbashing ningshing’u. Makhoina hingliba punsigi mahing adu
+yeng’u amasung makhoigi th&#257;jabagi matou tammu.&nbsp;<a name=HebR13v8></a><sup>8&nbsp;</sup>Jishu
+Khrista hayengsu, ngasisu amasung matam chuppa chap m&#257;nnei.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR13v9></a><span
+class=auto-style11><sup>9&nbsp;</sup>Y&#257;mna tong&#257;nba makhalshinggi
+tambibashingna nakhoibu puduna chat’han’ganu. Eikhoigi thammoigidamak
+thouj&#257;lna p&#257;nggal h&#257;ppiba phei, tou toubada katluba chinj&#257;k
+ch&#257;bana natte, maduna madu touriba makhoida k&#257;nnaba amatta
+purakte.&nbsp;<a name=HebR13v10></a><sup>10&nbsp;</sup>Eikhoigi l&#257;tnapung
+ama lei, ir&#257;t- pung aduda thougal touriba man&#257;ishingna maduda
+ch&#257;bagi hak leite.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR13v11></a><span
+class=auto-style11><sup>11&nbsp;</sup>Athoiba am&#257;ibana Khw&#257;idagi
+Ashengba Mapham aduda ayol-ar&#257;n’gi ushin oina sh&#257;shinggi ee puduna
+chang’i, adubu sha adugi hakch&#257;ngshing adu mapham adugi map&#257;nda meida
+th&#257;dok’i.&nbsp;<a name=HebR13v12></a><sup>12&nbsp;</sup>aduga<sup>&nbsp;</sup>m&#257;nnana,
+Jishu su achouba khullen adugi panthong map&#257;nda mah&#257;k mash&#257;gi
+eegi map&#257;nna meeshing ashengba oinaba aw&#257;ba kh&#257;ngkhi.&nbsp;<a
+name=HebR13v13></a><sup>13&nbsp;</sup>Aduna eikhoi mah&#257;kki man&#257;kta
+map&#257;nda chattuna, mah&#257;kna nangkhiba ik&#257;iba adu puduna
+chatsi.&nbsp;<a name=HebR13v14></a><sup>14&nbsp;</sup>Maramdi mapham asida
+eikhoigi m&#257;ngba n&#257;iroidabada achouba khullen leite, adubu
+l&#257;kkadaba achouba khullen adugidamak eikhoina thiri.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR13v15></a><span
+class=auto-style11><sup>15&nbsp;</sup>Maram asina Jishu gi map&#257;nna,
+Mapurenda – mah&#257;kki ming shonliba chinshinggi mahei oiriba-th&#257;gatpagi
+katthokpa eikhoi leppa leitana katsi.&nbsp;<a name=HebR13v16></a><sup>16&nbsp;</sup>Aduga<sup>&nbsp;</sup>aphaba
+touba amasung amaga-amaga sharuk y&#257;ba k&#257;oganu, maramdi asigumba katpa
+Mapurenna pelli.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR13v17></a><span
+class=auto-style11><sup>17&nbsp;</sup>Nakhoigi luchingbashingda chetna
+th&#257;jou amasung makhoigi makh&#257;da leiyu, maramdi mashing thiduna maram
+pigadabagum, makhoina nakhoigi nathakta yengshilli. Makhoigi thabak
+har&#257;oba ama oinaba madu tou, potlum ama oina natte, maramdi maduna nakhoida
+k&#257;nnaba amatta oiroi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR13v18></a><span
+class=auto-style11><sup>18&nbsp;</sup>Eikhoigidamak h&#257;ijou. Eikhoigi
+w&#257;khalda amakpa amatta leite h&#257;iba eikhoina shengna khang’i amasung
+maram khudingda ik&#257;i khumnabaga loinaba hingba p&#257;mmi.&nbsp;<a
+name=HebR13v19></a><sup>19&nbsp;</sup>Eih&#257;k nakhoigi n&#257;kta y&#257;mna
+thuna l&#257;kpa ngamnaba eigidamak h&#257;ijabinaba eina maru oina nonjari.</span></p>
+
+<h2><span lang=EN-US>Thouj&#257;l Niba amasung Aroiba Kh&#257;inabagi Wa</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR13v20></a><span
+class=auto-style11><sup>20&nbsp;</sup>Houjik Mapuren’gi ingthaba, lomba
+n&#257;idaba w&#257;lepnabagi eegi map&#257;nna eikhoigi Ipuren Jishu bu
+ashibadagi hinggatpiba, y&#257;oshinggi khw&#257;idagi ch&#257;oba
+y&#257;oshenbana,&nbsp;<a name=HebR13v21></a><sup>21&nbsp;</sup>Mah&#257;kki
+aningba touba aphaba pumnamakka loinana nakhoibu thour&#257;ng tousanu, amasung
+mah&#257;kpu pelhannaba aphaba thabak mah&#257;kna eikhoida tousanu, Jishu
+Khrista gi map&#257;nna, matik mang&#257;l matam chuppada oisanu. Amen.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR13v22></a><span
+class=auto-style11><sup>22&nbsp;</sup>Ichin-in&#257;osha, pukning thougatpa
+eigi w&#257;hei nakhoina ningshingnaba eina nakhoibu nonjari, maramdi
+th&#257;ngeishengna eina nakhoida ch&#257;or&#257;kpa iribani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR13v23></a><span
+class=auto-style11><sup>23&nbsp;</sup>Eikhoigi ichin-in&#257;o Timothy
+th&#257;dokle h&#257;ina nakhoina khangba eina p&#257;mmi. Karigumba mah&#257;k
+y&#257;mna thuna l&#257;klabadi, ei mah&#257;kka loinana nakhoi unaba
+l&#257;kkani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR13v24></a><span
+class=auto-style11><sup>24&nbsp;</sup>Nakhoi luchingbashing amasung Mapuren’gi
+mee pumnamak khurumjari. Italy dagi l&#257;kpa ichin-in&#257;oshingna
+khurumjari.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HebR13v25></a><span
+class=auto-style11><sup>25&nbsp;</sup>Thouj&#257;lna nakhoi pumnamakpu
+loinasanu.</span></p>
+
+<span style='font-size:11.0pt;font-family:"Roboto Condensed Light"'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'>&nbsp;</p>
+
+</div>
+
+</body>
+
+</html>

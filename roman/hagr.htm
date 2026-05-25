@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Anouba Meeteilon Bible</title>
+
+<style>
+
+/* BODY */
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    padding-top:115px;
+    background:#ffffff;
+}
+
+/* TOP MENU BAR */
+.top-menu{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:#ffffff;
+    z-index:9999;
+    box-shadow:0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* MENU HEADER */
+.menu-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 12px 10px;
+    background:#ffffff;}
+}
+
+/* TITLE */
+.menu-title{
+    color:#0038b8;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* MENU BUTTON */
+.menu-toggle{
+    font-size:28px;
+    color:#0038b8;
+    cursor:pointer;
+    user-select:none;
+    display:none;
+}
+
+/* TOP LINKS */
+.menu-links{
+    text-align:center;
+    padding:8px 0;
+}
+
+.menu-links a{
+    color:#0038b8;
+    text-decoration:none;
+    padding:8px 12px;
+    display:inline-block;
+    font-size:15px;
+}
+
+.menu-links a:hover{
+    background:#f0f0f0;
+    border-radius:5px;
+}
+
+/* BIBLE MENU */
+.bible-menu{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:5px;
+    padding:8px;
+    background:#ffffff;
+    border-top:1px solid #ddd;
+}
+
+/* THREE COLUMNS */
+.nav-col{
+    flex:1;
+}
+
+/* DROPDOWN */
+.nav-col select{
+    width:100%;
+    padding:8px;
+    font-size:14px;
+    border-radius:5px;
+    border:1px solid #999;
+    box-sizing:border-box;
+    background:#ffffff;
+}
+
+/* CONTENT */
+.content{
+    padding:15px;
+}
+
+/* MOBILE */
+@media screen and (max-width:700px){
+
+    /* SHOW HAMBURGER */
+    .menu-toggle{
+        display:block;
+    }
+
+    /* HIDE MENU */
+    .menu-body{
+        display:none;
+    }
+
+    /* SHOW MENU WHEN ACTIVE */
+    .menu-body.active{
+        display:block;
+    }
+
+    /* KEEP 3 COLUMNS */
+    .bible-menu{
+        flex-direction:row;
+    }
+
+    .nav-col select{
+        font-size:12px;
+        padding:6px;
+    }
+
+    .menu-links a{
+        display:block;
+        border-top:1px solid #eee;
+    }
+}
+
+.auto-style1 {
+	color: #0038b8;
+	font-size: 20px;
+	font-weight: bold;
+	text-align: center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- FIXED TOP MENU -->
+<div class="top-menu">
+
+    <!-- HEADER -->
+    <div class="menu-header">
+
+        <div class="auto-style1">
+            Anouba Meeteilon Bible
+        </div>
+
+        <!-- MENU BUTTON -->
+        <div class="menu-toggle" onclick="toggleMenu()">
+            &#9776;
+        </div>
+
+    </div>
+
+    <!-- AUTO SHOW/HIDE MENU -->
+    <div class="menu-body" id="menuBody">
+
+
+        <!-- THREE COLUMN DROPDOWN -->
+        <div class="bible-menu">
+
+
+            <!-- BOOK -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+                
+                    <option value="">Select</option>
+                    
+            <option value="../index.html">Home</option>
+            <option value="../contentr.html">Roman</option>
+            <option value="../contentb.html">Bengali</option>
+            <option value="../contentm.html">Meetei</option>
+            <option value="../biblestudy.html">Bible Study</option>            
+            
+                </select>
+
+            </div>
+            
+
+            <!-- BOOK -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+
+                    <option value="">Book</option>
+
+            <option value="genr-content.htm">Meihou</option>
+            <option value="exor-content.htm">Khong</option>
+            <option value="levir-content.htm">Lichat</option>
+            <option value="numr-content.htm">Shing</option>
+            <option value="deutr-content.htm">2 W&#257;</option>
+            <option value="joshr-content.htm">Josh</option>
+            <option value="judgr-content.htm">W&#257;yel</option>
+            <option value="ruthr-content.htm">Ruth</option>
+            <option value="1samr-content.htm">1 Sam</option>
+            <option value="2samr-content.htm">2 Sam</option>
+            <option value="1kingr-content.htm">1 Ning</option>
+            <option value="2kingr-content.htm">2 Ning</option>
+            <option value="1chror-content.htm">1 Mee</option>
+            <option value="2chror-content.htm">2 Mee</option>
+            <option value="ezrar-content.htm">Ezra</option>
+            <option value="nehr-content.htm">Neh</option>
+            <option value="esthr-content.htm">Esth</option>
+            <option value="jobr-content.htm">Job</option>
+            <option value="psalmsr-content.htm">Eshei</option>
+            <option value="proverbsr-content.htm">P&#257;o</option>
+            <option value="ecclr-content.htm">P&#257;o Shan</option>
+            <option value="songr-content.htm">Solomon</option>
+            <option value="isar-content.htm">Isaiah</option>
+            <option value="jerr-content.htm">Jer</option>
+            <option value="lamr-content.htm">Teng</option>
+            <option value="ezer-content.htm">Ezek</option>
+            <option value="danr-content.htm">Dan</option>
+            <option value="hosr-content.htm">Hosea</option>
+            <option value="joelr-content.htm">Joel</option>
+            <option value="amosr-content.htm">Amos</option>
+            <option value="obar-content.htm">Oba</option>
+            <option value="jonar-content.htm">Jonah</option>
+            <option value="micr-content.htm">Mic</option>
+            <option value="nahr-content.htm">Nah</option>
+            <option value="habr-content.htm">Hab</option>
+            <option value="zepr-content.htm">Zeph</option>
+            <option value="hagr-content.htm">Hag</option>
+            <option value="zecr-content.htm">Zech</option>
+            <option value="malr-content.htm">Mal</option>
+            <option value="matr-content.html">Mat</option>
+            <option value="mkr-content.html">Mark</option>
+            <option value="lkr-content.html">Luke</option>
+            <option value="jnr-content.html">John</option>
+            <option value="actr-content.html">P&#257;khon</option>
+            <option value="romr-content.html">Rom</option>
+            <option value="1corr-content.html">1 Cor</option>
+            <option value="2corr-content.html">2 Cor</option>
+            <option value="galr-content.html">Gal</option>
+            <option value="ephr-content.html">Eph</option>
+            <option value="philr-content.html">Phil</option>
+            <option value="colr-content.html">Colo</option>
+            <option value="1thesr-content.html">1 Thes</option>
+            <option value="2thesr-content.html">2 Thes</option>
+            <option value="1timr-content.html">1 Tim</option>
+            <option value="2timr-content.html">2 Tim</option>
+            <option value="titr-content.html">Titus</option>
+            <option value="philer-content.htm">Phile</option>
+            <option value="hebr-content.html">Heb</option>
+            <option value="jamr-content.html">Jam</option>
+            <option value="1petr-content.html">1 Pet</option>
+            <option value="2petr-content.html">2 Pet</option>
+            <option value="1jnr-content.html">1 Jn</option>
+            <option value="2jnr-content.htm">2 Jn</option>
+            <option value="3jnr-content.htm">3 Jn</option>
+            <option value="judr-content.htm">Jud</option>
+            <option value="revr-content.html">Phong</option>
+
+                </select>
+
+            </div>
+
+            <!-- CHAPTER -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+
+                    <option value="">Chapter</option>
+
+                    <option value="hagr.htm#HagR1">1</option>
+                    <option value="hagr.htm#HagR2">2</option>
+                </select>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* MENU SHOW / HIDE */
+function toggleMenu(){
+
+    var menu = document.getElementById("menuBody");
+
+    menu.classList.toggle("active");
+}
+
+/* AUTO HIDE ON TOUCH / SCROLL */
+let lastScrollTop = 0;
+
+window.addEventListener("scroll", function(){
+
+    let menuBar = document.querySelector(".top-menu");
+    let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+    if(scrollTop > lastScrollTop){
+
+        /* HIDE MENU */
+        menuBar.style.top = "-130px";
+
+    } else {
+
+        /* SHOW MENU */
+        menuBar.style.top = "0";
+    }
+
+    lastScrollTop = scrollTop;
+});
+
+</script>
+
+</body>
+</html>
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--p.MSONORMAL
+	{font-size:16.0sp;}
+li.MSONORMAL
+	{font-size:16.0sp;}
+div.MSONORMAL
+	{font-size:16.0sp;}
+.AUTO-STYLE2
+	{font-size: 16sp;}
+
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Roboto Condensed Light";
+	panose-1:2 0 0 0 0 0 0 0 0 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:105%;
+	font-size:12.0pt;
+	font-family:"Roboto Condensed Light";}
+h1
+	{mso-style-link:"Heading 1 Char";
+	margin-top:.25in;
+	margin-right:0in;
+	margin-bottom:4.0pt;
+	margin-left:0in;
+	text-align:center;
+	line-height:105%;
+	page-break-after:avoid;
+	font-size:21.0pt;
+	font-family:"Roboto Condensed Light";
+	font-weight:normal;}
+h2
+	{mso-style-link:"Heading 2 Char";
+	margin-top:8.0pt;
+	margin-right:.25in;
+	margin-bottom:0in;
+	margin-left:.25in;
+	line-height:16.5pt;
+	page-break-after:avoid;
+	font-size:15.0pt;
+	font-family:"Roboto Condensed Light";
+	font-weight:normal;}
+span.Heading1Char
+	{mso-style-name:"Heading 1 Char";
+	mso-style-link:"Heading 1";
+	font-family:"Times New Roman",serif;}
+span.Heading2Char
+	{mso-style-name:"Heading 2 Char";
+	mso-style-link:"Heading 2";}
+.MsoChpDefault
+	{font-size:10.0pt;
+	font-family:"Roboto Condensed Light";}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:.5in .5in .4in .5in;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-IN style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<h1 style='margin-top:.25in;margin-right:.25in;margin-bottom:4.0pt;margin-left:
+.25in'><a name=HagR></a><a name="_Hlk210125208"></a><span lang=EN-GB>Haggai</span></h1>
+
+<h2><span lang=EN-US>L&#257;iningthougi Shang Sh&#257;naba Kouba</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=HagR1><span lang=EN-GB
+style='font-size:22.0pt'>1</span></a><span lang=EN-GB>&nbsp;<a name=HagR1v1><sup>1</sup></a><sup>&nbsp;</sup>Ningthou
+Darius ki anishuba chahigi, tarukshuba th&#257;gi nongma p&#257;nba numitta,
+Judah gi leing&#257;k mapu Shealtiel gi mach&#257;nipa Zerubbabel amasung
+Jozadak ki mach&#257;nipa athoiba am&#257;iba Joshua da m&#257;ichou Haggai gi
+map&#257;ndagi L&#257;iningthougi y&#257;wa l&#257;klammi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HagR1v2><sup><span
+lang=EN-GB>2</span></sup></a><span lang=EN-GB>&nbsp;Ingam-Ngamba
+L&#257;iningthouna h&#257;ikhiba yawa adu asini, “Meeshing asina h&#257;iri,
+‘L&#257;iningthougi shang sh&#257;bagi matam adu houjik youdri.&quot;”</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HagR1v3><sup><span
+lang=EN-GB>3</span></sup></a><span lang=EN-GB>&nbsp;Adudagi L&#257;iningthougi
+y&#257;wa adu m&#257;ichou Haggai gi map&#257;ndagi l&#257;klammi:&nbsp;<a
+name=HagR1v4><sup>4</sup></a>&nbsp;“Shang asina m&#257;ng-t&#257;ktuna
+t&#257;duna leiringeida, nakhoina nakhoigi mathol w&#257;nglaba nayumda leibagi
+matam oirabra?”</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HagR1v5><sup><span
+lang=EN-GB>5</span></sup></a><span lang=EN-GB>&nbsp;Houjik Ingam-Ngamba
+L&#257;iningthouna masi h&#257;iri, “Nakhoina hingliba punsi mahing adu
+w&#257;khal munna tou.&quot;&nbsp;<a name=HagR1v6><sup>6</sup></a>&nbsp;Nakhoina
+p&#257;mbi mashing y&#257;mna th&#257;i, adubu khajikta lok’i. Nakhoi ch&#257;k
+ch&#257;i, adubu keidoungeida nabuk thanba ngamde. Nakhoina thak’i, adubu
+keidoungeida nakhoi nabuk thanna thakpa phangde. Nakhoi phi shetli, adubu lumna
+leiba ngamde. Nakhoigi khushumal phang’i, adubu ahoba shen’g&#257;o amada
+thambaga chap m&#257;nnei”</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HagR1v7><sup><span
+lang=EN-GB>7</span></sup></a><span lang=EN-GB>&nbsp;Ingam-Ngamba
+L&#257;iningthouna masi h&#257;iri, “Nakhoina hingliba punsi w&#257;khal munna
+tou.<a name=HagR1v8>&nbsp;<sup>8</sup></a>&nbsp;Chingj&#257;o mathakta
+k&#257;khatlu, u y&#257;nduna purak’u aduga eigi shang adu sh&#257;u, aduga ei
+maduda nungng&#257;iba ph&#257;ogani amasung ik&#257;ikhumnaba phanggani,”
+h&#257;ina L&#257;iningthouna h&#257;iri.&nbsp;<a name=HagR1v9><sup>9</sup></a>&nbsp;“Nakhoina
+y&#257;mna phangba p&#257;mmi, adubu yeng’u, khajikta phang’i. Nakhoina nayumda
+purakpa adu eina humdokkhi. Karigino?”&nbsp;h&#257;ina Ingam-Ngamba
+L&#257;iningthouna l&#257;othokli. “Maramdi nakhoi khudingna nasa-nas&#257;gi
+yumda nathou chinduna leiminnaringeida, eigi shang t&#257;duna lei.&quot;&nbsp;<a
+name=HagR1v10><sup>10</sup></a>&nbsp;Maram aduna nakhoigi maramna nongmadonna
+ishing thingduna thammi aduga m&#257;lemna mahei-marong p&#257;nba
+ngamhande.&nbsp;<a name=HagR1v11><sup>11</sup></a>&nbsp;Eina loubukta,
+chingj&#257;oshingda, anouba drakha mahi, chorophon th&#257;o amasung
+mahei-marong potthok thok’hanba m&#257;lem thakta, meeshing amasung
+sha-shanshing amasung nakhoigi makhutna shuba thabak khudinggi mathakta leikang
+thok’hankhi.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HagR1v12><sup><span
+lang=EN-GB>12</span></sup></a><span lang=EN-GB>&nbsp;Adudagi Shealtiel gi
+mach&#257;nipa Zerubbabel, Jozadak ki mach&#257;nipa athoiba am&#257;iba Joshua
+amasung hinghouba meeshingna makhoigi Mapuren L&#257;iningthougi khonjel
+amasung m&#257;ichou Haggai gi w&#257;p&#257;o ng&#257;klammi, maramdi makhoigi
+Mapuren L&#257;iningthouna mah&#257;kpu th&#257;rakkhi. Aduga meeshingna
+L&#257;iningthoubu kirammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HagR1v13><sup><span
+lang=EN-GB>13</span></sup></a><span lang=EN-GB>&nbsp;Adudagi L&#257;iningthougi
+p&#257;okholloi Haggai na meeshingda L&#257;iningthougi p&#257;ojel asi
+pirammi, “Ei nakhoiga loinana leiri” h&#257;ina L&#257;iningthouna
+l&#257;othokli.&nbsp;<a name=HagR1v14><sup>14</sup></a>&nbsp;Maram aduna
+L&#257;iningthouna Judah gi leib&#257;k mapu oiriba Shealtiel gi mach&#257;nipa
+Zerubbabel gi thaw&#257;i amasung athoiba am&#257;iba Joshua gi thaw&#257;i
+amasung hinghouba meeshinggi thaw&#257;ida thouna h&#257;plammi. Makhoina l&#257;ktuna
+makhoigi Mapuren, Ingam-Ngamba L&#257;iningthougi shangda thabak touba
+hourammi;&nbsp;<a name=HagR1v15><sup>15</sup></a>&nbsp;madu ningthou Darius ki
+anishuba chahigi tarukshuba th&#257;gi marishuba amasung kun-nip&#257;l shuba
+numitta oirammi.</span></p>
+
+<h2><a name=HagR2><span lang=EN-US>Anouba Ningnashanggi Matik-Mang&#257;lgi
+Maramda Piramba W&#257;shak</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>2</span><span
+lang=EN-GB>&nbsp;<a name=HagR2v1><sup>1</sup></a><sup>&nbsp;</sup>Ningthou
+Darius ki anishuba chahigi taretshuba th&#257;gi kunm&#257;thoi p&#257;nba
+numitta L&#257;iningthougi y&#257;wa m&#257;ichou Haggai gi map&#257;ndagi
+l&#257;klammi:&nbsp;<a name=HagR2v2><sup>2</sup></a>&nbsp;“Shealtiel gi
+mach&#257;nipa Judah gi mapu oiriba Zerubbabel da, Jozadak ki mach&#257;nipa
+am&#257;iba Joshua amasung hinghouba meeshingda wa ng&#257;ngbiyu.&nbsp;<a
+name=HagR2v3>Makhoida hangbiyu,&nbsp;<sup>3</sup></a>&nbsp;“hinghouba
+meeshinggi maraktagi shang asida leiramba matik-mang&#257;l uhouba kana
+y&#257;obage? Houjik yengbada nakhoida kari m&#257;lli? Masi nangonda karisu
+nattaba ama oina ubra?&nbsp;<a name=HagR2v4><sup>4</sup></a>&nbsp;Adubu
+houjikti, he Zerubbabel, thouna phou,’ h&#257;ina L&#257;iningthouna
+l&#257;othokli.&nbsp;‘He Jozadak ki mach&#257;nipa Joshua, athoiba am&#257;iba,
+thouna phou. Leib&#257;k asigi meeshing, thouna phou,’ h&#257;ina
+L&#257;iningthouna l&#257;othokli, ‘aduga thabak tou. Maramdi ei nakhoiga loinana
+leiri,’ h&#257;ina Ingam-Ngamba L&#257;iningthouna l&#257;othokli.&nbsp;<a
+name=HagR2v5><sup>5</sup></a>&nbsp;Nakhoina Egypt tagi l&#257;kpa matamda eina
+nakhoiga loinana w&#257;lepnakhiba adu asini. Aduga eigi Thaw&#257;i nakhoigi
+narakta lei. Kiganu.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HagR2v6><sup><span
+lang=EN-GB>6</span></sup></a><span lang=EN-GB>&nbsp;“Ingam-Ngamba
+L&#257;iningthouna masi h&#257;iri, ‘Matam kharagi matungda eina nongmadon
+amasung m&#257;lem, ch&#257;ngjourel amasung akangba lam amuk hanna
+nik’han’gani.&nbsp;<a name=HagR2v7><sup>7</sup></a>&nbsp;Eina leib&#257;k
+khudingmak nik’han’gani, leib&#257;kshinggi ap&#257;mba adu l&#257;kkani,
+amasung eina shang asi matik-mang&#257;lna thalhan’gani,’ h&#257;ina
+Ingam-Ngamba L&#257;iningthouna l&#257;othokli.&nbsp;<a name=HagR2v8><sup>8</sup></a>&nbsp;Lupa
+amasung sana eigini’ h&#257;ina Ingam-Ngamba L&#257;iningthouna
+l&#257;othokli.&nbsp;<a name=HagR2v9><sup>9</sup></a>&nbsp;‘Houjik leiriba
+shang asigi matik-mang&#257;lna h&#257;nna leiramba shang adugi
+matik-mang&#257;ldagi henna w&#257;nggani’ h&#257;ina Ingam-Ngamba
+L&#257;iningthouna L&#257;othokli.&nbsp;‘Aduga mapham asida eina
+tangdu-leit&#257;ba pigani’ h&#257;ina Ingam-Ngamba L&#257;iningthouna
+l&#257;othokli.&quot;</span></p>
+
+<h2><span lang=EN-US>Shengdaba Meeshingda Pigadaba Thouj&#257;lshing</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HagR2v10><sup><span
+lang=EN-GB>10</span></sup></a><span lang=EN-GB>&nbsp;Darius ki anishuba chahigi
+mapal shuba th&#257;gi kun-mari p&#257;nba numit L&#257;iningthougi y&#257;wa
+m&#257;ichou Haggai da l&#257;klammi:&nbsp;<a name=HagR2v11><sup>11</sup></a>&nbsp;“Ingam-Ngamba
+L&#257;iningthouna h&#257;iri: W&#257;yen-k&#257;nglonna kari h&#257;ibage
+h&#257;iba am&#257;ibashingda hang’u:&nbsp;<a name=HagR2v12><sup>12</sup></a>&nbsp;Karigumba
+kan&#257;gumba amana katthoklaba sha matu khara mah&#257;kki maphida yomduna
+puduna chatlabadi, mayom aduna tal kharada nattraga yenj&#257;ngda, drakha mahi
+kharada, chorophon th&#257;oda nattraga atoppa chinj&#257;kta shoklabadi, madu
+shengdokpa pot oigadra?’</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Am&#257;ibashingna
+p&#257;okhum pirakkhi, “Oiroi.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HagR2v13><sup><span
+lang=EN-GB>13</span></sup></a><span lang=EN-GB>&nbsp;Haggai na makha t&#257;na
+h&#257;irammi, “Karigumba kan&#257;gumba amana ashiba hakch&#257;ng
+shoklubadagi am&#257;ngba oiraba mee aduna shokpa matamda am&#257;ngba
+oiroidra?”</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Am&#257;ibashingna
+p&#257;okhum pirakkhi, “Hoi, mah&#257;k shengdaba oigani.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HagR2v14><sup><span
+lang=EN-GB>14</span></sup></a><span lang=EN-GB>&nbsp;Haggai na makha t&#257;na
+h&#257;irammi, “‘Asumna eigi m&#257;ngda leiriba meeshing amasung leib&#257;k
+asisu adumak oire,’ h&#257;ina L&#257;iningthouna l&#257;othokli. ‘Makhoina
+touriba amasung makhoina mapham aduda katliba adu am&#257;ngba oire.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HagR2v15><sup><span
+lang=EN-GB>15</span></sup></a><span lang=EN-GB>&nbsp;“‘Houjik ngasidagi houna
+masigi mat&#257;ngda w&#257;khal munna khallu-L&#257;iningthougi ningnashangda
+nung ama atoppa nung amagi mathakta h&#257;ptuna thamdringei mam&#257;ngda
+matou karamna leirambage h&#257;ibadu munna w&#257;khal toubiyu.&nbsp;<a
+name=HagR2v16><sup>16</sup></a>&nbsp;Kan&#257;gumba amana mahei-marong mapei
+kun onduna thamliba adugi man&#257;kta chatpa matamda, tara khakta leirammi.
+Kan&#257;gumba amana drakha kharung y&#257;ngkhei thamliba mapham aduda chatpa
+matamda, kharung kun khakta leirammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HagR2v17><sup><span
+lang=EN-GB>17</span></sup></a><span lang=EN-GB>&nbsp;Eina nakhoigi nakhutna
+shuba thabakshinggi mathakta til t&#257;halli, l&#257;ichat t&#257;k’halli
+amasung len t&#257;halli, adubu nakhoi eingonda hallakkhide,’ h&#257;ina
+L&#257;iningthouna l&#257;othokli.&nbsp;<a name=HagR2v18><sup>18</sup></a>&nbsp;‘Ngasi,
+mapal shuba th&#257;gi kun mari p&#257;nba numit asidagi houduna,
+L&#257;iningthougi ningnashang yumpham thonkhiba numit adu ph&#257;oba
+w&#257;khal munna khallu. Chekshinna w&#257;khal tou:&nbsp;<a name=HagR2v19><sup>19</sup></a>&nbsp;Kei
+manungda mahei-marong leiribra? Houjik ph&#257;obada drakha p&#257;mbi, heiyit
+p&#257;mbi, kaphoi amasung chorophon p&#257;mbi amatta mahei p&#257;ndre.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>“Ngasi
+kouba numit asidagi eina nakhoibu thouj&#257;l pigani.&quot;</span></p>
+
+<h2><span lang=EN-US>Zerubbabel L&#257;iningthougi Chum Namnaba Khudopni</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HagR2v20><sup><span
+lang=EN-GB>20</span></sup></a><span lang=EN-GB>&nbsp;Tha adugi kun-mari
+p&#257;nba numitta L&#257;iningthougi y&#257;wa Haggai da anishuba oina
+l&#257;klammi:&nbsp;<a name=HagR2v21><sup>21</sup></a>&nbsp;“Judah gi
+leing&#257;k mapu Zerubbabel da h&#257;iyu, eina nongmadon amasung m&#257;lembu
+nik’han’gani.&nbsp;<a name=HagR2v22><sup>22</sup></a>&nbsp;Eina ningthougi
+phamb&#257;l mathak-makha onthokkani amasung meereib&#257;kki ningthou
+leib&#257;kshinggi p&#257;nggal m&#257;nghan’gani. Eina shagolgi
+t&#257;ngbalshing amasung t&#257;ngbal thoubashing tumna
+m&#257;nghan’gani;&nbsp;shagolshing amasung shagol tongbashing makhoigi
+machin-man&#257;oshinggi th&#257;ngsh&#257;ngna leikha t&#257;gani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=HagR2v23><sup><span
+lang=EN-GB>23</span></sup></a><span lang=EN-GB>&nbsp;“‘Numit aduda,’
+Ingam-Ngamba L&#257;iningthouna l&#257;othokli, ‘Eina eigi in&#257;i Shealtiel
+gi mach&#257;nipa Zerubbabel, nangbu pugani’ h&#257;ina L&#257;iningthouna
+l&#257;othokli, ‘aduga eina nangbu eigi chum namnaba khudop oihan’gani, maramdi
+eina nangbu khalle,’ Ingam-Ngamba L&#257;iningthouna l&#257;othokli.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'>&nbsp;</p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span style='font-size:13.5pt'>&nbsp;</span></p>
+
+<span style='font-size:11.0pt;font-family:"Roboto Condensed Light"'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'>&nbsp;</p>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,2100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Anouba Meeteilon Bible</title>
+
+<style>
+
+/* BODY */
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    padding-top:115px;
+    background:#ffffff;
+}
+
+/* TOP MENU BAR */
+.top-menu{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:#ffffff;
+    z-index:9999;
+    box-shadow:0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* MENU HEADER */
+.menu-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 12px 10px;
+    background:#ffffff;}
+}
+
+/* TITLE */
+.menu-title{
+    color:#0038b8;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* MENU BUTTON */
+.menu-toggle{
+    font-size:28px;
+    color:#0038b8;
+    cursor:pointer;
+    user-select:none;
+    display:none;
+}
+
+/* TOP LINKS */
+.menu-links{
+    text-align:center;
+    padding:8px 0;
+}
+
+.menu-links a{
+    color:#0038b8;
+    text-decoration:none;
+    padding:8px 12px;
+    display:inline-block;
+    font-size:15px;
+}
+
+.menu-links a:hover{
+    background:#f0f0f0;
+    border-radius:5px;
+}
+
+/* BIBLE MENU */
+.bible-menu{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:5px;
+    padding:8px;
+    background:#ffffff;
+    border-top:1px solid #ddd;
+}
+
+/* THREE COLUMNS */
+.nav-col{
+    flex:1;
+}
+
+/* DROPDOWN */
+.nav-col select{
+    width:100%;
+    padding:8px;
+    font-size:14px;
+    border-radius:5px;
+    border:1px solid #999;
+    box-sizing:border-box;
+    background:#ffffff;
+}
+
+/* CONTENT */
+.content{
+    padding:15px;
+}
+
+/* MOBILE */
+@media screen and (max-width:700px){
+
+    /* SHOW HAMBURGER */
+    .menu-toggle{
+        display:block;
+    }
+
+    /* HIDE MENU */
+    .menu-body{
+        display:none;
+    }
+
+    /* SHOW MENU WHEN ACTIVE */
+    .menu-body.active{
+        display:block;
+    }
+
+    /* KEEP 3 COLUMNS */
+    .bible-menu{
+        flex-direction:row;
+    }
+
+    .nav-col select{
+        font-size:12px;
+        padding:6px;
+    }
+
+    .menu-links a{
+        display:block;
+        border-top:1px solid #eee;
+    }
+}
+
+.auto-style1 {
+	color: #0038b8;
+	font-size: 20px;
+	font-weight: bold;
+	text-align: center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- FIXED TOP MENU -->
+<div class="top-menu">
+
+    <!-- HEADER -->
+    <div class="menu-header">
+
+        <div class="auto-style1">
+            Anouba Meeteilon Bible
+        </div>
+
+        <!-- MENU BUTTON -->
+        <div class="menu-toggle" onclick="toggleMenu()">
+            &#9776;
+        </div>
+
+    </div>
+
+    <!-- AUTO SHOW/HIDE MENU -->
+    <div class="menu-body" id="menuBody">
+
+
+        <!-- THREE COLUMN DROPDOWN -->
+        <div class="bible-menu">
+
+
+            <!-- BOOK -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+                
+                    <option value="">Select</option>
+                    
+            <option value="../index.html">Home</option>
+            <option value="../contentr.html">Roman</option>
+            <option value="../contentb.html">Bengali</option>
+            <option value="../contentm.html">Meetei</option>
+            <option value="../biblestudy.html">Bible Study</option>            
+            
+                </select>
+
+            </div>
+            
+
+            <!-- BOOK -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+
+                    <option value="">Book</option>
+
+            <option value="genr-content.htm">Meihou</option>
+            <option value="exor-content.htm">Khong</option>
+            <option value="levir-content.htm">Lichat</option>
+            <option value="numr-content.htm">Shing</option>
+            <option value="deutr-content.htm">2 W&#257;</option>
+            <option value="joshr-content.htm">Josh</option>
+            <option value="judgr-content.htm">W&#257;yel</option>
+            <option value="ruthr-content.htm">Ruth</option>
+            <option value="1samr-content.htm">1 Sam</option>
+            <option value="2samr-content.htm">2 Sam</option>
+            <option value="1kingr-content.htm">1 Ning</option>
+            <option value="2kingr-content.htm">2 Ning</option>
+            <option value="1chror-content.htm">1 Mee</option>
+            <option value="2chror-content.htm">2 Mee</option>
+            <option value="ezrar-content.htm">Ezra</option>
+            <option value="nehr-content.htm">Neh</option>
+            <option value="esthr-content.htm">Esth</option>
+            <option value="jobr-content.htm">Job</option>
+            <option value="psalmsr-content.htm">Eshei</option>
+            <option value="proverbsr-content.htm">P&#257;o</option>
+            <option value="ecclr-content.htm">P&#257;o Shan</option>
+            <option value="songr-content.htm">Solomon</option>
+            <option value="isar-content.htm">Isaiah</option>
+            <option value="jerr-content.htm">Jer</option>
+            <option value="lamr-content.htm">Teng</option>
+            <option value="ezer-content.htm">Ezek</option>
+            <option value="danr-content.htm">Dan</option>
+            <option value="hosr-content.htm">Hosea</option>
+            <option value="joelr-content.htm">Joel</option>
+            <option value="amosr-content.htm">Amos</option>
+            <option value="obar-content.htm">Oba</option>
+            <option value="jonar-content.htm">Jonah</option>
+            <option value="micr-content.htm">Mic</option>
+            <option value="nahr-content.htm">Nah</option>
+            <option value="habr-content.htm">Hab</option>
+            <option value="zepr-content.htm">Zeph</option>
+            <option value="hagr-content.htm">Hag</option>
+            <option value="zecr-content.htm">Zech</option>
+            <option value="malr-content.htm">Mal</option>
+            <option value="matr-content.html">Mat</option>
+            <option value="mkr-content.html">Mark</option>
+            <option value="lkr-content.html">Luke</option>
+            <option value="jnr-content.html">John</option>
+            <option value="actr-content.html">P&#257;khon</option>
+            <option value="romr-content.html">Rom</option>
+            <option value="1corr-content.html">1 Cor</option>
+            <option value="2corr-content.html">2 Cor</option>
+            <option value="galr-content.html">Gal</option>
+            <option value="ephr-content.html">Eph</option>
+            <option value="philr-content.html">Phil</option>
+            <option value="colr-content.html">Colo</option>
+            <option value="1thesr-content.html">1 Thes</option>
+            <option value="2thesr-content.html">2 Thes</option>
+            <option value="1timr-content.html">1 Tim</option>
+            <option value="2timr-content.html">2 Tim</option>
+            <option value="titr-content.html">Titus</option>
+            <option value="philer-content.htm">Phile</option>
+            <option value="hebr-content.html">Heb</option>
+            <option value="jamr-content.html">Jam</option>
+            <option value="1petr-content.html">1 Pet</option>
+            <option value="2petr-content.html">2 Pet</option>
+            <option value="1jnr-content.html">1 Jn</option>
+            <option value="2jnr-content.htm">2 Jn</option>
+            <option value="3jnr-content.htm">3 Jn</option>
+            <option value="judr-content.htm">Jud</option>
+            <option value="revr-content.html">Phong</option>
+
+                </select>
+
+            </div>
+
+            <!-- CHAPTER -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+
+                    <option value="">Chapter</option>
+
+                    <option value="ezrar.htm#EzraR1">1</option>
+                    <option value="ezrar.htm#EzraR2">2</option>
+                    <option value="ezrar.htm#EzraR3">3</option>
+                    <option value="ezrar.htm#EzraR4">4</option>
+                    <option value="ezrar.htm#EzraR5">5</option>
+                    <option value="ezrar.htm#EzraR6">6</option>
+                    <option value="ezrar.htm#EzraR7">7</option>
+                    <option value="ezrar.htm#EzraR8">8</option>
+                    <option value="ezrar.htm#EzraR9">9</option>
+                    <option value="ezrar.htm#EzraR10">10</option>
+               </select>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* MENU SHOW / HIDE */
+function toggleMenu(){
+
+    var menu = document.getElementById("menuBody");
+
+    menu.classList.toggle("active");
+}
+
+/* AUTO HIDE ON TOUCH / SCROLL */
+let lastScrollTop = 0;
+
+window.addEventListener("scroll", function(){
+
+    let menuBar = document.querySelector(".top-menu");
+    let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+    if(scrollTop > lastScrollTop){
+
+        /* HIDE MENU */
+        menuBar.style.top = "-130px";
+
+    } else {
+
+        /* SHOW MENU */
+        menuBar.style.top = "0";
+    }
+
+    lastScrollTop = scrollTop;
+});
+
+</script>
+
+</body>
+</html>
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--p.MSONORMAL
+	{font-size:16.0sp;}
+li.MSONORMAL
+	{font-size:16.0sp;}
+div.MSONORMAL
+	{font-size:16.0sp;}
+.AUTO-STYLE2
+	{font-size: 16sp;}
+
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Roboto Condensed Light";
+	panose-1:2 0 0 0 0 0 0 0 0 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:105%;
+	font-size:12.0pt;
+	font-family:"Roboto Condensed Light";}
+h1
+	{mso-style-link:"Heading 1 Char";
+	margin-top:.25in;
+	margin-right:0in;
+	margin-bottom:4.0pt;
+	margin-left:0in;
+	text-align:center;
+	line-height:105%;
+	page-break-after:avoid;
+	font-size:21.0pt;
+	font-family:"Roboto Condensed Light";
+	font-weight:normal;}
+h2
+	{mso-style-link:"Heading 2 Char";
+	margin-top:8.0pt;
+	margin-right:.25in;
+	margin-bottom:0in;
+	margin-left:.25in;
+	line-height:16.5pt;
+	page-break-after:avoid;
+	font-size:15.0pt;
+	font-family:"Roboto Condensed Light";
+	color:#002060;
+	font-weight:normal;}
+span.Heading1Char
+	{mso-style-name:"Heading 1 Char";
+	mso-style-link:"Heading 1";
+	font-family:"Times New Roman",serif;}
+span.Heading2Char
+	{mso-style-name:"Heading 2 Char";
+	mso-style-link:"Heading 2";
+	color:#002060;}
+.MsoChpDefault
+	{font-size:10.0pt;
+	font-family:"Roboto Condensed Light";}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:.5in .5in .4in .5in;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-IN style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<h1 style='margin-top:.25in;margin-right:.25in;margin-bottom:4.0pt;margin-left:
+.25in'><a name=EzraR></a><a name="_Hlk210125208"></a><span lang=EN-GB>Ezra</span></h1>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=EzraR1><span lang=EN-GB
+style='font-size:22.0pt'>1</span></a><span lang=EN-GB>&nbsp;<a name=EzraR1v1><sup>1</sup></a><sup>&nbsp;</sup>Persia
+gi ningthou Cyrus ki ah&#257;nba chahida, Jeremiah na h&#257;ikhiba
+L&#257;iningthougi y&#257;wa mapung ph&#257;naba, L&#257;iningthouna Persia gi
+ningthou Cyrus na mah&#257;kki leib&#257;k apumbada l&#257;othoknaba amasung
+aiba oina phongdoknaba mah&#257;kki thammoida inshillammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR1v2><sup><span
+lang=EN-GB>2</span></sup></a><span lang=EN-GB>&nbsp;“Persia gi ningthou Cyrus
+na h&#257;iri:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>‘Nongmadon’gi
+Mapuren, L&#257;iningthouna eingonda m&#257;lemgi ningthou leib&#257;k pumnamak
+pibire amasung mah&#257;kna eibu Judah gi Jerusalem da mah&#257;kkidamak
+ningnashang ama sh&#257;naba thabak shinnare. Nakhoigi narakta mah&#257;kki mee
+leiba y&#257;orabadi-mah&#257;kki Mapuren L&#257;iningthouna mah&#257;kka
+loinabiba oisanu, amasung mah&#257;kpu chat’hallu.&nbsp;<a name=EzraR1v3><sup>3</sup></a>&nbsp;Nakhoigi
+narakta mah&#257;kki kan&#257;gumba mee leirabadi – mah&#257;kki Mapuren
+mah&#257;kka loinabiba oisanu, aduga mah&#257;kna Judah gi Jerusalem da
+chattuna Jerusalem da leiriba Israel gi Mapuren L&#257;iningthougi ningnashang
+sh&#257;ba chat’hallu.&nbsp;<a name=EzraR1v4><sup>4</sup></a>&nbsp;Houjik
+hinghouba meeshingna leiriba maphamshingda makhoida sana amasung lupa,
+pot-cheishing amasung sha-shan amasung Jerusalem da leiba Mapuren’gi
+ningnashanggidamak katlakpa potshing piyu.&quot;”</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR1v5><sup><span
+lang=EN-GB>5</span></sup></a><span lang=EN-GB>&nbsp;Adudagi Judah amasung
+Benjamin gi imunggi makokshing, am&#257;ibashing amasung Levi mach&#257;shing –
+Mapurenna thammoi shokpiraba mee khudingmak – Jerusalem da L&#257;iningthougi
+shang sh&#257;naba chatnaba shem-sh&#257;rammi.&nbsp;<a name=EzraR1v6><sup>6</sup></a>&nbsp;Makhoigi
+yumlonnabashingna makhoida lupa amasung san&#257;gi potyom, pot-cheishing
+amasung sha-shanshing amasung mamal y&#257;mlaba khudolshing piduna makhoida
+mateng p&#257;nglammi, madugi mathakta masa-mas&#257;gi aningbagi matung inna
+katlakpa katnapotshing y&#257;orammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR1v7><sup><span
+lang=EN-GB>7</span></sup></a><span lang=EN-GB>&nbsp;Masigi mathakta,
+Nebuchadnezzar na Jerusalem dagi puduna mah&#257;kki l&#257;ishangda thamkhiba
+L&#257;iningthougi ningnashanggi pot-cheishing adu ningthou Cyrus na
+puthoklakkhi.&nbsp;<a name=EzraR1v8><sup>8</sup></a>&nbsp;Persia gi ningthou
+Cyrus na may&#257;m adu shel p&#257;nnaba Mithredath da purak’handuna,
+mah&#257;kna Judah gi ningthouja Sheshbazzar da mashing thiduna pirammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR1v9><sup><span
+lang=EN-GB>9</span></sup></a><span lang=EN-GB>&nbsp;Mashing thibada:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>san&#257;gi
+pukham&nbsp;&nbsp; 30</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>lup&#257;gi
+pukham&nbsp;&nbsp; 1000</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>lup&#257;gi
+kh&#257;ng </span>&nbsp;&nbsp;&nbsp;&nbsp;<span lang=EN-GB>29</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR1v10><sup><span
+lang=EN-GB>10</span></sup></a><span lang=EN-GB>&nbsp;san&#257;gi tenggot
+&nbsp;30</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>lup&#257;gi
+tenggot </span>&nbsp;&nbsp;&nbsp;<span lang=EN-GB>410</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>atoppa
+potshing&nbsp; 1000</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR1v11><sup><span
+lang=EN-GB>11</span></sup></a><span lang=EN-GB>&nbsp;Punna sana amasung
+lup&#257;gi potlam 5400 shurammi. Babylon dagi Jerusalem da l&#257;kpa matamda
+may&#257;m asi Sheshbazzar na purakkhi.</span></p>
+
+<h2><a name=EzraR2><span lang=EN-US>Loidagi Hallakhibashinggi Maming&nbsp;</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>2</span><span
+lang=EN-GB>&nbsp;<a name=EzraR2v1><sup>1</sup></a><sup>&nbsp;</sup>Babylon gi
+ningthou Nebuchadnezzar na Babylon da ph&#257;duna loi oina pukhiba adudagi
+hallakkhiba meeshing adu asini (makhoi Jerusalem amasung Judah, makhoi
+mas&#257;gi khunj&#257;oda hallakkhi,&nbsp;<a name=EzraR2v2><sup>2</sup></a>&nbsp;Zerubbabel,
+Joshua, Nehemiah, Seraiah, Reelaiah, Mordecai, Bilshan, Mispar, Bigvai, Rehum
+amasung Baanah ga loinana l&#257;kkhi):</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Israel
+gi meeshing Nip&#257;shinggi maming:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v3><sup><span
+lang=EN-GB>3</span></sup></a><span lang=EN-GB>&nbsp;Parosh ki
+ch&#257;rolshing&nbsp;&nbsp; 2,172</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v4><sup><span
+lang=EN-GB>4</span></sup></a><span lang=EN-GB>&nbsp;Shephatiah&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+372</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v5><sup><span
+lang=EN-GB>5</span></sup></a><span lang=EN-GB>&nbsp;Arah
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;775</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v6><sup><span
+lang=EN-GB>6</span></sup></a><span lang=EN-GB>&nbsp;Pahath Moab tagi</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>&nbsp;
+(Jeshua amasung Joab ch&#257;rol) 2812</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v7><sup><span
+lang=EN-GB>7</span></sup></a><span lang=EN-GB>&nbsp;Elam
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;1254</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v8><sup><span
+lang=EN-GB>8</span></sup></a><span lang=EN-GB>&nbsp;Zattu
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;945</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v9><sup><span
+lang=EN-GB>9</span></sup></a><span lang=EN-GB>&nbsp;Zakkai
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;760</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v10><sup><span
+lang=EN-GB>10</span></sup></a><span lang=EN-GB>&nbsp;Bani
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;642</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v11><sup><span
+lang=EN-GB>11</span></sup></a><span lang=EN-GB>&nbsp;Bebai
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 623</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v12><sup><span
+lang=EN-GB>12</span></sup></a><span lang=EN-GB>&nbsp;Azgad
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;1222</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v13><sup><span
+lang=EN-GB>13</span></sup></a><span lang=EN-GB>&nbsp;Adonikam
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;666</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v14><sup><span
+lang=EN-GB>14</span></sup></a><span lang=EN-GB>&nbsp;Bigvai
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;2056</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v15><sup><span
+lang=EN-GB>15</span></sup></a><span lang=EN-GB>&nbsp;Adin
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 454</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v16><sup><span
+lang=EN-GB>16</span></sup></a><span lang=EN-GB>&nbsp;Ater dagi (Hezekiah dagi)
+98</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v17><sup><span
+lang=EN-GB>17</span></sup></a><span lang=EN-GB>&nbsp;Bezai
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 323</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v18><sup><span
+lang=EN-GB>18</span></sup></a><span lang=EN-GB>&nbsp;Jorah
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 112</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v19><sup><span
+lang=EN-GB>19</span></sup></a><span lang=EN-GB>&nbsp;Hashum
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;223</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v20><sup><span
+lang=EN-GB>20</span></sup></a><span lang=EN-GB>&nbsp;Gibbar
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;95</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v21><sup><span
+lang=EN-GB>21</span></sup></a><span lang=EN-GB>&nbsp;Bethlehem dagi
+nip&#257;shing&nbsp;&nbsp;&nbsp; 123</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v22><sup><span
+lang=EN-GB>22</span></sup></a><span lang=EN-GB>&nbsp;Netophah
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;56</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v23><sup><span
+lang=EN-GB>23</span></sup></a><span lang=EN-GB>&nbsp;Anathoth
+tagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 128</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v24><sup><span
+lang=EN-GB>24</span></sup></a><span lang=EN-GB>&nbsp;Azmaveth
+tagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;42</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v25><sup><span
+lang=EN-GB>25</span></sup></a><span lang=EN-GB>&nbsp;Kirian Jearim, Kephirah</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>&nbsp;&nbsp;
+and Beeroh dagi&nbsp; &nbsp;743</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v26><sup><span
+lang=EN-GB>26</span></sup></a><span lang=EN-GB>&nbsp;Ramah amasung Geba
+dagi&nbsp;&nbsp; 621</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v27><sup><span
+lang=EN-GB>27</span></sup></a><span lang=EN-GB>&nbsp;Mikmash
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 122</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v28><sup><span
+lang=EN-GB>28</span></sup></a><span lang=EN-GB>&nbsp;Bethel amasung Ai dagi 223</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v29><sup><span
+lang=EN-GB>29</span></sup></a><span lang=EN-GB>&nbsp;Nebo
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;52</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v30><sup><span
+lang=EN-GB>30</span></sup></a><span lang=EN-GB>&nbsp;Magbish
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;156</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v31><sup><span
+lang=EN-GB>31</span></sup></a><span lang=EN-GB>&nbsp;Atoppa Elam
+dagi&nbsp;&nbsp;&nbsp;&nbsp; 1254</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v32><sup><span
+lang=EN-GB>32</span></sup></a><span lang=EN-GB>&nbsp;Harim
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;320</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v33><sup><span
+lang=EN-GB>33</span></sup></a><span lang=EN-GB>&nbsp;Lod, Hadid amasung Ono
+dagi 725</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v34><sup><span
+lang=EN-GB>34</span></sup></a><span lang=EN-GB>&nbsp;Jericho
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;345</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v35><sup><span
+lang=EN-GB>35</span></sup></a><span lang=EN-GB>&nbsp;Sennah
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;3630</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v36><sup><span
+lang=EN-GB>36</span></sup></a><span lang=EN-GB>&nbsp;Am&#257;ibashing:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Jedaiah
+gi ch&#257;rolshing</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>(Jeshua
+gi imungdagi) 973</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v37><sup><span
+lang=EN-GB>37</span></sup></a><span lang=EN-GB>&nbsp;Immer
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1052</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v38><sup><span
+lang=EN-GB>38</span></sup></a><span lang=EN-GB>&nbsp;Pashhur
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1247</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v39><sup><span
+lang=EN-GB>39</span></sup></a><span lang=EN-GB>&nbsp;Harim
+dagi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1017</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v40><sup><span
+lang=EN-GB>40</span></sup></a><span lang=EN-GB>&nbsp;Levi Mashing:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>&nbsp;&nbsp;&nbsp;
+Jeshua amasung Kadmiel dagi</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>&nbsp;&nbsp;&nbsp;
+ch&#257;rolshing dagi&nbsp; &nbsp;74</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v41><sup><span
+lang=EN-GB>41</span></sup></a><span lang=EN-GB>&nbsp;Eshei shakpashing:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>&nbsp;&nbsp;&nbsp;
+Asaph ki ch&#257;rolshingdagi 128</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v42><sup><span
+lang=EN-GB>42</span></sup></a><span lang=EN-GB>&nbsp;Ningnashanggi thong
+ng&#257;kpashing:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>&nbsp;&nbsp;&nbsp;
+Shallum, Ater, Talmon,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>&nbsp;&nbsp;&nbsp;
+Akkub, Hatita amasung Shobai dagi&nbsp; &nbsp;139</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v43><sup><span
+lang=EN-GB>43</span></sup></a><span lang=EN-GB>&nbsp;Ningnashanggi
+man&#257;ishing:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>&nbsp;&nbsp;
+Ziha, Hasupha, Tabboath ki ch&#257;rolshing,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v44><sup><span
+lang=EN-GB>44</span></sup></a><span lang=EN-GB>&nbsp;Keros, Siaha, Padon,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v45><sup><span
+lang=EN-GB>45</span></sup></a><span lang=EN-GB>&nbsp;Lebanah, Hagabah, Akkub,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v46><sup><span
+lang=EN-GB>46</span></sup></a><span lang=EN-GB>&nbsp;Hagab, Shalmai, Hanan,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v47><sup><span
+lang=EN-GB>47</span></sup></a><span lang=EN-GB>&nbsp;Giddel, Gahar, Reaiah,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v48><sup><span
+lang=EN-GB>48</span></sup></a><span lang=EN-GB>&nbsp;Rezin, Nekoda, Gazzam,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v49><sup><span
+lang=EN-GB>49</span></sup></a><span lang=EN-GB>&nbsp;Uzza, Paseah, Besai,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v50><sup><span
+lang=EN-GB>50</span></sup></a><span lang=EN-GB>&nbsp;Asnah, Meunim, Nephusim,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v51><sup><span
+lang=EN-GB>51</span></sup></a><span lang=EN-GB>&nbsp;Bakbuk, Hakupha, Harhur,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v52><sup><span
+lang=EN-GB>52</span></sup></a><span lang=EN-GB>&nbsp;Bazluth, Hakupha, Harhur,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v53><sup><span
+lang=EN-GB>53</span></sup></a><span lang=EN-GB>&nbsp;Barkos, Sisera, Temah,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v54><sup><span
+lang=EN-GB>54</span></sup></a><span lang=EN-GB>&nbsp;Neziah amasung Hatipha</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v55><sup><span
+lang=EN-GB>55</span></sup></a><span lang=EN-GB>&nbsp;Solomon gi
+man&#257;ishinggi ch&#257;rolshing:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Sotai,
+Hassophereth, Peruda;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v56><sup><span
+lang=EN-GB>56</span></sup></a><span lang=EN-GB>&nbsp;Jaala, Darkon, Giddel,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v57><sup><span
+lang=EN-GB>57</span></sup></a><span lang=EN-GB>&nbsp;Shephatiah,&nbsp;Hattil,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Pokereth
+Hazzebaim amasung Ami.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v58><sup><span
+lang=EN-GB>58</span></sup></a><span lang=EN-GB>&nbsp;Ningnashanggi
+man&#257;ishing amasung Solomon gi man&#257;ishinggi ch&#257;rolshingdagi 392</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v59><sup><span
+lang=EN-GB>59</span></sup></a><span lang=EN-GB>&nbsp;Makh&#257;gishing asi Tel
+Melah, Tel Harsha, Kerub, Addon amasung Immer gi khunj&#257;oshingdagi
+l&#257;kkhi, adubu makhoigi imungshing Israel dagi l&#257;kpani ch&#257;rolni
+h&#257;iba utpa ngamkhide.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v60><sup><span
+lang=EN-GB>60</span></sup></a><span lang=EN-GB>&nbsp;Delaiah, Tobijah amasung
+Nekoda gi ch&#257;rolshing dagi 652.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v61><sup><span
+lang=EN-GB>6</span></sup></a><sup><span lang=EN-GB>1&nbsp;</span></sup><span
+lang=EN-GB>Aduga am&#257;ibashinggi maraktagi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Hobaiah,
+Hakkoz amasung Barzillai gi ch&#257;rolshing (Gilead macha Barzillai gi
+mach&#257;nupi luhongkhiba nip&#257;ni).</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v62><sup><span
+lang=EN-GB>62</span></sup></a><span lang=EN-GB>&nbsp;Makhoina makhoigi imunggi
+meeoishing maming thirammi, adubu makhoina phangkhide.&nbsp;<a name=EzraR2v63><sup>63</sup></a>&nbsp;Urim
+amasung Thummim ga loinana thougal touriba am&#257;iba ama l&#257;ktriba
+ph&#257;oba ashengba chinj&#257;k adu kana amatta ch&#257;ba y&#257;de
+h&#257;ina leing&#257;k mapuna makhoida y&#257;thang pirammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v64><sup><span
+lang=EN-GB>64</span></sup></a><span lang=EN-GB>&nbsp;K&#257;nglup adugi apunba
+mashing 42,360 shurammi,&nbsp;<a name=EzraR2v65><sup>65</sup></a><sup>&nbsp;</sup>makhoigi
+nipa amasung nupi meen&#257;i 7337 th&#257;ramde aduga makhoigi eshei shakpa
+nipa amasung nupi 200 leirammi.&nbsp;<a name=EzraR2v66><sup>66</sup></a>&nbsp;Makhoigi
+shagol 736, shagol macha 245,&nbsp;<a name=EzraR2v67><sup>67</sup></a>&nbsp;ut
+435 amasung lola 6720 leirammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v68><sup><span
+lang=EN-GB>68</span></sup></a><span lang=EN-GB>&nbsp;Makhoina Jerusalem da
+leiba L&#257;iningthougi shang yourakpa matamda, imunggi makok thongba mee
+kharana mapham aduda Mapuren’gi shang amuk sh&#257;gatnaba katnapot piningna
+pirammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v69><sup><span
+lang=EN-GB>69</span></sup></a><span lang=EN-GB>&nbsp;Makhoigi ngamjaba adugi
+matung inna makhoina sana mayek 61,000, lupa minas 5000 amasung
+am&#257;ibashingna shetnaba phijol 100 pirammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR2v70><sup><span
+lang=EN-GB>70</span></sup></a><span lang=EN-GB>&nbsp;Am&#257;ibashing, Levi
+mach&#257;shing, eshei shakpashing, thong ng&#257;kpashing amasung
+ningnashanggi man&#257;ishing atoppa khunja khara amasung Israel
+mach&#257;shingga loinana makhoigi khunj&#257;oshingda khund&#257;duna
+leirammi.</span></p>
+
+<h2><a name=EzraR3><span lang=EN-US>L&#257;tnapung Amuk Shemjinba</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>3</span><span
+lang=EN-GB>&nbsp;<a name=EzraR3v1><sup>1</sup></a><sup>&nbsp;</sup>Taretshuba
+tha l&#257;klaba matungda Israel mach&#257;shingna makhoi mas&#257;gi
+khunj&#257;oshingda leiba matamda meeshing Jerusalem da amatta oina
+l&#257;klammi.&nbsp;<a name=EzraR3v2><sup>2</sup></a>&nbsp;Adudagi Jehozadak ki
+mach&#257;nipa Joshua amasung mah&#257;kki marup am&#257;ibashing amasung
+Shealtiel gi mach&#257;nipa Zerubbabel amasung mah&#257;kka loinabashingna
+Mapuren’gi mee Moses ki w&#257;yen-k&#257;nglonda iriba adugi matung inna mei th&#257;duna
+Israel gi Mapuren’gi l&#257;tnapung adu katnapot katlammi.&nbsp;<a
+name=EzraR3v3><sup>3</sup></a>&nbsp;Makhoina makhoigi akoibada leiba meeshingbu
+y&#257;mna kirabasu makhoina yumpham adugi mathakta l&#257;tnapung shemlammi
+aduga maduda L&#257;iningthouda mei th&#257;duna katnapot katlammi.&nbsp;<a
+name=EzraR3v4><sup>4</sup></a>&nbsp;Madugi matungda maduda iriba adugi matung
+inna makhoi numit khudinggi leppa leitana mashing shuna mei th&#257;duna
+Ashengba maphamgi har&#257;o-kummei p&#257;ngthoklammi.<a name=EzraR3v5>&nbsp;<sup>5</sup></a>&nbsp;Madugi
+matungda makhoina ch&#257;ng n&#257;ina mei th&#257;duna katnapot, Anouba
+Th&#257;gi katnapot amasung leptuna thamlaba L&#257;iningthougi ashengba
+Har&#257;o-kummeishingga loinana L&#257;iningthouda masa-mas&#257;gi angamba
+katlammi.<a name=EzraR3v6>&nbsp;<sup>6</sup></a>&nbsp;L&#257;iningthougi
+ashengba maphamgi yumpham shangg&#257;driba oirabasu, tha taretki ah&#257;nba
+numitta makhoina L&#257;iningthouda mei th&#257;duna katnapot katpa hourammi.</span></p>
+
+<h2><span lang=EN-US>Ningnashang Amuk Sh&#257;ba</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR3v7><sup><span
+lang=EN-GB>7</span></sup></a><span lang=EN-GB>&nbsp;Madugi matungda Persia gi
+ningthou ay&#257;ba piba matung inna Lebanon dagi Joppa ph&#257;oba
+ch&#257;ngjourelgi lambida cedar u purakpa y&#257;naba, makhoina yum
+sh&#257;bashingda amasung u shubashingda shel pirammi amasung Sidon amasung
+Tyre gi meeshingda ch&#257;na-thaknaba chinj&#257;k amasung th&#257;o pirammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR3v8><sup><span
+lang=EN-GB>8</span></sup></a><span lang=EN-GB>&nbsp;Makhoina Jerusalem da leiba
+Mapuren’gi shang youraba matung anishuba chahigi anishuba th&#257;da Shealtiel
+gi mach&#257;nipa Zerubbabel, Jehozadak ki mach&#257;nipa Joshua amasung
+makhoigi atoppa machin-man&#257;oshingna (am&#257;ibashing amasung Levi
+mach&#257;shing amasung l&#257;npha oina ph&#257;duna purubadagi Jerusalem da
+hallakkhibashing) thabak shuba hourammi, L&#257;iningthougi shang sh&#257;bagi
+thabak yengshinnaba Levi macha chahi kun amasung kun’gi mathakta leibashingda
+thoud&#257;ng pirammi.&nbsp;<a name=EzraR3v9><sup>9</sup></a>&nbsp;Joshua
+amasung mah&#257;kki mach&#257;nip&#257;shing amasung machin-man&#257;oshing,
+Kadmiel amasung mah&#257;kki mach&#257;nip&#257;shing (Hodaviah gi
+ch&#257;rolshing) amasung Henadad ki mach&#257;nip&#257;shing amasung makhoigi
+mach&#257;nip&#257;shing amasung machin-man&#257;oshing – Levi macha apumbana –
+L&#257;iningthougi shangda thabak shuriba meeshingbu makhoi amatta oina
+yengshillammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR3v10><sup><span
+lang=EN-GB>10</span></sup></a><span lang=EN-GB>&nbsp;Yum sh&#257;bashingna
+L&#257;iningthougi ningnashanggi yumpham thonba houba matamda, Israel gi
+ningthou David na t&#257;klamba adugi matung inna am&#257;ibashingna makhoigi
+phijol shettuna amasung pereshingga p&#257;iduna amasung Levi mach&#257;shingna
+(Asaph ki mach&#257;nip&#257;shingna) kort&#257;n p&#257;iduna
+L&#257;iningthoubu th&#257;gatnaba shem-sh&#257;duna leplammi.&nbsp;<a
+name=EzraR3v11><sup>11</sup></a>&nbsp;Makhoina L&#257;iningthoubu khurumba
+amasung th&#257;gatpaga loinana eshei shaklammi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>“Mah&#257;k
+aphabani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Israel
+gidamak mah&#257;kki nungshiba matam chuppa lengdana lei.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Aduga
+meeshingna L&#257;iningthoubu khonjel w&#257;ngna th&#257;gatlammi, maramdi
+L&#257;iningthougi shang sh&#257;naba yumpham tholle.&nbsp;<a name=EzraR3v12><sup>12</sup></a>&nbsp;Adubu
+h&#257;nna leiramba ningnashang uhouba ahal oiraba am&#257;ibashing, Levi
+mach&#257;shing amasung imunggi makok thongbashingna l&#257;tnapung asigi
+yumpham thonba ubada pukning shokna kaplammi, aduga may&#257;m amana
+har&#257;oduna l&#257;orammi.&nbsp;<a name=EzraR3v13><sup>13</sup></a>&nbsp;Meeshingna
+khonjel houna l&#257;oba maramna kan&#257;na har&#257;oduna l&#257;oribano
+amasung kan&#257;na kaplibano h&#257;ina khangba ngamlamde. Aduga khonjel adu
+y&#257;mna l&#257;pna t&#257;rammi.</span></p>
+
+<h2><a name=EzraR4><span lang=EN-US>Ningnashang Sh&#257;bada Apanba Piba&nbsp;</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>4</span><span
+lang=EN-GB>&nbsp;<a name=EzraR4v1><sup>1</sup></a><sup>&nbsp;</sup>Loidagi
+hallakkhibashingna Israel gi Mapuren L&#257;iningthougi ningnashang ama
+sh&#257;ri h&#257;iba Judah amasung Benjamin gi yeknabashingna p&#257;o
+t&#257;rammi,&nbsp;<a name=EzraR4v2><sup>2</sup></a>&nbsp;makhoi Zerubbabel
+amasung imungshinggi makok thongbashingda l&#257;ktuna h&#257;irammi, “Shang
+sh&#257;bada eikhoina nakhoigi nateng p&#257;ngge maramdi nakhoina toubagumna
+eikhoina nakhoigi Mapurenbu thiri amasung eikhoibu mapham asida Assyria gi ningthou
+Esarhaddon gi matamdagi L&#257;iningthouda katthokpa katli.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR4v3><sup><span
+lang=EN-GB>3</span></sup></a><span lang=EN-GB>&nbsp;Adubu Zerubbabel, Joshua
+amasung Israel gi imungshinggi makok thongbashingna p&#257;okhum pirammi,
+“Eikhoigi Mapuren’gi ningnashang ama sh&#257;bada nakhoi eikhoiga mari leinade.
+Persia gi ningthou Cyrus na eikhoida y&#257;thang pirakkhiba adugi matung inna,
+Eikhoi khaktana Israel gi Mapuren L&#257;iningthougi ningnashang
+sh&#257;gani.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR4v4><sup><span
+lang=EN-GB>4</span></sup></a><span lang=EN-GB>&nbsp;Madugi matungda makhoigi
+akoibada leiba meeshingna Judah gi meeshingbu pukning hanthanaba amasung shang
+sh&#257;bada makhoida akiba poknaba shillammi.&nbsp;<a name=EzraR4v5><sup>5</sup></a>&nbsp;Makhoina
+Persia gi ningthou Cyrus na p&#257;llingei matam manungda amasung Persia gi
+ningthou Darius na p&#257;nba matam ph&#257;oba makhoigi m&#257;yokta thabak
+tounaba amasung makhoigi thour&#257;ngshing adu thug&#257;inaba
+p&#257;ot&#257;k piba meeoishing nektuna thabak touhallammi.</span></p>
+
+<h2><span lang=EN-US>Xerxes amasung Artaxerxes dagi L&#257;kkhiba Athingba</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR4v6><sup><span
+lang=EN-GB>6</span></sup></a><span lang=EN-GB>&nbsp;Xerxes na p&#257;nba
+hourakpa matamda makhoina Judah amasung Jerusalem gi meeshinggi m&#257;yokta
+mar&#257;l shirammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><sup><span lang=EN-GB>7&nbsp;</span></sup><span
+lang=EN-GB>Aduga Persia gi ningthou Artaxerxes, Bishlam, Mithredath, Tabeel
+amasung mah&#257;kki atei marupshingna Artaxerxes ta aiba che ama
+irammi.&nbsp;Aiba che adu Aramaic mayek amasung Aramaic londa irammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR4v8><sup><span
+lang=EN-GB>8</span></sup></a><span lang=EN-GB>&nbsp;L&#257;nmee makok thongba
+Rehum amasung che shuba Shimshai na Jerusalem gi m&#257;yokta ningthou
+Artaxerxes ta makh&#257;gi asigumna aiba che ama irammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR4v9><sup><span
+lang=EN-GB>9</span></sup></a><span lang=EN-GB>&nbsp;L&#257;nmee makok thongba
+Rehum amasung che shuba Shimshai, makhoiga loinariba – Persia, Uruk amasung
+Babylon amasung Susa gi Elam mach&#257;shinggi mathakta leiriba w&#257;yen
+mapushing,&nbsp;<a name=EzraR4v10><sup>10</sup></a>&nbsp;amasung athoiba
+amasung ik&#257;i khumnajariba Ashurbanipal na purakkhiba amasung Samaria gi
+achouba khullen amasung Euphrates ki nongchup thambada sharukta khund&#257;duna
+leihankhiba atoppa meeshing.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR4v11><sup><span
+lang=EN-GB>11</span></sup></a><span lang=EN-GB>&nbsp;(Makhoina mangonda
+th&#257;khiba aiba che adugi sharuk amani.)</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Ningthou
+Artaxerxes ta,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Euphrates
+ki nongchupta leijariba nah&#257;kki nan&#257;ishingdagi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR4v12><sup><span
+lang=EN-GB>12</span></sup></a><span lang=EN-GB>&nbsp;Ningthoudagi eikhoigi
+in&#257;kta l&#257;kkhiba Jews mach&#257;shing adu Jerusalem da chattuna
+shingnaba amasung phattaba achouba khullen adu amuk hanna shemgatli h&#257;iba
+ningthouna khangbiba phagani. Makhoina chekpalshing amuk sh&#257;gatli amasung
+yumpham shemjilli.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR4v13><sup><span
+lang=EN-GB>13</span></sup></a><span lang=EN-GB>&nbsp;Masigi mathakta,
+ningthouna khanggadabadi, karigumba achouba khullen asi amuk sh&#257;gatlabadi
+amasung madugi chekpalshing amuk hanna sh&#257;gatlabadi, k&#257;nggat, loipot,
+pipham thokpa shel amatta piraklaroi, aduga ningthouda k&#257;rakpa shel apanba
+leigani.&nbsp;<a name=EzraR4v14><sup>14</sup></a>&nbsp;Houjik eikhoi ningthougi
+konung makh&#257;da leiba maramna ningthoubu ik&#257;ikhumnadaba h&#257;ibasi
+eikhoigidamak achumba oiroi, maram aduna eikhoina ningthouda khanghannaba
+w&#257;p&#257;o asi th&#257;rakli.&nbsp;<a name=EzraR4v15><sup>15</sup></a>&nbsp;Maram
+asina nah&#257;kki m&#257;ngda leiramba iramba l&#257;irik h&#257;ngdoktuna
+thiba phagani.&nbsp;Iduna leiriba l&#257;irik asida achouba khullen asi
+h&#257;iba indaba, akoibada leiriba ningthoushingda aw&#257;ba piba amasung
+th&#257;ina mam&#257;ngngeidagi shingnaba achouba khullen amani h&#257;iba
+nah&#257;kna phanggani. Maram aduna achouba khullen asi tumna
+m&#257;nghankhi.&nbsp;<a name=EzraR4v16><sup>16</sup></a>&nbsp;Eikhoina
+ningthouda khanghalli madudi karigumba achouba khullen asi sh&#257;gatlaba
+amasung madugi chekpalshing shemjin-sh&#257;jillabadi Euphrates ki nongchupta
+nah&#257;kki kari amatta leiroi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR4v17><sup><span
+lang=EN-GB>17</span></sup></a><span lang=EN-GB>&nbsp;Ningthouna p&#257;okhum
+asi th&#257;rakkhi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>L&#257;nmee
+makok thongba Rehum, che shuba Shimshai amasung Samaria amasung Euphrates ki
+nongchupta leiba meeoishingda:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Khurumjari.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR4v18><sup><span
+lang=EN-GB>18</span></sup></a><span lang=EN-GB>&nbsp;Nakhoina eikhoida
+th&#257;rakpa aiba che adu eigi m&#257;ngda p&#257;re amasung handokle.&nbsp;<a
+name=EzraR4v19><sup>19</sup></a>&nbsp;Eina y&#257;thang ama piduna thijille,
+aduga achouba khullen asina ningthoushinggi m&#257;yokta l&#257;n shoknaba
+amasung shingnaba amasung l&#257;lhoubagi sh&#257;nglaba w&#257;ri ama lei
+h&#257;iba khangba ngamle.&nbsp;<a name=EzraR4v20><sup>20</sup></a>&nbsp;Euphrates
+ki nongchup maphamshingda Jerusalem gi akanba ningthoushingna p&#257;llammi,
+amasung makhoida k&#257;nggat, loipot amasung potki mamal pirammi.&nbsp;<a
+name=EzraR4v21><sup>21</sup></a>&nbsp;nah&#257;kna y&#257;thang puraktriba
+ph&#257;oba achouba khullen sh&#257;gatpa lepnaba, houjik meeshing asida
+achouba khullen asi sh&#257;gatpa lepnaba y&#257;thang ama pibiyu.&nbsp;<a
+name=EzraR4v22><sup>22</sup></a>&nbsp;W&#257;pham asi thoush&#257;daba touganu.
+Karigidamak ningthoushinggi ap&#257;mbagi m&#257;yokta shingnahan’gani?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR4v23><sup><span
+lang=EN-GB>23</span></sup></a><span lang=EN-GB>&nbsp;Ningthou Artaxerxes ki
+aiba chedagi namthokpa che ama Rehum amasung che shuba Shimshai amasung
+makhoigi marupshingda p&#257;hanba matamda makhoi khudakta Jerusalem da leiba
+Jews mach&#257;shinggi man&#257;kta chattuna makhoina shuriba thabak adu
+namphuda lep’hankhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR4v24><sup><span
+lang=EN-GB>24</span></sup></a><span lang=EN-GB>&nbsp;Asumna Persia gi ningthou
+Darius na p&#257;nba anishuba chahi ph&#257;oba Jerusalem da Mapuren’gi shang
+sh&#257;bagi thabak leplammi.</span></p>
+
+<h2><a name=EzraR5><span lang=EN-US>Tattenai na Darius na Aiba Che</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>5</span><span
+lang=EN-GB>&nbsp;<a name=EzraR5v1><sup>1</sup></a><sup>&nbsp;</sup>Iddo gi
+ch&#257;rol m&#257;ichou Haggai amasung m&#257;ichou Zechariah na Judah amasung
+Jerusalem da leiriba Jews mach&#257;shingda makhoigi mathakta leiriba Israel gi
+Mapuren’gi mingda wa t&#257;kthoklammi.&nbsp;<a name=EzraR5v2><sup>2</sup></a>&nbsp;Adudagi
+Shealtiel gi mach&#257;nipa Zerubbabel amasung Jehozadak ki mach&#257;nipa
+Joshua na Jerusalem da Mapuren’gi shang sh&#257;gatnaba shem-sh&#257;rammi.
+Aduga Mapuren’gi m&#257;ichoushingna makhoiga loinana leirammi amasung makhoigi
+mateng p&#257;nglammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR5v3><sup><span
+lang=EN-GB>3</span></sup></a><span lang=EN-GB>&nbsp;Matam aduda Euphrates ki
+nongchupki leing&#257;k mapu Tattenai amasung Shethar Bozenai amasung makhoiga
+loinabashing makhoigi man&#257;kta chattuna hanglammi, “Ningnashang asi
+sh&#257;gatnaba amasung shemjin-sh&#257;jinba kan&#257;na ay&#257;ba pibage?”&nbsp;<a
+name=EzraR5v4><sup>4</sup></a>&nbsp;Makhoina asisu hanglammi, “Shang
+sh&#257;riba meeshinggi maming kari koui?”&nbsp;<a name=EzraR5v5><sup>5</sup></a>&nbsp;Adubu
+makhoigi Mapuren’gi mit Jew ahalshinggi mathakta leirammi, aduga Darius ta
+p&#257;o ama pidriph&#257;oba amasung mah&#257;kki aiba p&#257;okhum
+l&#257;ktriph&#257;oba makhoibu thinglammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR5v6><sup><span
+lang=EN-GB>6</span></sup></a><span lang=EN-GB>&nbsp;Masi Euphrates ki
+nongchupki leing&#257;k mapu Tattenai amasung Shethar Bozenai amasung makhoigi
+loinabashing amasung Euphrates ki nongchupki phamn&#257;ibashingna ningthou
+Darius ta th&#257;rakpa aiba che adugi namthokpa che amani.&nbsp;<a
+name=EzraR5v7><sup>7</sup></a>&nbsp;Makhoina mangonda th&#257;rakpa adu asumna
+h&#257;iri:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Ningthou
+Darius ta:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Khurumjari.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR5v8><sup><span
+lang=EN-GB>8</span></sup></a><span lang=EN-GB>&nbsp;Eikhoina Judah gi ngamkhei,
+p&#257;nggallaba Mapuren’gi ningnashangda chatlui h&#257;iba ningthouna
+khangbigani. Meeshingna achouba nung shijinnaduna sh&#257;ri amasung chekpalda
+achouba up’h&#257;pli.&nbsp;Thabak asi pukning changna shuri amasung makhoigi
+lamjing makh&#257;da khongm&#257;ng ch&#257;oshilli.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR5v9><sup><span
+lang=EN-GB>9</span></sup></a><span lang=EN-GB>&nbsp;Eikhoina ahalshingda
+w&#257;hang touduna makhoida hangkhi, “Ningnashang asi sh&#257;gatnaba amasung
+shemjinnaba nakhoida kan&#257;na ay&#257;ba pibage?”&nbsp;<a name=EzraR5v10><sup>10</sup></a>&nbsp;Nah&#257;kna
+khangba y&#257;naba eikhoina makhoigi maming ishinnaba makhoida makhoigi
+luchingbashinggi maming hanglammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR5v11><sup><span
+lang=EN-GB>11</span></sup></a><span lang=EN-GB>&nbsp;Makhoina eikhoida
+pirakkhiba p&#257;okhum asini:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>“Eikhoi
+nongmadon amasung m&#257;lemgi Mapuren’gi man&#257;ishingni, amasung chahi
+kay&#257;gi m&#257;ngda Israel gi achouba ningthou amana sh&#257;ramba
+ningnashang adu eikhoina amuk sh&#257;gatpani.&nbsp;<a name=EzraR5v12><sup>12</sup></a>&nbsp;Adubu
+eikhoigi ipa-ipushingna nongmadon’gi Mapurenbu ash&#257;oba pokkhiba maramna
+mah&#257;kna ningnashang asibu tumna m&#257;nghankhiba amasung meeshingbu
+Babylon da ph&#257;duna pukhiba Babylon gi ningthou Chaldea macha
+Nebuchadnezzar gi khutta shinnakhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR5v13><sup><span
+lang=EN-GB>13</span></sup></a><span lang=EN-GB>&nbsp;Adum oinamak, Babylon gi
+ningthou Cyrus na p&#257;nba ah&#257;nba chahida Ningthou Cyrus na Mapuren’gi
+sham asi amuk shemjinnaba y&#257;thang ama th&#257;dokkhi.&quot;&nbsp;<a
+name=EzraR5v14><sup>14</sup></a>&nbsp;Nebuchadnezzar na Jerusalem dagi puduna
+Babylon gi l&#257;ishangda thamlamba Mapuren’gi ningnashanggi sana-lup&#257;na
+sh&#257;ba potshing adu Babylon gi l&#257;ishangdagi louthokkhi. “Madugi
+matungda ningthou Cyrus na may&#257;m adu mah&#257;kna leing&#257;k mapu oina
+pham h&#257;pkhiba Sheshbazzar kouba mee amada pirammi;&nbsp;<a name=EzraR5v15><sup>15</sup></a>&nbsp;aduga
+mah&#257;kna mangonda h&#257;irammi, ‘Potshing asi puduna Jerusalem gi ningnashangda
+h&#257;pchillu. Aduga mapham aduda leiriba Mapuren’gi shang adu amuk
+sh&#257;gatlu.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR5v16><sup><span
+lang=EN-GB>16</span></sup></a><span lang=EN-GB>&nbsp;Asumna Sheshbazzar
+l&#257;ktuna Jerusalem da Mapuren’gi shanggi yumpham thonkhi. Numit adudagi
+houduna houjik ph&#257;obada sh&#257;bagi thabak chatthari adubu houjik
+ph&#257;oba sh&#257;ba loidri.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR5v17><sup><span
+lang=EN-GB>17</span></sup></a><span lang=EN-GB>&nbsp;Houjik karigumba
+ningthouna y&#257;birabadi, ningthou Cyrus na th&#257;ngeishengna Jerusalem da
+Mapuren’gi shang asi amuk sh&#257;gatnaba y&#257;thang ama th&#257;dokkhibra
+h&#257;ibadu Babylon gi ningthougi iduna leiriba l&#257;irikta yengbiyu. Adugi
+matungda ningthouna w&#257;pham asigi mat&#257;ngda mah&#257;kki w&#257;rep
+eikhoida th&#257;biraksanu.</span></p>
+
+<h2><a name=EzraR6><span lang=EN-US>Darius ki Y&#257;thang</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>6</span><span
+lang=EN-GB>&nbsp;<a name=EzraR6v1><sup>1</sup></a><sup>&nbsp;</sup>Madugi
+matungda ningthou Darius na y&#257;thang ama pirammi, aduga makhoina Babylon da
+ariba pot thampham yum aduda thirammi.&nbsp;<a name=EzraR6v2><sup>2</sup></a>&nbsp;Media
+gi ngamkhei Ecbatana gi achouba shang amada l&#257;irik ama phanglammi, maduda
+asumna irammi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Aiba
+Che:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR6v3><sup><span
+lang=EN-GB>3</span></sup></a><span lang=EN-GB>&nbsp;Ningthou Cyrus na
+p&#257;nba ah&#257;nba chahida, ningthouna Jerusalem da leiriba Mapuren’gi
+ningnashanggi mat&#257;ngda y&#257;thang ama th&#257;dokkhi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Katthokpa
+katnaba mapham ama oina ningnashang amuk sh&#257;gatsanu, amasung madugi
+yumpham thonsanu. Masi khudup mariphudra w&#257;nggadabani amasung khudup
+mariphudra p&#257;kkadabani,&nbsp;<a name=EzraR6v4><sup>4</sup></a>&nbsp;achouba
+nung marol ahum amasung amana u’ga loinana shemgadabani.&nbsp;Masida
+changgadaba shel adu ningthougi lan-thumdagi pigadabani.&nbsp;<sup>5&nbsp;</sup>Aduga
+Nebuchadnezzar na Jerusalem gi ningnashangdagi puduna Babylon da purakkhiba
+Mapuren’gi shanggi sana amasung lup&#257;gi potshing adusu Jerusalem gi
+ningnashangda leiriba makhoigi maphamda thamgadabani;&nbsp;may&#257;m adu
+Mapuren’gi shangda thamgadabani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR6v6><sup><span
+lang=EN-GB>6</span></sup></a><span lang=EN-GB>&nbsp;Aduna, Euphrates ki
+nongchupki leing&#257;k mapu Tattenai amasung Shethar Bozenai amasung nakhoi,
+mapham aduda makhoiga loinaribashing, mapham adudagi l&#257;pna leiyu.&nbsp;<a
+name=EzraR6v7><sup>7</sup></a>&nbsp;Mapuren’gi ningnashang sh&#257;bada ayetpa
+piganu.&nbsp;Jews leing&#257;k mapu amasung Jews ahalshingna mapham aduda
+Mapuren’gi shang amuk sh&#257;gatsanu.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR6v8><sup><span
+lang=EN-GB>8</span></sup></a><span lang=EN-GB>&nbsp;Masigi mathakta, Mapuren’gi
+shang asi sh&#257;bada nakhoina Jews ahalshinggidamak kari tougadage h&#257;iba
+eina y&#257;thang piri:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Meeshing
+asigi khushumal ningthougi lan-thumdagi, Euphrates ki nongchuptagi phanglakpa
+sheldagi matik ch&#257;na pigadabani, maram aduna thabak asi lep’halloi.&nbsp;<a
+name=EzraR6v9><sup>9</sup></a>&nbsp;Jerusalem da leiba am&#257;ibashingna
+nirakpagi matung inna – nongmadon’gi Mapurenda mei th&#257;duna katnaba
+katnapot-shan lamcha, y&#257;o l&#257;ba, y&#257;o macha l&#257;ba amasung
+gehu, thum, drakha mahi, amasung th&#257;o, aw&#257;tpa leitana numit khudinggi
+pigadabani.&nbsp;<a name=EzraR6v10><sup>10</sup></a>&nbsp;Asumna makhoina
+nongmadon’gi Mapurenda pennaba katthokpa katpa ngamgani amasung ningthou
+amasung mah&#257;kki mach&#257;nip&#257;shing y&#257;iphaba oinaba
+h&#257;ijagani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR6v11><sup><span
+lang=EN-GB>11</span></sup></a><span lang=EN-GB>&nbsp;Masigi mathakta, eina
+y&#257;thang piri madudi kan&#257;gumba amana y&#257;thang asi onthoklabadi
+mah&#257;kki yumdagi humd&#257;ng ama louthoktuna mah&#257;kpu maduda lengduna
+thamgadabani. Aduga mar&#257;l asigi cheir&#257;k oina mah&#257;kki mayum uphul
+olhan’gadabani.&nbsp;<a name=EzraR6v12><sup>12</sup></a>&nbsp;Mapham asida
+Mapuren’gi ming leinaba shemkhiba Mapurenna y&#257;thang asibu hongdoknaba
+nattraga Jerusalem da leiba ningnashang asibu tumna m&#257;nghanba ningthou
+nattraga mee adu leikha t&#257;han’gadabani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Darius
+eina y&#257;thang asi th&#257;dokli. Masi ningthijana p&#257;ngthokkadabani.</span></p>
+
+<h2><span lang=EN-US>Ningnashang Sh&#257;ba Loishinba amasung Shangg&#257;ba</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR6v13><sup><span
+lang=EN-GB>13</span></sup></a><span lang=EN-GB>&nbsp;Adudagi ningthou Darius na
+th&#257;rakpa y&#257;thang adu Euphrates ki nongchupki leing&#257;k mapu
+Tattenai amasung Shethar Bozenai amasung makhoiga loinariba meeshingna
+y&#257;mna chekshinna p&#257;ngthokkhi.&nbsp;<a name=EzraR6v14><sup>14</sup></a>&nbsp;Maram
+aduna Jews ahalshingna m&#257;ichou Haggai amasung Iddo gi ch&#257;rol
+w&#257;p&#257;o shandokpa Zechariah gi makh&#257;da makha t&#257;na
+sh&#257;gatlammi amasung khum&#257;ng ch&#257;oshillammi. Makhoina Israel gi
+Mapuren’gi amasung Persia gi ningthou Cyrus, Darius amasung Artaxerxes ki
+y&#257;thang matung inna ningnashang sh&#257;ba loirammi.&nbsp;<a
+name=EzraR6v15><sup>15</sup></a>&nbsp;Ningthou Darius na p&#257;nba tarukshuba
+chahi Adahra th&#257;gi humnishuba numitta ningnashang sh&#257;ba loishinkhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR6v16><sup><span
+lang=EN-GB>16</span></sup></a><span lang=EN-GB>&nbsp;Adudagi Israel gi khunja –
+am&#257;ibashing, Levi mach&#257;shing amasung atoppa loidagi hallakpashingna
+Mapuren’gi shang katthokpagi thouram har&#257;ona p&#257;ngthoklammi.&nbsp;<a
+name=EzraR6v17><sup>17</sup></a>&nbsp;Mapuren’gi shang asi katthoknaba makhoina
+shan l&#257;ba ch&#257;ma, y&#257;o l&#257;ba ch&#257;ni, y&#257;o l&#257;ba
+macha ch&#257;mari amasung Israel apumbagi ayol-ar&#257;n’gi katnapot oina
+Israel gi sal&#257;i amamamgi hameng l&#257;ba tar&#257;nithoi katlammi.&nbsp;<a
+name=EzraR6v18><sup>1</sup></a><sup>8&nbsp;</sup>Aduga makhoina Moses ki
+L&#257;irikta iriba adugi matung inna Jerusalem da Mapuren’gi thougal toubada
+makhoigi th&#257;k matung inna amasung k&#257;nglup n&#257;ina am&#257;ibashing
+pham h&#257;plammi.</span></p>
+
+<h2><span lang=EN-US>Ar&#257;n-Ch&#257;kkh&#257;ng</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR6v19><sup><span
+lang=EN-GB>19</span></sup></a><span lang=EN-GB>&nbsp;Ah&#257;nba th&#257;gi
+tar&#257;marishuba numitta loidagi hallakpa meeshingna
+Ar&#257;n-ch&#257;kh&#257;ng kh&#257;nglammi.&nbsp;<a name=EzraR6v20><sup>20</sup></a>&nbsp;Am&#257;ibashing
+amasung Levi mach&#257;shingna makhoi mas&#257;bu shengdoktuna makhoi
+may&#257;msu shengdoklammi. Levi mach&#257;shingna loidagi hallakkhiba
+meeshing, makhoigi machin-man&#257;o am&#257;ibashing amasung makhoi
+mas&#257;gidamak Ar&#257;n-Ch&#257;kkh&#257;nggi y&#257;o adu
+h&#257;tlammi.&nbsp;<a name=EzraR6v21><sup>21</sup></a>&nbsp;Asumna Israel gi
+Mapuren L&#257;iningthoubu thiba y&#257;naba, loidagi hallakkhiba Israel
+mach&#257;shingna shengdaba thabak touba makhoigi yumlonnaba Jew nattaba
+phurupshingdagi tokh&#257;ina leiba mee khudingmakka loinana
+Ar&#257;n-Ch&#257;kkh&#257;nggi y&#257;o adu ch&#257;rammi.&nbsp;<a
+name=EzraR6v22><sup>22</sup></a>&nbsp;Makhoina numit taretni
+har&#257;o-nungng&#257;ina H&#257;mei Y&#257;odaba har&#257;o-kummei
+p&#257;ngthoklammi, maramdi L&#257;iningthouna Assyria gi ningthougi pukning
+aonba puraktuna makhoi y&#257;mna har&#257;orammi, maram aduna Israel gi Mapuren,
+Mapuren’gi shang sh&#257;bagi thabakta mah&#257;kna mateng p&#257;nglammi.</span></p>
+
+<h2><a name=EzraR7><span lang=EN-US>Ezra na Jerusalem da L&#257;kpa</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>7</span><span
+lang=EN-GB>&nbsp;<a name=EzraR7v1><sup>1</sup></a><sup>&nbsp;</sup>H&#257;iribashing
+asigi matungda Persia gi ningthou Artaxerxes na p&#257;llingei manungda,
+Seraiah gi mach&#257;nipa Ezra, Hilkiah gi mach&#257;nipa, Azariah gi
+mach&#257;nipa</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v2><sup><span
+lang=EN-GB>2</span></sup></a><span lang=EN-GB>&nbsp;Shallum gi mach&#257;nipa,
+Zadok ki mach&#257;nipa, Ahitub ki mach&#257;nipa,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v3><sup><span
+lang=EN-GB>3</span></sup></a><span lang=EN-GB>&nbsp;Amariah gi mach&#257;nipa,
+Azariah gi mach&#257;nipa, Meraioth ki mach&#257;nipa,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v4><sup><span
+lang=EN-GB>4</span></sup></a><span lang=EN-GB>&nbsp;Zerahiah gi mach&#257;nipa,
+Uzzi gi mach&#257;nipa, Bukki gi mach&#257;nipa</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v5><sup><span
+lang=EN-GB>5</span></sup></a><span lang=EN-GB>&nbsp;Abishua gi mach&#257;nipa,
+Phinehas ki mach&#257;nipa, Eleazar gi mach&#257;nipa, makok thongba
+am&#257;iba Aaron gi mach&#257;nipa,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v6><sup><span
+lang=EN-GB>6</span></sup></a><span lang=EN-GB>&nbsp;Ezra na Babylon dagi
+l&#257;kkhi. Mah&#257;k Israel gi L&#257;iningthou Mapurenna piramba. Moses ki
+w&#257;yen-k&#257;nglon khangba mahei tambiba meeshak ama oirammi. Mah&#257;kna
+nonjaba khudingmak ningthouna pirammi, maramdi mah&#257;kki Mapuren L&#257;iningthougi
+khut mah&#257;kki mathakta leirammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v7><sup><span
+lang=EN-GB>7</span></sup></a><span lang=EN-GB>&nbsp;Israel macha khara,
+am&#257;ibashing, Levi mach&#257;shing, eshei shakpashing, thong
+ng&#257;kpashing amasung ningnashangda thougal toubashing y&#257;ona Ningthou
+Artaxerxes na p&#257;nba taretshuba chahida Jerusalem da l&#257;klammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v8><sup><span
+lang=EN-GB>8</span></sup></a><span lang=EN-GB>&nbsp;Ningthouna p&#257;nba
+taretshuba chahigi mang&#257;shuba th&#257;da Jerusalem da thunglammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v9><sup><span
+lang=EN-GB>9</span></sup></a><span lang=EN-GB>&nbsp;Mah&#257;kna ah&#257;nba
+th&#257;gi ah&#257;nba numitta Babylon dagi l&#257;kpa hourakkhi, maramdi
+mah&#257;kki Mapuren’gi thouj&#257;l heiraba khut mah&#257;kki mathakta
+leibiduna mang&#257;shuba th&#257;gi ah&#257;nba numitta Jerusalem da thunglammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v10><sup><span
+lang=EN-GB>10</span></sup></a><span lang=EN-GB>&nbsp;Maramdi Ezra na
+L&#257;iningthougi W&#257;yen-k&#257;nglon neinanaba amasung ng&#257;knaba
+amasung Israel da masigi chatna-k&#257;nglonshing amasung
+w&#257;yen-k&#257;nglonshing tambibada mas&#257;bu katthoklammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v11><sup><span
+lang=EN-GB>11</span></sup></a><span lang=EN-GB>&nbsp;Masi am&#257;iba amasung
+mahei tambiba, Israel gidamak L&#257;iningthouna pibiba y&#257;thangshing
+amasung chatna-k&#257;nglonshinggi mat&#257;ngda khangba Ezra da ningthou
+Artaxerxes na pikhiba aiba che adugi namthokpa che amani:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v12><sup><span
+lang=EN-GB>12</span></sup></a><span lang=EN-GB>&nbsp;Ningthoushinggi ningthou
+Artaxerxes,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Nongmadon’gi
+Mapuren’gi w&#257;yen-k&#257;nglon tambiba am&#257;iba Ezra da:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Khurumjari.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v13><sup><span
+lang=EN-GB>13</span></sup></a><span lang=EN-GB>&nbsp;Houjik eigi ningthou
+leib&#257;kta leiriba Israel mach&#257;shinggi maraktagi am&#257;ibashing
+amasung Levi mach&#257;shing y&#257;ona nangga loinana Jerusalem da chatpa
+p&#257;mlabadi chatnaba eina y&#257;thang asi piri.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v14><sup><span
+lang=EN-GB>14</span></sup></a><span lang=EN-GB>&nbsp;Ningthouna nang amasung
+mah&#257;kki p&#257;ot&#257;k piba mee taretka loinana nanggi khutta nanggi
+Mapuren’gi W&#257;yen-k&#257;nglon’ga mari leinana Judah amasung Jerusalem gi
+maramda hanglunaba th&#257;ri.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v15><sup><span
+lang=EN-GB>15</span></sup></a><span lang=EN-GB>&nbsp;Masigi mathakta, ningthou
+amasung mah&#257;kki p&#257;ot&#257;k pibashingna Jerusalem da leiriba Israel
+gi Mapuren’gi leiphamda mas&#257;gi aningbada pikhiba sana amasung lupa adu
+nakhoiga loinana,&nbsp;<a name=EzraR7v16><sup>16</sup></a>&nbsp;aduga Babylon
+gi leib&#257;ktagi lupa sana amasung Jerusalem da leiba makhoigi Mapuren’gi
+ningnashanggidamak khunja amasung am&#257;ibashingna mas&#257;gi aningbada
+pikhiba katnapotshing pugadabani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v17><sup><span
+lang=EN-GB>17</span></sup></a><span lang=EN-GB>&nbsp;Shel asina sha l&#257;ba,
+y&#257;o l&#257;ba amasung y&#257;o l&#257;ba macha, makhoigi katnapot
+mahei-maronggi katnapot amasung thaknaba katnapotshingga loinana puduna
+Jerusalem da leiba nanggi Mapuren’gi ningnashanggi l&#257;tnapungda katlu.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v18><sup><span
+lang=EN-GB>18</span></sup></a><span lang=EN-GB>&nbsp;Madugi matungda nang
+amasung nanggi nachin-nan&#257;o Jews mach&#257;shingna nanggi Mapuren’gi
+ap&#257;mbagi matung inna khutta leihouriba sana amasung lupa adu
+khw&#257;idagi phagadaba ma’ongda tousanu.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v19><sup><span
+lang=EN-GB>19</span></sup></a><span lang=EN-GB>&nbsp;Nanggi Mapuren’gi
+ningnashangda khurumbada shijinnanaba Mapurenna nangonda shinnariba potshing
+asi Jerusalem gi Mapurenda shinnou.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v20><sup><span
+lang=EN-GB>20</span></sup></a><span lang=EN-GB>&nbsp;Amasung nanggi Mapuren’gi
+ningnashanggidamak aw&#257;tpa pot adu nangna piba ngamgani, nangna ningthougi
+lan-thumdagi piba y&#257;gani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v21><sup><span
+lang=EN-GB>21</span></sup></a><span lang=EN-GB>&nbsp;Houjik Ningthou Artaxerxes
+eina, nongmadon’gi Mapuren’gi W&#257;yen-k&#257;nglon tambiba am&#257;iba Ezra
+na nangondagi nirakpa matamda mar&#257;ng k&#257;ina pinaba Euphrates ki
+nongchupta leiriba shel p&#257;nnabashingda y&#257;thang piri –&nbsp;<a
+name=EzraR7v22><sup>22</sup></a>&nbsp;lupa mayek talents ch&#257;ma
+ph&#257;oba, gehu h&#257;pnaba kon ch&#257;ma, drakha mahi bath ch&#257;ma,
+chorophon th&#257;o bath ch&#257;ma ph&#257;oba amasung thum akaknaba leitaba
+pinaba y&#257;thang pire.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v23><sup><span
+lang=EN-GB>23</span></sup></a><span lang=EN-GB>&nbsp;Nongmadon’gi Mapurenna
+t&#257;kpiba khudingmak, nongmadon’gi Mapuren’gi ningnashanggidamak hei-shingna
+tougadabani. Ningthou amasung mah&#257;kki mach&#257;nip&#257;shinggi
+leing&#257;kta karigi ash&#257;oba leigani?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v24><sup><span
+lang=EN-GB>24</span></sup></a><span lang=EN-GB>&nbsp;Mapuren’gi shang asida
+leiriba am&#257;ibashing, Levi mach&#257;shing, eshei shakpashing, thong
+ng&#257;kpa, ningnashanggi man&#257;ishing nattraga atoppa thabak toubashingda
+k&#257;nggat, loipot nattraga atei amatta louba y&#257;de h&#257;ibasi nakhoina
+khanggadabani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v25><sup><span
+lang=EN-GB>2</span></sup></a><sup><span lang=EN-GB>5&nbsp;</span></sup><span
+lang=EN-GB>Aduga Ezra, nangna leiriba nanggi Mapuren’gi loushingga loinana,
+nanggi Mapuren’gi w&#257;yen-k&#257;nglonshing khangba Euphrates ki nongchupta
+leiriba meeshing achumba w&#257;yen pinaba leing&#257;k mapushing amasung
+w&#257;yen mapushing khandoktuna pham h&#257;pkadabani. Aduga masi khangdaba
+meeshingda nakhoina tambigadabani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v26><sup><span
+lang=EN-GB>26</span></sup></a><span lang=EN-GB>&nbsp;Kan&#257;gumbana nanggi
+Mapuren’gi w&#257;yen-k&#257;nglon amasung ningthougi w&#257;yen-k&#257;nglon
+ng&#257;ktrabadi shibagi cheir&#257;k pigadabani, tumna m&#257;nghan’gadabani,
+lan-thum matkadabani nattraga keishum shangda thamgadabani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR7v27><sup><span
+lang=EN-GB>27</span></sup></a><span lang=EN-GB>&nbsp;Eikhoigi ipa-ipushinggi
+Mapuren L&#257;iningthoubu th&#257;gatchari, mah&#257;kna ningthougi thammoida
+Jerusalem da leiriba L&#257;iningthougi shangbu matou asumna ik&#257;i
+khumnabire&nbsp;<a name=EzraR7v28><sup>28</sup></a>&nbsp;amasung mah&#257;kna
+ningthou amasung mah&#257;kki p&#257;ot&#257;k pibashing amasung ningthougi
+p&#257;nggal kallaba angam-athou pumnamakki m&#257;ngda eingonda mah&#257;kki
+aphaba meenungshi utpire. Eigi Mapuren L&#257;iningthougi khut eigi ithakta
+thambiba map&#257;nna, ei thouna leina Israel gi makok thongba meeshing eiga
+loinana chatnaba koubire.</span></p>
+
+<h2><a name=EzraR8><span lang=EN-US>Ezra ga Hallakkhiba Imunggi Makok
+Thongbashing</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>8</span><span
+lang=EN-GB>&nbsp;<a name=EzraR8v1><sup>1</sup></a><sup>&nbsp;</sup>H&#257;iribashing
+asi ningthou Artaxerxes ki matamda eiga loinana Babylon dagi l&#257;kkhiba
+imunggi makok thongbashing amasung makhoiga loinana maming ishillaba
+meeshingni:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR8v2><sup><span
+lang=EN-GB>2</span></sup></a><span lang=EN-GB>&nbsp;Phinehas, Gershom
+dagi;&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Ithamar,
+Daniel gi ch&#257;roldagi;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>David,
+Hattush dagi ch&#257;roldagi,&nbsp;<a name=EzraR8v3><sup>3</sup></a><sup>&nbsp;</sup>Shekaniah
+gi ch&#257;roldagi,&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Parosh,
+Zechariah ki ch&#257;roldagi amasung mah&#257;kka loinaramba nipa 150 gi maming
+y&#257;orammi;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR8v4><sup><span
+lang=EN-GB>4</span></sup></a><span lang=EN-GB>&nbsp;Pahath Moab ki, Zerahiah gi
+mach&#257;nipa Eliehoenai ch&#257;roldagi amasung mah&#257;kka loinaramba nipa
+200;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR8v5><sup><span
+lang=EN-GB>5</span></sup></a><span lang=EN-GB>&nbsp;Zattu, Jahaziel, Shekaniah
+gi ch&#257;roldagi amasung mah&#257;kka loinaramba nipa 300;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR8v6><sup><span
+lang=EN-GB>6</span></sup></a><span lang=EN-GB>&nbsp;Adin, Jonathan, Ebed gi
+ch&#257;roldagi amasung mah&#257;kka loinaramba nipa 50;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR8v7><sup><span
+lang=EN-GB>7</span></sup></a><span lang=EN-GB>&nbsp;Elam, Athaliah gi
+mach&#257;nipa Jeshaiah gi Elam gi ch&#257;roldagi amasung mah&#257;kka
+loinaramba nipa 70;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR8v8><sup><span
+lang=EN-GB>8</span></sup></a><span lang=EN-GB>&nbsp;Shephatiah, Michael gi
+mach&#257;nipa Zebadiah gi ch&#257;roldagi amasung mah&#257;kka loinaramba nipa
+80;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR8v9><sup><span
+lang=EN-GB>9</span></sup></a><span lang=EN-GB>&nbsp;Joab, Jehiel gi
+mach&#257;nipa Obadiah ki ch&#257;roldagi amasung mah&#257;kka loinaramba nipa
+218;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR8v10><sup><span
+lang=EN-GB>10</span></sup></a><span lang=EN-GB>&nbsp;Bani, Josiphiah gi
+mach&#257;nipa Shelomith gi ch&#257;rolshing amasung mah&#257;kka loinaramba
+nipa 160;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR8v11><sup><span
+lang=EN-GB>11</span></sup></a><span lang=EN-GB>&nbsp;Bebai gi ch&#257;rol,
+Bebai gi mach&#257;nipa Zechariah dagi amasung mah&#257;kka loinaramba nipa 28;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR8v12><sup><span
+lang=EN-GB>12</span></sup></a><span lang=EN-GB>&nbsp;Azgad ki ch&#257;rol,
+Hakkatan gi mach&#257;nipa Johanan dagi amasung mah&#257;kka loinaramba nipa
+110;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR8v13><sup><span
+lang=EN-GB>13</span></sup></a><span lang=EN-GB>&nbsp;Adonikam gi
+ch&#257;roldagi, Eliphelet, Jeuel amasung Shemaiah h&#257;ina koiba,
+ikon-konbashing amasung makhoiga loinaramba nipa 60;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR8v14><sup><span
+lang=EN-GB>14</span></sup></a><span lang=EN-GB>&nbsp;Bigvai, Uthai amasung
+Zakkur gi ch&#257;roldagi, amasung makhoiga loinaramba nipa 70.</span></p>
+
+<h2><span lang=EN-US>Jerusalem da Hallakpa</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR8v15><sup><span
+lang=EN-GB>15</span></sup></a><span lang=EN-GB>&nbsp;Eina makhoibu Ahava
+p&#257;ngna chenba ithei maril man&#257;kta punna kourammi, aduga eikhoi mapham
+aduda numit humni leipham shemduna leirammi. Eina meeshing amasung
+am&#257;ibashinggi marakta yengba matamda mapham aduda Levi macha amatta
+y&#257;oramde.&nbsp;<a name=EzraR8v16><sup>16</sup></a>&nbsp;Maram aduna eina
+luchingba Eliezer, Ariel, Shemaiah, Elnathan, Jariba, Elnathan, Nathan,
+Zechariah amasung Meshullam amasung mahei tamba heiba Jehoiarib amasung
+Elnathan bu kourammi,&nbsp;<a name=EzraR8v17><sup>17</sup></a>&nbsp;aduga eina
+makhoibu Casiphia da leiba luchingba Iddo gi man&#257;kta th&#257;rammi. Eina
+makhoida Iddo amasung mah&#257;kki machin-man&#257;oshing, Casiphia da leiba
+ningnashanggi thougal touribashingda kari wa h&#257;igani h&#257;ina
+h&#257;irammi, madugi maramna makhoina eikhoigi Mapuren’gi shang yengshinnaba
+eikhoigi in&#257;kta purakpa y&#257;gani.&nbsp;<a name=EzraR8v18><sup>18</sup></a>&nbsp;Eikhoigi
+Mapuren’gi thouj&#257;l heiraba khut eikhoigi ithakta leiba maramna makhoina
+eikhoida Israel gi mach&#257;nipa Levi gi mach&#257;nipa Mahli ch&#257;rol,
+matik ch&#257;raba Sherebiah amasung mach&#257;nipa amasung mah&#257;kki
+machin-man&#257;oshinggi maraktagi nipa 18 purakkhi;&nbsp;<a name=EzraR8v19><sup>19</sup></a>&nbsp;aduga
+Hashabiah ga loinana Merari gi ch&#257;roldagi Jeshaiah amasung mah&#257;kki
+machin-man&#257;oshing amasung macha thokpa nipa 20 y&#257;orammi.&nbsp;<a
+name=EzraR8v20><sup>20</sup></a>&nbsp;Makhoina ningnashanggi thougal touba mee
+220 su puraklammi – masi David amasung phamn&#257;ibashingna Levi
+mach&#257;shinggi mateng p&#257;ngnaba lingkhatlamba k&#257;nglup amani. Makhoi
+pumnamakki maming ishinduna thamlammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR8v21><sup><span
+lang=EN-GB>21</span></sup></a><span lang=EN-GB>&nbsp;Ahava gi ithei maril
+man&#257;kta, eikhoi eikhoigi Mapuren’gi m&#257;ngda eikhoi is&#257;bu
+nollukchaba ngamnaba amasung eikhoi amasung eikhoigi icha-ishushing amasung
+eikhoigi lan-thumga loinana chatpada ashoi-ang&#257;m leitanaba eina chara
+henduna h&#257;ijanaba l&#257;othoklammi.&nbsp;<a name=EzraR8v22><sup>22</sup></a>&nbsp;Lambida
+yeknabashingdagi eikhoibu ng&#257;knaba l&#257;nmee amasung shagol pibinaba
+eina ningthouda nonjaba ik&#257;irammi, maramdi eikhoina ningthouda
+h&#257;ikhi, “Eikhoigi Mapuren’gi thouj&#257;l heiraba khut mangonda yenglakpa
+mee khudinggi mathakta lei, adubu mah&#257;kpu th&#257;doktuna chatkhiba mee
+khudinggi m&#257;yokta mah&#257;kki achouba ash&#257;oba lei.&quot;&nbsp;<a
+name=EzraR8v23><sup>23</sup></a>&nbsp;Maram aduna eikhoi chara henduna eikhoigi
+Mapurenda nijakhi, aduga mah&#257;kna eikhoigi h&#257;ijabagi p&#257;okhum
+pirakkhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR8v24><sup><span
+lang=EN-GB>24</span></sup></a><span lang=EN-GB>&nbsp;Madugi matungda eina
+Sherebiah, Hashabiah amasung makhoigi machin-man&#257;o tar&#257;ga loinana
+makok thongba am&#257;iba tar&#257;nithoi khandoklammi,&nbsp;<a name=EzraR8v25><sup>25</sup></a>&nbsp;aduga
+ningthou, mah&#257;kki p&#257;ot&#257;k pibashing, mah&#257;kki angam-athou
+amasung mapham aduda leiriba Israel pumnamakna eikhoigi Mapuren’gi shanggidamak
+pirakkhiba lupa amasung san&#257;gi katnapot amasung potshinggi arumba onduna
+eina makhoida pirammi.&nbsp;<a name=EzraR8v26><sup>26</sup></a>&nbsp;Eina
+makhoida lup&#257;gi talents 650, talents 100 lumba lupa amasung talents 100
+lumba san&#257;gi potshing,<a name=EzraR8v27>&nbsp;<sup>27</sup></a>&nbsp;darik
+1000 piba san&#257;gi tenggot 20, amasung san&#257;gumna mamal y&#257;mlaba
+phajana itlaba pithr&#257;ina sh&#257;ba potshak ani pirammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR8v28><sup><span
+lang=EN-GB>28</span></sup></a><span lang=EN-GB>&nbsp;Eina makhoida
+h&#257;irammi, “Nakhoi amasung potshing asi L&#257;iningthouda katpani. Sana
+amasung lupa asi nanggi napa-napushinggi Mapuren L&#257;iningthouda mas&#257;gi
+aningbana katpani.<a name=EzraR8v29>&nbsp;<sup>29</sup></a>&nbsp;Nakhoina makok
+thongba am&#257;ibashing, Levi mach&#257;shing amasung Israel gi imunggi makok
+thongbashinggi m&#257;ngda may&#257;m asi Jerusalem da leiriba
+L&#257;iningthougi shangda leiriba k&#257;shingda h&#257;pchindringei
+mam&#257;ngda chekshinna thammu.&quot;&nbsp;<a name=EzraR8v30><sup>30</sup></a>&nbsp;Adudagi
+am&#257;ibashing amasung Levi mach&#257;shingna Jerusalem da leiba eikhoigi
+Mapuren’gi shangda puraknaba arumba onkhiba sana amasung lupa amasung ashengba
+potshing adu loushillammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR8v31><sup><span
+lang=EN-GB>31</span></sup></a><span lang=EN-GB>&nbsp;Ah&#257;nba th&#257;gi
+tar&#257;nithoishuba numitta eikhoi Ahab ithei marildagi Jerusalem da
+chatlammi. Eikhoigi Mapuren’gi khut eikhoigi ithakta leirammi, mah&#257;kna
+eikhoibu lambida yeknaba amasung meeh&#257;t-meepunshingdagi ng&#257;k-shenbikhi.&nbsp;<a
+name=EzraR8v32><sup>32</sup></a>&nbsp;Asumna eikhoi Jerusalem da yourakkhi,
+mapham aduda eikhoi numit humni potth&#257;rammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR8v33><sup><span
+lang=EN-GB>33</span></sup></a><span lang=EN-GB>&nbsp;Marinishuba numitta
+eikhoigi Mapuren’gi shangda eikhoina sana amasung lupa amasung ashengba
+potshing adu am&#257;iba Uriah gi mach&#257;nipa Meremoth ki makhutta
+shinnarammi. Phinehas ki mach&#257;nipa Eleazar mah&#257;kka loinarammi, aduga
+Levi macha Jeshua gi mach&#257;nipa Jozabad amasung Binnui gi mach&#257;nipa
+Noadiah su y&#257;orammi.&nbsp;<a name=EzraR8v34><sup>34</sup></a>&nbsp;Pot
+khudingmak mashing amasung arumbagi matung inna mashing thirammi, amasung
+may&#257;m adugi arumba matam aduda ishinduna thamlammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR8v35><sup><span
+lang=EN-GB>35</span></sup></a><span lang=EN-GB>&nbsp;Adudagi loida ph&#257;duna
+purubadagi hallakkhiba meeshingna Israel gi Mapurenda mei th&#257;duna katnaba
+katnapot katlammi: Israel shinggidamak shan l&#257;ba tar&#257;nithoi, y&#257;o
+l&#257;ba mariphudra-taruk, y&#257;o macha l&#257;ba humphudra-taret amasung
+ayol-ar&#257;n’gi katnapot oina hameng l&#257;ba tar&#257;nithoi katlammi.
+May&#257;m asi L&#257;iningthouda mei th&#257;duna katpa katnapot ama
+oirammi.&nbsp;<a name=EzraR8v36><sup>36</sup></a>&nbsp;Makhoina ningthougi
+y&#257;thang adu ningthougi leing&#257;k mapushing amasung Euphrates ki
+nongchup leing&#257;k mapushingdasu pirammi, adudagi makhoina meeshing amasung
+Mapuren’gi shangda mateng p&#257;nglammi.</span></p>
+
+<h2><a name=EzraR9><span lang=EN-US>Ezra na K&#257;nglup Mashel Louna-Leinabagi
+Mat&#257;ngda H&#257;ijaba</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>9</span><span
+lang=EN-GB>&nbsp;<a name=EzraR9v1><sup>1</sup></a><sup>&nbsp;</sup>H&#257;iriba
+thabakshing asi loiraba matungda luchingbashing eingonda l&#257;ktuna
+h&#257;irammi, “Israel gi meeshing, am&#257;ibashing amasung Levi
+mach&#257;shing y&#257;ona Canaan mach&#257;shing, Hitti mach&#257;shing,
+Perizz mach&#257;shing, Jebus mach&#257;shing, Ammon mach&#257;shing, Moab
+mach&#257;shing, Egypt mach&#257;shing amasung Amor mach&#257;shingna
+toukhibagumna tukkachaba thabak touba makhoigi yumlonnaba leib&#257;kshingdagi
+makhoi masa tong&#257;nna leiramde.&quot;&nbsp;<a name=EzraR9v2><sup>2</sup></a>&nbsp;Makhoina
+makhoigi mach&#257;nupi kharabu makhoi mas&#257;gi amasung makhoigi
+mach&#257;nip&#257;shinggi nupi oina louduna ashengba phurup adu makhoigi
+akoibada leiriba meeshingga amatta oihankhi. Amasung luchingbashing amasung
+phamn&#257;ibashingna matou asumna th&#257;jaba y&#257;daba lambida chingduna
+purammi.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR9v3><sup><span
+lang=EN-GB>3</span></sup></a><span lang=EN-GB>&nbsp;Eina p&#257;o masi
+t&#257;bada eina shetliba am&#257;ibagi achonba phijol sheg&#257;iduna, eigi
+sham amasung koi phoiduna pukning shokna phamlammi.&nbsp;<sup>4&nbsp;</sup>Aduga
+loidagi hallakpa th&#257;jaba y&#257;daba meeshinggi maramna Israel gi
+Mapuren’gi y&#257;w&#257;shing t&#257;bada eigi akoibada leiriba meeshing akiba
+poklammi. Aduga ei numid&#257;ngw&#257;iramgi katnapot katpa ph&#257;oba
+pukning shokna phamlammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR9v5><sup><span
+lang=EN-GB>5</span></sup></a><span lang=EN-GB>&nbsp;Adudagi
+numid&#257;ngw&#257;iramgi katnapot katpagi matamda eina pukning shoktuna
+leiriba adudagi hougattuna, eigi sheg&#257;iraba achonba phurit amasung
+phijolga loinana, eigi Mapuren L&#257;iningthouda khut tingthoktuna khu’u
+kunduna tingthoklammi&nbsp;<a name=EzraR9v6><sup>6</sup></a>&nbsp;amasung
+h&#257;ijarammi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>“He
+eigi Mapuren, ei y&#257;mna ik&#257;iba ph&#257;o’i amasung eigi m&#257;ithong
+nah&#257;kki naphamda onkhattuna yengba hanggoijei, maramdi eikhoigi
+ayol-ar&#257;n asina eikhoigi koktagi w&#257;ngba helli amasung eikhoigi
+ir&#257;l asina nongmadon ph&#257;oba youre.&nbsp;<a name=EzraR9v7><sup>7</sup></a>&nbsp;Eikhoigi
+ipa-ipushinggi matamdagi houjik ph&#257;oba eikhoigi ashoiba mashing y&#257;mna
+y&#257;mmi. Eikhoigi ayol-ar&#257;nshingna maram oiduna eikhoi amasung eikhoigi
+ningthoushing amasung eikhoigi am&#257;ibashing ngasi ph&#257;oba meereib&#257;kki
+ningthoushinggi khutta th&#257;ngsh&#257;ng amasung meepha oina meenok-meisha nangduna
+leiri.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR9v8><sup><span
+lang=EN-GB>8</span></sup></a><span lang=EN-GB>&nbsp;Adubu houjik matam kharagi
+oina, eikhoigi L&#257;iningthou Mapurenna eikhoida hinghouba mee ama oina
+thouj&#257;l pibire amasung mah&#257;kki ningnashangda eikhoibu mapham
+ch&#257;na thambire, maram aduna eikhoigi Mapurenna eikhoigi mitta mang&#257;l
+pibire amasung eikhoibu ph&#257;duna thamliba asida sh&#257;phaba khara
+pibire.&nbsp;<a name=EzraR9v9><sup>9</sup></a>&nbsp;Eikhoi meen&#257;i
+oirabasu, eikhoigi Mapurenna eikhoibu ph&#257;duna thamliba mapham asida
+langthoklamde. Mah&#257;kna Persia gi ningthoushinggi m&#257;ngda eikhoida
+meenungshi utpire: Eikhoigi Mapuren’gi shang adu amuk shemjinnaba amasung
+t&#257;duna leiriba adu shemjinnaba mah&#257;kna eikhoida anouba punsi pibire,
+amasung Judah amasung Jerusalem da eikhoibu ng&#257;k--shennaba chekpal ama
+pibire.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR9v10><sup><span
+lang=EN-GB>10</span></sup></a><span lang=EN-GB>&nbsp;Adubu houjik, he eikhoigi
+Mapuren, masigi matungda eikhoina kari h&#257;igani? Maramdi eikhoina
+y&#257;thangshing ng&#257;kte.&nbsp;<a name=EzraR9v11><sup>11</sup></a>&nbsp;nah&#257;kna
+nah&#257;kki nan&#257;i m&#257;ichoushinggi map&#257;ndagi pibiduna asumna
+h&#257;irammi, ‘Nakhoina loushinnaba chatliba leib&#257;k asi makhoigi
+meeshingna phattaba oihallaba leib&#257;k amani. Makhoina tukkachaba thabak
+touduna shinba thungna meeh&#257;t-meepunna pik thalhalle.&nbsp;<a
+name=EzraR9v12><sup>12</sup></a>&nbsp;Maram aduna nakhoigi nach&#257;nupishing
+makhoigi mach&#257;nip&#257;shingda luhongduna piganu nattraga makhoigi
+mach&#257;nupishing nakhoigi nach&#257;nip&#257;shinggi nupi oina louganu.
+Nakhoi nap&#257;nggal phanaba amasung leib&#257;k asigi aphaba potthok
+ch&#257;ba phangnaba amasung nakhoigi nach&#257;shinggi lomba n&#257;idaba
+ch&#257;kthung sharuk ama oina leiba y&#257;naba, makhoiga keidoungeida marup
+sh&#257;nanaba w&#257;rep louganu.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR9v13><sup><span
+lang=EN-GB>13</span></sup></a><span lang=EN-GB>&nbsp;Eikhoida thokkhiba thodok
+adu eikhoigi phattaba thabakshing amasung eikhoigi achouba ir&#257;lgi maheini,
+adum oinamak, eikhoigi Mapuren, nah&#257;kna eikhoina touruba ayol-ar&#257;n’gi
+phangpham thokpa adudagi y&#257;mna hanthana cheir&#257;k pibire amasung
+eikhoida hinghouba k&#257;nglup ama thambire.&nbsp;<a name=EzraR9v14><sup>14</sup></a>&nbsp;Tukkachaba
+thabak touba meeshingga louna-leinaduna eikhoina nah&#257;kki y&#257;thangshing
+amuk thug&#257;igadra? Nah&#257;kna eikhoida ash&#257;oba uttuna eikhoibu tumna
+m&#257;nghan’gadra, lemhouraba mee nattraga hinghouba eikhoi khara asibu tekta-k&#257;idana
+leihan’gadra?&nbsp;<a name=EzraR9v15><sup>15</sup></a>&nbsp;He Israel gi
+Mapuren L&#257;iningthou, nah&#257;kti achumbani! Eikhoi ngasidi hinghouba mee
+ama oina kh&#257;ktuna thambire. Eikhoi mapham asida eikhoigi ashoibaga loinana
+nah&#257;kki m&#257;ngda leiri, maram masina eikhoi kana amatta nah&#257;kki
+m&#257;ngda leppa ngamloi.&quot;</span></p>
+
+<h2><a name=EzraR10><span lang=EN-US>Meeshingna Ayol-Ar&#257;n H&#257;idokchaba</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>10</span><span
+lang=EN-GB>&nbsp;<a name=EzraR10v1><sup>1</sup></a><sup>&nbsp;</sup>Ezra na
+Mapuren’gi shangda h&#257;ijaringei, pukning honglingei, kaplingei amasung
+mas&#257;bu leim&#257;ida onduna leiringei matamda mashing y&#257;mlaba Israel
+macha-nipa, nupi amasung ang&#257;ngshing mah&#257;kki akoibada koishinduna
+leirammi.&nbsp;<a name=EzraR10v2><sup>2</sup></a>&nbsp;Adudagi Elam gi
+ch&#257;rol amana Jehiel gi mach&#257;nipa Shekaniah na Ezra da h&#257;irammi,
+“Eikhoina eikhoigi akoibada leiriba meereib&#257;kki nupishingga luhongduna
+eikhoigi Mapurenda th&#257;jaba y&#257;daba mee oire. Adubu asi oirabasu Israel
+gidamak houjiksu tarang-tarang ningjaba leiri.&quot;&nbsp;<a name=EzraR10v3><sup>3</sup></a>&nbsp;Houjik
+eikhoigi Mapuren’gi y&#257;thang kina ng&#257;kpa eigi ipuroina pibiba
+p&#257;ot&#257;kki matung inna, nupishing asi amasung makhoina pokpa
+ang&#257;ngshing l&#257;pna th&#257;naba eikhoigi Mapuren’gi m&#257;ngda
+w&#257;lepnaba ama shemsi. Masi W&#257;yen-k&#257;nglon’gi matung inna
+oisanu.&nbsp;<a name=EzraR10v4><sup>4</sup></a>&nbsp;Lepkhatlu;&nbsp;w&#257;pham
+asi nanggi khutta lei. Eikhoi nah&#257;kki tungda lepkani, maram aduna thouna
+phou amasung madu p&#257;ngthok’u.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v5><sup><span
+lang=EN-GB>5</span></sup></a><span lang=EN-GB>&nbsp;Asumna Ezra na lepkhattuna
+luchingba am&#257;ibashing, Levi mach&#257;shing amasung Israel pumnamakna
+p&#257;ot&#257;k adu p&#257;ngthoknaba w&#257;shak lounaba h&#257;irammi. Aduga
+makhoi w&#257;shak loukhi.&nbsp;<a name=EzraR10v6><sup>6</sup></a>&nbsp;Adudagi
+Ezra na Mapuren’gi shangdagi thokkhiduna Eliashib ki mach&#257;nipa Jehohanan
+gi k&#257;da chatlammi. Mah&#257;k mapham aduda leiringeida mah&#257;k kari
+amatta cha-thaklamde, maramdi mah&#257;kna loidagi hallakkhiba th&#257;jaba
+y&#257;daba meeshing adugidamak tength&#257;duna kaplammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v7><sup><span
+lang=EN-GB>7</span></sup></a><span lang=EN-GB>&nbsp;Madugi matungda Judah
+amasung Jerusalem apumbada loidagi hallakkhiba mee khudingmak Jerusalem da
+tillanaba l&#257;othoklammi.&nbsp;<a name=EzraR10v8><sup>8</sup></a>&nbsp;Numit
+humnigi manungda l&#257;ktrabadi, phamn&#257;ibashing amasung ahalshingna
+loukhiba w&#257;repki matung inna mee adugi lan-thum pumnamak matkani, amasung
+loidagi hallakpa meeshinggi maraktagi t&#257;nthokkani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v9><sup><span
+lang=EN-GB>9</span></sup></a><span lang=EN-GB>&nbsp;Numit humnigi manungda
+Judah amasung Benjamin gi mee khudingmak Jerusalem da l&#257;klammi. Aduga
+map&#257;nshuba th&#257;gi tar&#257;nithoishuba numitta meeshing Mapuren’gi
+shang mam&#257;ngda leiba lamlong aduda phamduna leirammi, adubu nong chuba
+maramna khudong ch&#257;daba thoudok ama oirammi.&nbsp;<a name=EzraR10v10><sup>10</sup></a>&nbsp;Adudagi
+am&#257;iba Ezra na lepkhattuna makhoida h&#257;irammi, “Nakhoina th&#257;jaba
+y&#257;daba mee oire; nakhoina meereib&#257;kki nupi louduna Israel gi mathakta
+mar&#257;l mashing hen’gat’halli.&nbsp;<a name=EzraR10v11><sup>11</sup></a>&nbsp;Houjik
+nakhoigi napa-napushinggi Mapuren L&#257;iningthouda ayol-ar&#257;n
+h&#257;idok’u amasung mah&#257;kki aningba adu tou. Nakhoigi akoibada leiriba
+meeshingdagi amasung nakhoigi meereib&#257;kki nupishingdagi tokh&#257;ina
+leiyu.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v12><sup><span
+lang=EN-GB>12</span></sup></a><span lang=EN-GB>&nbsp;Meepham aduda tilliba
+meeshingna akanba khonjel amaga loinana p&#257;okhum pirakkhi, “Nah&#257;kna
+h&#257;iba chummi! nah&#257;kna h&#257;iriba adu eikhoi tougani.&nbsp;<a
+name=EzraR10v13><sup>13</sup></a>&nbsp;Adubu mapham asida mee may&#257;m leiri
+amasung nongju th&#257;ni;&nbsp;maram aduna eikhoi map&#257;nda leptuna leiba
+ngamdre. Masigi mathakta, w&#257;pham asi nongmada nattraga anida w&#257;rep
+louba ngamloi, maramdi eikhoina w&#257;pham asiga mari leinana y&#257;mna
+ch&#257;oba ayol-ar&#257;n toure.&nbsp;<a name=EzraR10v14><sup>14</sup></a>&nbsp;Eikhoigi
+phamn&#257;ibashingna meepham asida tilliba meeshinggi mahut shinduna tougadaba
+adu toubiyu. Aduga w&#257;pham asigi maramna eikhoigi Mapuren’gi akanba
+ash&#257;oba eikhoidagi louthoktriph&#257;oba, eikhoigi khunj&#257;oshingda
+leiriba meereib&#257;kki nupi louba mee khudingmak, achouba khullenshinggi
+ahalshing amasung w&#257;yen mapushingga loinana akaknaba matam amada
+l&#257;knaba shinbiyu.&quot;&nbsp;<a name=EzraR10v15><sup>15</sup></a>&nbsp;Levi
+macha Meshullam amasung Shabbethai na mateng p&#257;ngshinduna Asahel gi
+mach&#257;nipa Jonathan amasung Tikvah gi mach&#257;nipa Jahzeiah masigi
+m&#257;yokta leirammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v16><sup><span
+lang=EN-GB>16</span></sup></a><span lang=EN-GB>&nbsp;Asumna loidagi
+hallakkhibashing makhoina thour&#257;ng adugi matung inna tourammi. Am&#257;iba
+Ezra na imunggi makok thongba nip&#257;shing khandoklammi, aduga makhoi maming
+thonduna thabak shinnarammi.&nbsp;Tar&#257;nishuba th&#257;gi ah&#257;nba numitta
+makhoina w&#257;thokshing adu achum-ar&#257;n thijinba hourammi,&nbsp;<a
+name=EzraR10v17><sup>17</sup></a>&nbsp;aduga ah&#257;nba th&#257;gi ah&#257;nba
+numitta makhoina meereib&#257;kki nupishingga luhongkhiba nip&#257;shingga
+w&#257;ri sh&#257;naba loirammi.</span></p>
+
+<h2><span lang=EN-US>Atoppa Meega Louna-Leinabagi Mar&#257;lshing</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v18><sup><span
+lang=EN-GB>18</span></sup></a><span lang=EN-GB>&nbsp;Am&#257;ibashinggi
+ch&#257;rolshing manungda meereib&#257;kki nupishingga luhongkhiba
+nip&#257;shinggi maming: Jehozadak ki mach&#257;nipa Joshua gi ch&#257;rol
+amasung mah&#257;kki machin-man&#257;oshingdagi: Maaseiah, Eliezer, Jariba
+amasung Gedaliah dagi.<a name=EzraR10v19>&nbsp;<sup>19</sup></a>&nbsp;(Makhoishing
+asina makhoigi nupishingbu th&#257;doknaba w&#257;shak loukhi, amasung makhoigi
+mar&#257;l adugi katnapot oina sha-shanshinggi maraktagi y&#257;o l&#257;ba ama
+khudol tamlammi.)</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v20><sup><span
+lang=EN-GB>20</span></sup></a><span lang=EN-GB>&nbsp;Immer gi ch&#257;roldagi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Hanani
+amasung Zebadiah.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v21><sup><span
+lang=EN-GB>21</span></sup></a><span lang=EN-GB>&nbsp;Harim gi ch&#257;roldagi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Maaseiah,
+Elijah, Shemaiah, Jehiel amasung Uzziah.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v22><sup><span
+lang=EN-GB>22</span></sup></a><span lang=EN-GB>&nbsp;Pashhur gi
+ch&#257;roldagi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Elioenai,
+Maaseiah, Ishmael, Nathanel, Jozabad amasung Elasah.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v23><sup><span
+lang=EN-GB>23</span></sup></a><span lang=EN-GB>&nbsp;Levi mach&#257;shinggi
+manungdagi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Jozabad,
+Shimei, Kelaiah (masi Kelita ni), Pethahiah, Judah amasung Eliezer.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v24><sup><span
+lang=EN-GB>24</span></sup></a><span lang=EN-GB>&nbsp;Eshei shakpashingdagi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Eliashib.&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Thong
+ng&#257;kpashinggdagi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Shallum,
+Telem amasung Uri.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v25><sup><span
+lang=EN-GB>25</span></sup></a><span lang=EN-GB>&nbsp;Atoppa Israel
+mach&#257;shinggi marakta:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Parosh
+ki ch&#257;roldagi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Ramiah,
+Izziah, Malkijah, Mijamin, Eleazar, Malkijah amasung Benaiah.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v26><sup><span
+lang=EN-GB>26</span></sup></a><span lang=EN-GB>&nbsp;Elam gi ch&#257;roldagi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Mattaniah,
+Zechariah, Jehiel, Abdi, Jeremoth amasung Elijah.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v27><sup><span
+lang=EN-GB>27</span></sup></a><span lang=EN-GB>&nbsp;Zattu gi ch&#257;roldagi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Elioenai,
+Eliashib, Mattaniah, Jeremoth, Zabad amasung Aziza.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v28><sup><span
+lang=EN-GB>28</span></sup></a><span lang=EN-GB>&nbsp;Bebai gi ch&#257;roldagi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Jehohanan,
+Hananiah, Zabbai amasung Athlai.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v29><sup><span
+lang=EN-GB>29</span></sup></a><span lang=EN-GB>&nbsp;Bani gi ch&#257;roldagi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Meshullam,
+Malluch, Adaiah, Jashub, Sheal amasung Jeremoth.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v30><sup><span
+lang=EN-GB>30</span></sup></a><span lang=EN-GB>&nbsp;Pahath Moab ki
+ch&#257;roldagi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Adnah,
+Kelal, Benaiah, Maaseiah, Mattaniah, Bezalel, Binnui amasung Manasseh.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v31><sup><span
+lang=EN-GB>31</span></sup></a><span lang=EN-GB>&nbsp;Harim gi ch&#257;roldagi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Eliezer,
+Isshiah, Malkijah, Shemaiah, Simeon,&nbsp;<a name=EzraR10v32><sup>32</sup></a>&nbsp;Benjamin,
+Malluch amasung Shemariah.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v33><sup><span
+lang=EN-GB>33</span></sup></a><span lang=EN-GB>&nbsp;Hashum gi ch&#257;roldagi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Mattenai,
+Mattattah, Zabad, Eliphelet, Jeremai, Manasseh amasung Shimei.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v34><sup><span
+lang=EN-GB>34</span></sup></a><span lang=EN-GB>&nbsp;Bani gi ch&#257;roldagi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Maadai,
+Amram, Uel,&nbsp;<a name=EzraR10v35><sup>35</sup></a>&nbsp;Benaiah, Bedeiah,
+Keluhi,&nbsp;<a name=EzraR10v36><sup>36</sup></a>&nbsp;Vaniah, Meremoth,
+Eliashib,&nbsp;<a name=EzraR10v37><sup>37</sup></a>&nbsp;Mattaniah, Mattenai
+amasung Jaasu.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v38><sup><span
+lang=EN-GB>38</span></sup></a><span lang=EN-GB>&nbsp;Binnui gi ch&#257;roldagi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Shimei,&nbsp;<a
+name=EzraR10v39><sup>39</sup></a>&nbsp;Shelemiah, Nathan, Adaiah,&nbsp;<a
+name=EzraR10v40><sup>40</sup></a>&nbsp;Macnadebai, Shashai, Sarai,&nbsp;<a
+name=EzraR10v41><sup>41</sup></a>&nbsp;Azarel, Shelemiah, Shemariah,&nbsp;<a
+name=EzraR10v42><sup>42</sup></a>&nbsp;Shallum, Amariah amasung Joseph.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v43><sup><span
+lang=EN-GB>43</span></sup></a><span lang=EN-GB>&nbsp;Nebo gi ch&#257;roldagi:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Jeiel,
+Mattithiah, Zabad, Zebina, Jaddai, Joel amasung Benaiah ni.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=EzraR10v44><sup><span
+lang=EN-GB>44</span></sup></a><span lang=EN-GB>&nbsp;Makhoishing asina
+meereib&#257;kki nupishingga luhongduna nupi lourammi, amasung makhoi khara
+nupishing asina pokpa mach&#257;shing leirammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'>&nbsp;</p>
+
+<span style='font-size:11.0pt;font-family:"Roboto Condensed Light"'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'>&nbsp;</p>
+
+</div>
+
+</body>
+
+</html>

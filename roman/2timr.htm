@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Anouba Meeteilon Bible</title>
+
+<style>
+
+/* BODY */
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    padding-top:115px;
+    background:#ffffff;
+}
+
+/* TOP MENU BAR */
+.top-menu{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:#ffffff;
+    z-index:9999;
+    box-shadow:0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* MENU HEADER */
+.menu-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 12px 10px;
+    background:#ffffff;}
+}
+
+/* TITLE */
+.menu-title{
+    color:#0038b8;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* MENU BUTTON */
+.menu-toggle{
+    font-size:28px;
+    color:#0038b8;
+    cursor:pointer;
+    user-select:none;
+    display:none;
+}
+
+/* TOP LINKS */
+.menu-links{
+    text-align:center;
+    padding:8px 0;
+}
+
+.menu-links a{
+    color:#0038b8;
+    text-decoration:none;
+    padding:8px 12px;
+    display:inline-block;
+    font-size:15px;
+}
+
+.menu-links a:hover{
+    background:#f0f0f0;
+    border-radius:5px;
+}
+
+/* BIBLE MENU */
+.bible-menu{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:5px;
+    padding:8px;
+    background:#ffffff;
+    border-top:1px solid #ddd;
+}
+
+/* THREE COLUMNS */
+.nav-col{
+    flex:1;
+}
+
+/* DROPDOWN */
+.nav-col select{
+    width:100%;
+    padding:8px;
+    font-size:14px;
+    border-radius:5px;
+    border:1px solid #999;
+    box-sizing:border-box;
+    background:#ffffff;
+}
+
+/* CONTENT */
+.content{
+    padding:15px;
+}
+
+/* MOBILE */
+@media screen and (max-width:700px){
+
+    /* SHOW HAMBURGER */
+    .menu-toggle{
+        display:block;
+    }
+
+    /* HIDE MENU */
+    .menu-body{
+        display:none;
+    }
+
+    /* SHOW MENU WHEN ACTIVE */
+    .menu-body.active{
+        display:block;
+    }
+
+    /* KEEP 3 COLUMNS */
+    .bible-menu{
+        flex-direction:row;
+    }
+
+    .nav-col select{
+        font-size:12px;
+        padding:6px;
+    }
+
+    .menu-links a{
+        display:block;
+        border-top:1px solid #eee;
+    }
+}
+
+.auto-style1 {
+	color: #0038b8;
+	font-size: 20px;
+	font-weight: bold;
+	text-align: center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- FIXED TOP MENU -->
+<div class="top-menu">
+
+    <!-- HEADER -->
+    <div class="menu-header">
+
+        <div class="auto-style1">
+            Anouba Meeteilon Bible
+        </div>
+
+        <!-- MENU BUTTON -->
+        <div class="menu-toggle" onclick="toggleMenu()">
+            &#9776;
+        </div>
+
+    </div>
+
+    <!-- AUTO SHOW/HIDE MENU -->
+    <div class="menu-body" id="menuBody">
+
+
+        <!-- THREE COLUMN DROPDOWN -->
+        <div class="bible-menu">
+
+
+            <!-- BOOK -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+                
+                    <option value="">Select</option>
+                    
+            <option value="../index.html">Home</option>
+            <option value="../contentr.html">Roman</option>
+            <option value="../contentb.html">Bengali</option>
+            <option value="../contentm.html">Meetei</option>
+            <option value="../biblestudy.html">Bible Study</option>            
+            
+                </select>
+
+            </div>
+            
+
+            <!-- BOOK -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+
+                    <option value="">Book</option>
+
+            <option value="genr-content.htm">Meihou</option>
+            <option value="exor-content.htm">Khong</option>
+            <option value="levir-content.htm">Lichat</option>
+            <option value="numr-content.htm">Shing</option>
+            <option value="deutr-content.htm">2 W&#257;</option>
+            <option value="joshr-content.htm">Josh</option>
+            <option value="judgr-content.htm">W&#257;yel</option>
+            <option value="ruthr-content.htm">Ruth</option>
+            <option value="1samr-content.htm">1 Sam</option>
+            <option value="2samr-content.htm">2 Sam</option>
+            <option value="1kingr-content.htm">1 Ning</option>
+            <option value="2kingr-content.htm">2 Ning</option>
+            <option value="1chror-content.htm">1 Mee</option>
+            <option value="2chror-content.htm">2 Mee</option>
+            <option value="ezrar-content.htm">Ezra</option>
+            <option value="nehr-content.htm">Neh</option>
+            <option value="esthr-content.htm">Esth</option>
+            <option value="jobr-content.htm">Job</option>
+            <option value="psalmsr-content.htm">Eshei</option>
+            <option value="proverbsr-content.htm">P&#257;o</option>
+            <option value="ecclr-content.htm">P&#257;o Shan</option>
+            <option value="songr-content.htm">Solomon</option>
+            <option value="isar-content.htm">Isaiah</option>
+            <option value="jerr-content.htm">Jer</option>
+            <option value="lamr-content.htm">Teng</option>
+            <option value="ezer-content.htm">Ezek</option>
+            <option value="danr-content.htm">Dan</option>
+            <option value="hosr-content.htm">Hosea</option>
+            <option value="joelr-content.htm">Joel</option>
+            <option value="amosr-content.htm">Amos</option>
+            <option value="obar-content.htm">Oba</option>
+            <option value="jonar-content.htm">Jonah</option>
+            <option value="micr-content.htm">Mic</option>
+            <option value="nahr-content.htm">Nah</option>
+            <option value="habr-content.htm">Hab</option>
+            <option value="zepr-content.htm">Zeph</option>
+            <option value="hagr-content.htm">Hag</option>
+            <option value="zecr-content.htm">Zech</option>
+            <option value="malr-content.htm">Mal</option>
+            <option value="matr-content.html">Mat</option>
+            <option value="mkr-content.html">Mark</option>
+            <option value="lkr-content.html">Luke</option>
+            <option value="jnr-content.html">John</option>
+            <option value="actr-content.html">P&#257;khon</option>
+            <option value="romr-content.html">Rom</option>
+            <option value="1corr-content.html">1 Cor</option>
+            <option value="2corr-content.html">2 Cor</option>
+            <option value="galr-content.html">Gal</option>
+            <option value="ephr-content.html">Eph</option>
+            <option value="philr-content.html">Phil</option>
+            <option value="colr-content.html">Colo</option>
+            <option value="1thesr-content.html">1 Thes</option>
+            <option value="2thesr-content.html">2 Thes</option>
+            <option value="1timr-content.html">1 Tim</option>
+            <option value="2timr-content.html">2 Tim</option>
+            <option value="titr-content.html">Titus</option>
+            <option value="philer-content.htm">Phile</option>
+            <option value="hebr-content.html">Heb</option>
+            <option value="jamr-content.html">Jam</option>
+            <option value="1petr-content.html">1 Pet</option>
+            <option value="2petr-content.html">2 Pet</option>
+            <option value="1jnr-content.html">1 Jn</option>
+            <option value="2jnr-content.htm">2 Jn</option>
+            <option value="3jnr-content.htm">3 Jn</option>
+            <option value="judr-content.htm">Jud</option>
+            <option value="revr-content.html">Phong</option>
+
+                </select>
+
+            </div>
+
+            <!-- CHAPTER -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+
+                    <option value="">Chapter</option>
+
+                    <option value="2timr.htm#2TimR1">1</option>
+                    <option value="2timr.htm#2TimR2">2</option>
+                    <option value="2timr.htm#2TimR3">3</option>
+                    <option value="2timr.htm#2TimR4">4</option>
+                </select>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* MENU SHOW / HIDE */
+function toggleMenu(){
+
+    var menu = document.getElementById("menuBody");
+
+    menu.classList.toggle("active");
+}
+
+/* AUTO HIDE ON TOUCH / SCROLL */
+let lastScrollTop = 0;
+
+window.addEventListener("scroll", function(){
+
+    let menuBar = document.querySelector(".top-menu");
+    let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+    if(scrollTop > lastScrollTop){
+
+        /* HIDE MENU */
+        menuBar.style.top = "-130px";
+
+    } else {
+
+        /* SHOW MENU */
+        menuBar.style.top = "0";
+    }
+
+    lastScrollTop = scrollTop;
+});
+
+</script>
+
+</body>
+</html>
+
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Roboto Condensed Light";
+	panose-1:2 0 0 0 0 0 0 0 0 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:105%;
+	font-size:16.0sp;
+	font-family:"Roboto Condensed Light";}
+h1
+	{mso-style-link:"Heading 1 Char";
+	margin-top:.25in;
+	margin-right:0in;
+	margin-bottom:4.0pt;
+	margin-left:0in;
+	text-align:center;
+	line-height:105%;
+	page-break-after:avoid;
+	font-size:28.0px;
+	font-family:"Roboto Condensed Light";
+	font-weight:normal;}
+h2
+	{mso-style-link:"Heading 2 Char";
+	margin-top:8.0pt;
+	margin-right:.25in;
+	margin-bottom:0in;
+	margin-left:.25in;
+	line-height:22.0px;
+	page-break-after:avoid;
+	font-size:20.0px;
+	font-family:"Roboto Condensed Light";
+	color:#002060;
+	font-weight:normal;}
+span.Heading1Char
+	{mso-style-name:"Heading 1 Char";
+	mso-style-link:"Heading 1";
+	font-family:"Times New Roman",serif;}
+span.Heading2Char
+	{mso-style-name:"Heading 2 Char";
+	mso-style-link:"Heading 2";
+	color:#002060;}
+p.auto-style3, li.auto-style3, div.auto-style3
+	{mso-style-name:auto-style3;
+	margin-top:0in;
+	margin-right:.25in;
+	margin-bottom:0in;
+	margin-left:.25in;
+	text-align:justify;
+	text-indent:9.0pt;
+	font-size:16.0sp;
+	font-family:"Roboto Condensed Light";
+	color:black;}
+span.auto-style11
+	{mso-style-name:auto-style11;
+	font-family:"Roboto Condensed Light";}
+.MsoChpDefault
+	{font-size:10.0pt;
+	font-family:"Roboto Condensed Light";}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:.5in .5in .4in .5in;}
+div.WordSection1
+	{page:WordSection1;}
+.auto-style1 {
+	text-align: left;
+}
+.auto-style2 {
+	font-size: 16sp;
+}
+-->
+</style>
+
+</head>
+<body lang=EN-IN style='word-wrap:break-word'>
+
+<div class=WordSection1 style="text-align: left">
+
+<h1 style='margin-top:.25in;margin-right:.25in;margin-bottom:4.0pt;margin-left:
+.25in'><a name="_Hlk210125208"></a><a name=2TimR><span class=auto-style11><span
+lang=EN-GB>Anishuba Timothy</span></span></a></h1>
+
+<p class=auto-style3 style="text-align: left"><em><span style='font-family:"Roboto Condensed Light"'>Paul
+bu Rome gi keishumshangdagi Khrista kumja 62 da th&#257;doklaba matung,
+mah&#257;kki marishuba missionary khongchat loirakpa aduw&#257;ida Paul na
+ikhiba l&#257;irikni. Masigi matungda Paul amuk hanna Rome gi leing&#257;k mapu
+Nerogi makh&#257;da amuk Khrista kumja 66 dagi 67 ph&#257;oba ph&#257;jinduna
+keishumshangda ph&#257;dok oina leirammi.</span></em></p>
+
+<p class=auto-style3 style="text-align: left"><em><span style='font-family:"Roboto Condensed Light"'>Paul
+na l&#257;irik asi ibagi maramshingdi Paul ga loinaramba thabak
+shuminnabashingna mah&#257;kpu matomta hundoktuna thanamduna mah&#257;k matomta
+leirammi. Luke khakta matam aduda mah&#257;kka loinaduna leirammi. Maram aduna
+mah&#257;kna Timothy mah&#257;kki man&#257;kta l&#257;ktuna mah&#257;kka
+loinaranaba anirak koukhi. Matam asigi manungda Rome leing&#257;k mapugi
+makh&#257;da shinglupshing otpa matamda shinglupshing kh&#257;ngduna leppa
+ngamnaba Paul na achouba potlum ama purammi. Matam aduda apha-w&#257;p&#257;o
+asi ng&#257;kthoknaba Paul na Timothy da thoud&#257;ng shinnakhi. Maram aduna
+Paul na Timothy da iriba l&#257;irik asigi map&#257;nna Ephesus ki shinglupta
+iba p&#257;mkhi.</span></em></p>
+
+<p class=auto-style3 style="text-align: left"><br>
+<a name=2TimR1></a><span class=auto-style11><span style='font-size:22.0pt'>1</span></span>&nbsp;<a
+name=2TimR1v1></a><span class=auto-style11><sup>1</sup>&nbsp;Khrista Jishu da
+leiriba ahingba w&#257;shakpaga loinana thamliba, Mapuren’gi aningbana Khrista
+Jishu gi p&#257;khon chatpa ama oiriba Paul:</span></p>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=2TimR1v2></a><span class=auto-style11><sup><span style='color:black'>2&nbsp;</span></sup><span
+style='color:black'>Eigi nungshiraba ich&#257;nipa, Timothy da:</span></span></p>
+
+<p class=auto-style3 style="text-align: left">Mapuren Ipa amasung Khrista Jishu eikhoigi&nbsp;Ipurendagi
+thouj&#257;l, meenungshi amasung ingthaba oisanu.</p>
+
+<h2 class="auto-style1"><span lang=EN-US>Th&#257;gatpa</span></h2>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=2TimR1v3></a><span class=auto-style11><sup><span style='color:black'>3&nbsp;</span></sup><span
+style='color:black'>Eigi ipa ipushingna toukhibagum, ahing amasung nungthil
+leppa leitana eigi h&#257;ijabada nangbu ningshingbada, eigi ipa ipushingna
+thougal toukhiba, eina thougal toujariba Mapurenbu eina th&#257;gatli.&nbsp;<a
+name=2TimR1v4></a><sup>4&nbsp;</sup>Nanggi mittagi t&#257;riba pi adu
+ningshingduna, eina nangna uning’i, aduga ei har&#257;obana pik
+than’gani.&nbsp;<a name=2TimR1v5></a><sup>5&nbsp;</sup>Nanggi nabenbok Lois
+amasung nanggi apokpi nama Yunista ah&#257;nba leikhiba nanggi ashengba
+th&#257;jaba adu eina ningshing’i, houjik nangonda lei.</span></span></p>
+
+<h2 class="auto-style1"><span lang=EN-US>Paul Amasung
+Apha-W&#257;p&#257;obu Luna Lounaba Nonjaba</span></h2>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=2TimR1v6></a><span class=auto-style11><sup><span style='color:black'>6&nbsp;</span></sup><span
+style='color:black'>Maram asina, nanggi thakta eigi khut thamduna nanggi nungda
+leiriba, Mapuren’gi khudolgi mei adu nangna hum&#257;i humnaba eina nangbu
+ningshingli.&nbsp;<a name=2TimR1v7></a><sup>7&nbsp;</sup>Maramdi Mapurenna
+pibiba thaw&#257;i aduna eikhoibu kihande, adubu eikhoida p&#257;nggal,
+nungshiba amasung isha khudum chanba pi.&nbsp;<a name=2TimR1v8></a><sup>8&nbsp;</sup>Aduna
+eikhoigi Mapuren’gi maramda h&#257;idokpa nattraga eina ph&#257;dok oiriba
+asigi maramda ik&#257;iganu. Madugi mahutta,&nbsp;Ipuren’gi&nbsp;p&#257;nggalna
+apha-w&#257;p&#257;ogidamak aw&#257;ba kh&#257;ngbada eiga loinana sharuk
+y&#257;o.&nbsp;<a name=2TimR1v9></a><sup>9&nbsp;</sup>Mah&#257;kna eikhoibu
+kanbire amasung ashengba punsi amada koubire – eikhoina karigumba khara
+toukhibagi natte, adubu mah&#257;kki maramgi amasung thouj&#257;lgi
+maramgidamakni. Khrista Jishu da, matam h&#257;iba houdringei mam&#257;ngdagi
+thouj&#257;l asi eikhoida pibirammi,&nbsp;<a name=2TimR1v10></a><sup>10&nbsp;</sup>adubu
+ashiba tumna m&#257;nghanduna, apha-w&#257;p&#257;ogi map&#257;nna hingba
+amasung lomba n&#257;idaba mang&#257;lda pubirakpa, Khrista Jishu, eikhoigi
+Kanbiba Mapu l&#257;kpagi map&#257;nna thouj&#257;l asi houjik
+phongdokle.&nbsp;<a name=2TimR1v11></a><sup>11&nbsp;</sup>Aduga<sup>&nbsp;</sup>apha-w&#257;p&#257;o
+asigidamak eibu leib&#257;kki wa puba mee amasung p&#257;khon chatpa amasung
+tambiba mee ama oina pham h&#257;ple.&nbsp;<a name=2TimR1v12></a><sup>12&nbsp;</sup>Maram
+adugidamak eina houjik aw&#257;ba nanglibani. Adu oinamak masi
+ik&#257;ining&#257;i mashak oide, maramdi eina kan&#257;da th&#257;jare
+h&#257;iba ei khang’i, amasung eina mangonda shinnare adu mah&#257;kna numit
+adu ph&#257;oba ng&#257;kpi-shenbigani h&#257;iba chetna th&#257;jei.</span></span></p>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=2TimR1v13></a><span class=auto-style11><sup><span style='color:black'>13&nbsp;</span></sup><span
+style='color:black'>Eingondagi t&#257;khiba adu, mayek shengna tambiba
+ma’ongda, th&#257;jaba amasung Khrista da nungshibaga loinana thammu.&nbsp;<a
+name=2TimR1v14></a><sup>14&nbsp;</sup>Nangonda shinnakhiba adu aphaba
+w&#257;lep shel oina chekshinna thammu – eikhoigi nungda lei Thaw&#257;i
+Ashengbagi matengga loinana madu ng&#257;k-shellu.</span></span></p>
+
+<h2 class="auto-style1"><span lang=EN-US>Mapu Khanba amasung Khandabagi
+P&#257;ndam</span></h2>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=2TimR1v15></a><span class=auto-style11><sup><span style='color:black'>15&nbsp;</span></sup><span
+style='color:black'>Asia gi akoibada lamda leiriba meeshingna, Phygelus amasung
+Hermogenes y&#257;ona, eibu th&#257;doktuna chatkhre h&#257;iba nangna khang’i.</span></span></p>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=2TimR1v16></a><span class=auto-style11><sup><span style='color:black'>16&nbsp;</span></sup><span
+style='color:black'>Onesiphorus ki imungda&nbsp;Ipurenna meenungshi utsanu,
+maramdi mah&#257;kna eibu nouthok’halli amasung eina yotling chanduna
+ph&#257;duna leiriba asigi maramda mah&#257;k ik&#257;ide.&nbsp;<a
+name=2TimR1v17></a><sup>17&nbsp;</sup>Madugi&nbsp;mahutta, mah&#257;kna Rome
+dagi leiringei matamda, eibu phangdriba ph&#257;oba phangnaba thikhi.&nbsp;<a
+name=2TimR1v18></a><sup>18&nbsp;</sup>Numit aduda&nbsp;Ipurendagi meenungshi
+mah&#257;k phangba ngamnaba Mapurenna pinabisanu! Ephesus ta mah&#257;kna eigi
+iteng y&#257;mna p&#257;ngkhi h&#257;ina nangna khang’i.</span></span></p>
+
+<h2 class="auto-style1"><a name=2TimR2></a><span class=auto-style11><span lang=EN-US>Pukning
+Nouthoknaba Nonjaba</span></span></h2>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; line-height:normal'><span
+class=auto-style11><span style='font-size:22.0pt;color:black'>2</span></span><span
+style='color:black'>&nbsp;<a name=2TimR2v1></a><span class=auto-style11><sup>1&nbsp;</sup>Aduna
+eigi ich&#257;nipa, nang Khrista Jishu da leiriba thouj&#257;l aduda
+p&#257;nggal kallu.&nbsp;<a name=2TimR2v2></a><sup>2&nbsp;</sup>Mee ateibu
+tambiba ngamgadaba th&#257;jaba y&#257;ba meeshingda shinnou h&#257;ina
+Sh&#257;khi Piba may&#257;mgi m&#257;ngda eina h&#257;ikhibashing adu nangna
+t&#257;khi.&nbsp;<a name=2TimR2v3></a><sup>3&nbsp;</sup>Khrista Jishu gi aphaba
+l&#257;nmee amagum eikhoiga loinana aw&#257;ba kh&#257;ngba kallu.&nbsp;<a
+name=2TimR2v4></a><sup>4</sup>&nbsp;L&#257;nmeegi thabak touriba mee kana
+amattana meecham meey&#257;mgi thabakta sharuk y&#257;de – mah&#257;kki makok
+thongba angamba adugi pennaba hotnei.&nbsp;<a name=2TimR2v5></a><sup>5&nbsp;</sup>Matou
+adugumna, kan&#257;gumba amana lamjel t&#257;nnabada y&#257;orabadi,
+mah&#257;kna chatna-k&#257;nglon’gi matung inna lamjel chendrabadi, mah&#257;k
+m&#257;i p&#257;kpagi luhup phangba ngamloi.&nbsp;<a name=2TimR2v6></a><sup>6&nbsp;</sup>Thabak
+kanna shuriba loumee aduna lokliba mahei adugi sharuk mah&#257;kna ah&#257;nba
+phangpham thok’i.&nbsp;<a name=2TimR2v7></a><sup>7&nbsp;</sup>Eina h&#257;iriba
+asida w&#257;khal tou, maramdi&nbsp;Ipurenna h&#257;iriba maram khuding asida
+loushing pibigani.</span></span></p>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=2TimR2v8></a><span class=auto-style11><sup><span style='color:black'>8&nbsp;</span></sup><span
+style='color:black'>Shibadagi hinggatlaba, David ki ch&#257;rol Jishu Khrista
+bu ningshing’u. Masi eigi apha-w&#257;p&#257;oni,&nbsp;<a name=2TimR2v9></a><sup>9</sup>&nbsp;maram
+asigidamak keishum shangda ph&#257;duna mar&#257;l leiraba mee amadouna ei
+aw&#257;ba kh&#257;ngli.&nbsp;<a name=2TimR2v10></a><sup>10&nbsp;</sup>Khandoklabashingna
+Khrista Jishu da leiriba ar&#257;n-khubham adu lomba n&#257;idaba matik
+mang&#257;lga loinana phangnaba, eina makhoigidamak kh&#257;ngduna leiri.</span></span></p>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=2TimR2v11></a><span class=auto-style11><sup><span style='color:black'>11&nbsp;</span></sup><span
+style='color:black'>Maram asida th&#257;jaba y&#257;ba amana h&#257;iri:</span></span></p>
+
+<p class=auto-style3 style="text-align: left">Karigumba eikhoi mah&#257;kka loinana shiraba,</p>
+
+<p class=auto-style3 style="text-align: left">&nbsp;eikhoisu mah&#257;kka loinana hinggani;</p>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=2TimR2v12></a><span class=auto-style11><sup><span style='color:black'>12&nbsp;</span></sup><span
+style='color:black'>karigumba eikhoina kh&#257;ngba kallaba,</span></span></p>
+
+<p class=auto-style3 style="text-align: left">&nbsp;eikhoisu mah&#257;kka loinana p&#257;nminnagani.</p>
+
+<p class=auto-style3 style="text-align: left">Karigumba eikhoina mah&#257;kpu y&#257;draba,</p>
+
+<p class=auto-style3 style="text-align: left">&nbsp;mah&#257;kna eikhoibu mashak khangbiroi;</p>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=2TimR2v13></a><span class=auto-style11><sup><span style='color:black'>13&nbsp;</span></sup><span
+style='color:black'>karigumba eikhoi th&#257;jaba leitaba t&#257;raba,</span></span></p>
+
+<p class=auto-style3 style="text-align: left">&nbsp;mah&#257;kti th&#257;jaba chetna leigani,</p>
+
+<h2 class="auto-style1"><span lang=EN-US>Ar&#257;nba Tambibashinggi
+Maramda</span></h2>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=2TimR2v14></a><span class=auto-style11><sup><span style='color:black'>14&nbsp;</span></sup><span
+style='color:black'>H&#257;iribashing asi makhoida ningshinghallu. Karigumba
+w&#257;hei kharagi maramda khatnadanaba makhoibu Mapuren’gi m&#257;ngda
+chekshinnaba h&#257;iyu; madugi k&#257;nnaba kari amatta leite, adubu madu
+t&#257;bashingda shok’halli.&nbsp;<a name=2TimR2v15></a><sup>15&nbsp;</sup>Mashing
+th&#257;ba y&#257;raba mee ama oina, thabak shubada ik&#257;ipham thoktaba ama
+oina, achumba wa adubu maram ch&#257;na p&#257;nnaba ama oina Mapurenda
+nakhoigi aphaba sharuk adu katthok’u.&nbsp;<a name=2TimR2v16></a><sup>16&nbsp;</sup>Mapuren’gi
+nattaba w&#257;thi-w&#257;rem ng&#257;ngba th&#257;dok’u, maramdi Adugumba
+w&#257;thi-w&#257;rem ng&#257;ngbada mee adu henna Mapuren’gi oiba mee oihande.&nbsp;<a
+name=2TimR2v17></a><sup>17&nbsp;</sup>Makhoigi tambiba ashiba hakch&#257;ngna
+pattharakpaga m&#257;nnagani. Makhoigi marakta Hymenaeus amasung Philetus
+y&#257;ori,&nbsp;<a name=2TimR2v18></a><sup>18&nbsp;</sup>makhoi achumbadagi
+leithoktuna chatkhibashingni. Makhoina h&#257;i, th&#257;jabashinggi hinggatpa
+h&#257;ibadu houkhre, amasung makhoi mee kharagi th&#257;jaba
+m&#257;nghalli.&nbsp;<a name=2TimR2v19></a><sup>19&nbsp;</sup>Adum oinamak,
+Mapuren’gi achetpa yumpham phibham chetna lepli, “Mah&#257;kki
+oibashing&nbsp;Ipurenna khang’i” amasung “Mapuren’gi mingbu shonjabashingna
+phattabadagi m&#257;i ollakkadabani,” h&#257;ina iba mayekna chum namduna lei.</span></span></p>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=2TimR2v20></a><span class=auto-style11><sup><span style='color:black'>20&nbsp;</span></sup><span
+style='color:black'>Achouba imung amada sana-lupa khakta leite, adubu u amasung
+leib&#257;kki pot y&#257;o’i, makhoi kharadi aphaba thabakkidamak k&#257;nnei
+adubu kharadi k&#257;nnade.&nbsp;<a name=2TimR2v21></a><sup>21&nbsp;</sup>Karigumba
+kan&#257;gumba amana mash&#257;bu shengdokcharabadi, mah&#257;k aphaba
+thabakkidamak khutl&#257;i ama oiba ngamgani, masha shenghanba ngamgani,
+mapugidamak k&#257;nnaba oigani amasung aphaba thabak touba thour&#257;ng
+l&#257;ngjagani.</span></span></p>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=2TimR2v22></a><span class=auto-style11><sup><span style='color:black'>22&nbsp;</span></sup><span
+style='color:black'>Naha oibagi phattaba ap&#257;iba w&#257;khaldagi
+chenthok’u, adubu thammoi shengna&nbsp;Ipurenda&nbsp;koujabashingga loinana
+y&#257;irol chenba mee, th&#257;jaba, nungshiba amasung ingthaba phangnaba
+tallu.&nbsp;<a name=2TimR2v23></a><sup>23&nbsp;</sup>Apangba amasung aremba
+marei yetnaba thabak amatta sharuk y&#257;ganu, maramdi maduna khatnahalli
+h&#257;ina nangna khang’i.&nbsp;<a name=2TimR2v24></a><sup>24&nbsp;</sup>Adubu
+Mapuren’gi man&#257;idi khatnaroidabani; madugi mahutta meepum khudingda nangna
+meenungshi utlu, tambiba ngamgadabani, pukning shokpa thabak
+touroidabani.&nbsp;<a name=2TimR2v25></a><sup>25&nbsp;</sup>M&#257;yokta
+lepliba mee aduna, karigumba achumba khanglaktuna pukning honglakpa y&#257;i
+khanduna mah&#257;kpu pukning chamna t&#257;kpisanu,&nbsp;<a name=2TimR2v26></a><sup>26&nbsp;</sup>aduga<sup>&nbsp;</sup>makhoi
+mash&#257;na w&#257;khal t&#257;rakpa ngamgani amasung Satan na mah&#257;kki
+aningba touba meen&#257;i oina ph&#257;duna thamlamba adudagi n&#257;nthokpa
+ngamgani.</span></span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-align:left; line-height:normal'><a name=2TimR3></a><span
+class=auto-style11><span style='font-size:22.0pt;color:black'>3</span></span><span
+style='color:black'>&nbsp;<a name=2TimR3v1></a><span class=auto-style11><sup>1&nbsp;</sup>Adubu
+masi Y&#257;ttuna thammu: aroiba numitta tamthiba matam l&#257;kkani.&nbsp;<a
+name=2TimR3v2></a><sup>2</sup>&nbsp;Mash&#257;bu nungshijaba, shel p&#257;mba,
+n&#257;pal touba, n&#257;pal k&#257;ba, t&#257;thina touba, mama-map&#257;gi
+h&#257;iba indaba, toubimal khangdaba, shengdaba,&nbsp;<a name=2TimR3v3></a><sup>3&nbsp;</sup>nungshiba
+y&#257;odaba, kokpiba leitaba, meewa ng&#257;ngnaba, masha khudum chandaba,
+t&#257;thiba, aphaba p&#257;mdaba,&nbsp;<a name=2TimR3v4></a><sup>4</sup>&nbsp;phattaba
+sh&#257;rou shinaba, apha-phatta kari thokkani khandana thabak shinaba,
+meenamba, Mapuren nungshibagi mahutta ake-amou henna p&#257;mba –&nbsp;<a
+name=2TimR3v5></a><sup>5</sup>&nbsp;Mapuren’gi oiba meedi m&#257;nba adubu
+Mapuren’gi oiba p&#257;nggaldi y&#257;de. Makhoi asiga kari amatta touganu.</span></span></p>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=2TimR3v6></a><span class=auto-style11><sup><span style='color:black'>6&nbsp;</span></sup><span
+style='color:black'>Makhoi asidi yumda changlakpa til makhal amani, makhoina
+ashonba nupishingbu khudum challi, makhoigi thakta ayol-ar&#257;nshing
+purak’i,&nbsp;<a name=2TimR3v7></a><sup>7&nbsp;</sup>makhoi tamba lepte adubu
+achumba adu khak mashak khangde.&nbsp;<a name=2TimR3v8></a><sup>8&nbsp;</sup>Jannes
+amasung Jambres na Moses ki m&#257;yokta lepkhibagum, meeshingna achumbagi
+m&#257;yokta leppi – makhoigi pukning w&#257;khal namthei, th&#257;jabagi
+maramda, langshek’i.&nbsp;<a name=2TimR3v9></a><sup>9&nbsp;</sup>Adum oinamak
+h&#257;iriba meeshing asi makhoi mash&#257;na n&#257;nthokpa ngamloi maramdi,
+makhoigi phattaba mee pumnamak khang’i.</span></span></p>
+
+<h2 class="auto-style1"><span lang=EN-US>Timothy da Aroiba Thoud&#257;ba</span></h2>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=2TimR3v10></a><span class=auto-style11><sup><span style='color:black'>10&nbsp;</span></sup><span
+style='color:black'>Adum oinamak nangna eigi tambiba pumnamak, eigi punsi, eigi
+p&#257;ndam, th&#257;jaba, khangba, nungshiba, kh&#257;ngba kanba,&nbsp;<a
+name=2TimR3v11></a><sup>11&nbsp;</sup>otpa neiba, aw&#257;ba kh&#257;ngba –
+Antioch ta, Iconium da amasung Lystra da thengnakhiba otpa-neiba pumnamak eina
+khangkhi. Adusu&nbsp;Ipurenna eibu pumnamak adudagi kanbikhi.&nbsp;<a
+name=2TimR3v12></a><sup>12&nbsp;</sup>Th&#257;nggeishengna, Khrista Jishu da
+Mapuren’gi oiba punsi hingba p&#257;mbashing otpa-neiba nanggani,&nbsp;<a
+name=2TimR3v13></a><sup>13&nbsp;</sup>Phattaba amasung sh&#257;shinnaba meedi
+phattabadagi henna phattaba oigani, meebu sher&#257;nnana chinggani amasung
+meena makhoibu sher&#257;nnana tougani.&nbsp;<a name=2TimR3v14></a><sup>14&nbsp;</sup>Adubu
+nanggidi, nangna tamkhiba aduda leppa leitana leiyu amasung madu th&#257;jou,
+maramdi nangna madu kan&#257;dagi tambano h&#257;iba nangna khang’i,&nbsp;<a
+name=2TimR3v15></a><sup>15&nbsp;</sup>amasung nangna ang&#257;ng oiringeidagi
+ashengba Mapuren’gi y&#257;wa mayek shengna khang’i, w&#257;hei aduna nangbu
+ar&#257;n-khubhamgidamak Khrista Jishu da th&#257;jabagi maramna loushing
+leihalli.&nbsp;<a name=2TimR3v16></a><sup>16&nbsp;</sup>Puya pumnamak
+Mapuren’gi nungsh&#257;swordagi oirakpa ng&#257;ktani amasung tambinaba,
+w&#257;raknaba, chumthoknaba amasung y&#257;irol chenba mee tambibada
+y&#257;mna k&#257;nnei,&nbsp;<a name=2TimR3v17></a><sup>17&nbsp;</sup>Maram
+asina Mapuren’gi meeshingbu aphaba thabakkidamak mapung ph&#257;na
+shem-sh&#257;nabani.</span></span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-align:left; line-height:normal'><a name=2TimR4></a><span
+class=auto-style11><span style='font-size:22.0pt;color:black'>4</span></span><span
+style='color:black'>&nbsp;<a name=2TimR4v1></a><span class=auto-style11><sup>1&nbsp;</sup>Ahingba
+amasung ashiba anibu w&#257;yen tougadaba, amuk hanna mash&#257;bu uhallagadaba
+amasung mah&#257;kki ningthou leib&#257;kki mityengga loinana, Mapuren amasung
+Khrista Jishu gi m&#257;ngda, eina nah&#257;kpu thouda asi piri:&nbsp;<a
+name=2TimR4v2></a><sup>2&nbsp;</sup>W&#257;p&#257;o asi shandok’u; ach&#257;ba
+matam amasung ch&#257;daba matamda thour&#257;ng touduna leiyu; kh<span
+lang=EN-GB style='color:black'>&#257;</span>ngba
+y&#257;mna kanbaga loinana amasung chekshinna tambibaga loinana ar&#257;nba
+chumthok’u, w&#257;rak’u amasung pukning thougatlu.&nbsp;<a name=2TimR4v3></a><sup>3&nbsp;</sup>Maramdi
+meeshingna achumba tambiba ng&#257;kloidaba matam l&#257;kkani. Madugi mahutta,
+makhoigi ap&#257;mba thungnaba, makhoina tambiba mee may&#257;m ama
+khomjinduna, makhoigi man&#257;da h&#257;kachabashing adu t&#257;naba
+h&#257;ihan’gani.&nbsp;<a name=2TimR4v4></a><sup>4&nbsp;</sup>Achumbadagi
+makhoigi mana leithokkani aduga oidaba th&#257;jabashing aduda
+onshin’gani.&nbsp;<a name=2TimR4v5></a><sup>5&nbsp;</sup>Adubu nangdi, maram
+khudingda nanggi kok chumna thammu, aw&#257;ba kh&#257;ng-u, p&#257;o
+shandokpagi thabak tou, nangonda shinnakhiba thougalgi thoud&#257;ngshing adu
+shindok’u.</span></span></p>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=2TimR4v6></a><span class=auto-style11><sup><span style='color:black'>6&nbsp;</span></sup><span
+style='color:black'>Maramdi eidi thaknaba pot amagum heidokle, amasung ei
+th&#257;doktuna chatpagi matam l&#257;kle.&nbsp;<a name=2TimR4v7></a><sup>7&nbsp;</sup>Eidi
+aphaba l&#257;n shoknare, eigi lamjel loire, eigi th&#257;jaba chetna
+thamle.&nbsp;<a name=2TimR4v8></a><sup>8&nbsp;</sup>Houjik eigidamak
+y&#257;irol chenba meegi luhup peishinduna lei, madu y&#257;irol chenba mee
+W&#257;yen Mapu&nbsp;Ipurenna, numit aduda eingonda mana tamgani – aduga madu
+ei khaktagi natte, adubu mah&#257;kpu phongdokpa ng&#257;iriba mee khudingdasu
+oigani.</span></span></p>
+
+<h2 class="auto-style1"><span lang=EN-US>Lan&#257;igi Oiba W&#257;pham</span></h2>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=2TimR4v9></a><span class=auto-style11><sup><span style='color:black'>9&nbsp;</span></sup><span
+style='color:black'>Eigi n&#257;kta thuna l&#257;knaba kanna hotnou,&nbsp;<a
+name=2TimR4v10></a><sup>10&nbsp;</sup>maramdi Demas na t&#257;ibangp&#257;n
+asibu henna nungshi, mah&#257;kna eibu th&#257;doklamduna Thessalonica
+chatkhre. Crescens nasu Galatia aduga Titus na Dalmatia da chatkhre.&nbsp;<a
+name=2TimR4v11></a><sup>11&nbsp;</sup>Luke khakta eigi n&#257;kta lei. Mark pu
+thiduna nangga loinana purak’u, maramdi mah&#257;k eigi thougalda mateng
+oi.&nbsp;<a name=2TimR4v12></a><sup>12&nbsp;</sup>Eina Tychicus pu Ephesus ta
+th&#257;khi.&nbsp;<a name=2TimR4v13></a><sup>13&nbsp;</sup>Nangna l&#257;kpa
+matamda, Troas ta Carpus ki man&#257;kta thanamba phi, aiba makol, maru oina
+sha’un’gi l&#257;irik makol adu purak’u.</span></span></p>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=2TimR4v14></a><span class=auto-style11><sup><span style='color:black'>14&nbsp;</span></sup><span
+style='color:black'>Yot shuba Alexander na eibu shok’hanba achouba thabak ama
+toui. Mah&#257;kna toukhiba adugidamak&nbsp;Ipurenna mah&#257;kpu cheir&#257;k
+pigani.&nbsp;<a name=2TimR4v15></a><sup>15&nbsp;</sup>Nangsu mangonda
+chekshinna leiyu, maramdi mah&#257;kna eikhoigi p&#257;o asigi m&#257;yokta
+kanna leppi.</span></span></p>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=2TimR4v16></a><span class=auto-style11><sup><span style='color:black'>16&nbsp;</span></sup><span
+style='color:black'>Ah&#257;nbada eibu ng&#257;kthoknaba, kana amattana eigi
+iteng p&#257;ngnaba l&#257;kkhide, adubu mee pumnamak eibu th&#257;doktuna
+chatkhi. Makhoigi m&#257;yokta kari amatta leitasanu.&nbsp;<a name=2TimR4v17></a><sup>17&nbsp;</sup>Adubu&nbsp;Ipuren&nbsp;mah&#257;kna
+eigi nakanda lepkhi amasung eibu thouna pikhi, maramdi eingondagi
+w&#257;p&#257;o asi mapung ph&#257;na shandoktuna Jew nattaba phurupshingna
+T&#257;nabani. Amasung nongsh&#257;gi machindagi eibu kanbikhi.&nbsp;<a
+name=2TimR4v18></a><sup>18&nbsp;</sup>Ipurenna phattaba l&#257;npham
+pumnamaktagi eibu kanbigani amasung nongmadon’gi ningthou leib&#257;kta eibu
+ashoi-ang&#257;m y&#257;odana purakkani. Mangonda matam chuppagi oina
+matik-mang&#257;l oisanu. Amen.</span></span></p>
+
+<h2 class="auto-style1"><span lang=EN-US>Aroiba Kh&#257;inabagi Wa</span></h2>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=2TimR4v19></a><span class=auto-style11><sup><span style='color:black'>19&nbsp;</span></sup><span
+style='color:black'>Pricilla amasung Aquila amasung Onesiphorus gi imungbu
+ningshinglak’i tambiyu.&nbsp;<a name=2TimR4v20></a><sup>20&nbsp;</sup>Corinth
+da Erastus s leihou’i, amasung Miletus ta Trophimus masha n&#257;duna eina
+thanammi.&nbsp;<a name=2TimR4v21></a><sup>21</sup>&nbsp;Ningtham tha
+l&#257;ktringeida nah&#257;k mapham asida l&#257;knaba kanna hotnou. Eubulus na
+nangbu ningshinglak’i, amasung Pudens, Linus, Claudia amasung
+ichin-in&#257;oshingnasu ningshinglak’i.&nbsp;<a name=2TimR4v22><sup>22</sup></a>&nbsp;Ipurenna
+nanggi thaw&#257;ina loinabiba oisanu. Nakhoi pumnamakta thouj&#257;l pibiba
+oisanu.</span></span></p>
+
+<p class=auto-style3 style="text-align: left">&nbsp;</p>
+
+	<div class="auto-style1">
+
+<span style='font-size:11.0pt;font-family:"Roboto Condensed Light"'><br
+clear=all style='page-break-before:always'>
+</span>
+
+	</div>
+
+<p class=MsoNormal style='margin: 0in .25in; line-height:normal; text-align: left;'>
+&nbsp;</p>
+
+</div>
+
+</body>
+
+</html>

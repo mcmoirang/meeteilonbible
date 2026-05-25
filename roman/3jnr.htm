@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Anouba Meeteilon Bible</title>
+
+<style>
+
+/* BODY */
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    padding-top:115px;
+    background:#ffffff;
+}
+
+/* TOP MENU BAR */
+.top-menu{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:#ffffff;
+    z-index:9999;
+    box-shadow:0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* MENU HEADER */
+.menu-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 12px 10px;
+    background:#ffffff;}
+}
+
+/* TITLE */
+.menu-title{
+    color:#0038b8;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* MENU BUTTON */
+.menu-toggle{
+    font-size:28px;
+    color:#0038b8;
+    cursor:pointer;
+    user-select:none;
+    display:none;
+}
+
+/* TOP LINKS */
+.menu-links{
+    text-align:center;
+    padding:8px 0;
+}
+
+.menu-links a{
+    color:#0038b8;
+    text-decoration:none;
+    padding:8px 12px;
+    display:inline-block;
+    font-size:15px;
+}
+
+.menu-links a:hover{
+    background:#f0f0f0;
+    border-radius:5px;
+}
+
+/* BIBLE MENU */
+.bible-menu{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:5px;
+    padding:8px;
+    background:#ffffff;
+    border-top:1px solid #ddd;
+}
+
+/* THREE COLUMNS */
+.nav-col{
+    flex:1;
+}
+
+/* DROPDOWN */
+.nav-col select{
+    width:100%;
+    padding:8px;
+    font-size:14px;
+    border-radius:5px;
+    border:1px solid #999;
+    box-sizing:border-box;
+    background:#ffffff;
+}
+
+/* CONTENT */
+.content{
+    padding:15px;
+}
+
+/* MOBILE */
+@media screen and (max-width:700px){
+
+    /* SHOW HAMBURGER */
+    .menu-toggle{
+        display:block;
+    }
+
+    /* HIDE MENU */
+    .menu-body{
+        display:none;
+    }
+
+    /* SHOW MENU WHEN ACTIVE */
+    .menu-body.active{
+        display:block;
+    }
+
+    /* KEEP 3 COLUMNS */
+    .bible-menu{
+        flex-direction:row;
+    }
+
+    .nav-col select{
+        font-size:12px;
+        padding:6px;
+    }
+
+    .menu-links a{
+        display:block;
+        border-top:1px solid #eee;
+    }
+}
+
+.auto-style1 {
+	color: #0038b8;
+	font-size: 20px;
+	font-weight: bold;
+	text-align: center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- FIXED TOP MENU -->
+<div class="top-menu">
+
+    <!-- HEADER -->
+    <div class="menu-header">
+
+        <div class="auto-style1">
+            Anouba Meeteilon Bible
+        </div>
+
+        <!-- MENU BUTTON -->
+        <div class="menu-toggle" onclick="toggleMenu()">
+            &#9776;
+        </div>
+
+    </div>
+
+    <!-- AUTO SHOW/HIDE MENU -->
+    <div class="menu-body" id="menuBody">
+
+
+        <!-- THREE COLUMN DROPDOWN -->
+        <div class="bible-menu">
+
+
+            <!-- BOOK -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+                
+                    <option value="">Select</option>
+                    
+            <option value="../index.html">Home</option>
+            <option value="../contentr.html">Roman</option>
+            <option value="../contentb.html">Bengali</option>
+            <option value="../contentm.html">Meetei</option>
+            <option value="../biblestudy.html">Bible Study</option>            
+            
+                </select>
+
+            </div>
+            
+
+            <!-- BOOK -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+
+                    <option value="">Book</option>
+
+            <option value="genr-content.htm">Meihou</option>
+            <option value="exor-content.htm">Khong</option>
+            <option value="levir-content.htm">Lichat</option>
+            <option value="numr-content.htm">Shing</option>
+            <option value="deutr-content.htm">2 W&#257;</option>
+            <option value="joshr-content.htm">Josh</option>
+            <option value="judgr-content.htm">W&#257;yel</option>
+            <option value="ruthr-content.htm">Ruth</option>
+            <option value="1samr-content.htm">1 Sam</option>
+            <option value="2samr-content.htm">2 Sam</option>
+            <option value="1kingr-content.htm">1 Ning</option>
+            <option value="2kingr-content.htm">2 Ning</option>
+            <option value="1chror-content.htm">1 Mee</option>
+            <option value="2chror-content.htm">2 Mee</option>
+            <option value="ezrar-content.htm">Ezra</option>
+            <option value="nehr-content.htm">Neh</option>
+            <option value="esthr-content.htm">Esth</option>
+            <option value="jobr-content.htm">Job</option>
+            <option value="psalmsr-content.htm">Eshei</option>
+            <option value="proverbsr-content.htm">P&#257;o</option>
+            <option value="ecclr-content.htm">P&#257;o Shan</option>
+            <option value="songr-content.htm">Solomon</option>
+            <option value="isar-content.htm">Isaiah</option>
+            <option value="jerr-content.htm">Jer</option>
+            <option value="lamr-content.htm">Teng</option>
+            <option value="ezer-content.htm">Ezek</option>
+            <option value="danr-content.htm">Dan</option>
+            <option value="hosr-content.htm">Hosea</option>
+            <option value="joelr-content.htm">Joel</option>
+            <option value="amosr-content.htm">Amos</option>
+            <option value="obar-content.htm">Oba</option>
+            <option value="jonar-content.htm">Jonah</option>
+            <option value="micr-content.htm">Mic</option>
+            <option value="nahr-content.htm">Nah</option>
+            <option value="habr-content.htm">Hab</option>
+            <option value="zepr-content.htm">Zeph</option>
+            <option value="hagr-content.htm">Hag</option>
+            <option value="zecr-content.htm">Zech</option>
+            <option value="malr-content.htm">Mal</option>
+            <option value="matr-content.html">Mat</option>
+            <option value="mkr-content.html">Mark</option>
+            <option value="lkr-content.html">Luke</option>
+            <option value="jnr-content.html">John</option>
+            <option value="actr-content.html">P&#257;khon</option>
+            <option value="romr-content.html">Rom</option>
+            <option value="1corr-content.html">1 Cor</option>
+            <option value="2corr-content.html">2 Cor</option>
+            <option value="galr-content.html">Gal</option>
+            <option value="ephr-content.html">Eph</option>
+            <option value="philr-content.html">Phil</option>
+            <option value="colr-content.html">Colo</option>
+            <option value="1thesr-content.html">1 Thes</option>
+            <option value="2thesr-content.html">2 Thes</option>
+            <option value="1timr-content.html">1 Tim</option>
+            <option value="2timr-content.html">2 Tim</option>
+            <option value="titr-content.html">Titus</option>
+            <option value="philer-content.htm">Phile</option>
+            <option value="hebr-content.html">Heb</option>
+            <option value="jamr-content.html">Jam</option>
+            <option value="1petr-content.html">1 Pet</option>
+            <option value="2petr-content.html">2 Pet</option>
+            <option value="1jnr-content.html">1 Jn</option>
+            <option value="2jnr-content.htm">2 Jn</option>
+            <option value="3jnr-content.htm">3 Jn</option>
+            <option value="judr-content.htm">Jud</option>
+            <option value="revr-content.html">Phong</option>
+
+                </select>
+
+            </div>
+
+            <!-- CHAPTER -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+
+                    <option value="">Chapter</option>
+
+                    <option value="3jnr.htm#3JnR1">1</option>
+               </select>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* MENU SHOW / HIDE */
+function toggleMenu(){
+
+    var menu = document.getElementById("menuBody");
+
+    menu.classList.toggle("active");
+}
+
+/* AUTO HIDE ON TOUCH / SCROLL */
+let lastScrollTop = 0;
+
+window.addEventListener("scroll", function(){
+
+    let menuBar = document.querySelector(".top-menu");
+    let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+    if(scrollTop > lastScrollTop){
+
+        /* HIDE MENU */
+        menuBar.style.top = "-130px";
+
+    } else {
+
+        /* SHOW MENU */
+        menuBar.style.top = "0";
+    }
+
+    lastScrollTop = scrollTop;
+});
+
+</script>
+
+</body>
+</html>
+
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Roboto Condensed Light";
+	panose-1:2 0 0 0 0 0 0 0 0 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:105%;
+	font-size:16.0sp;
+	font-family:"Roboto Condensed Light";}
+h1
+	{mso-style-link:"Heading 1 Char";
+	margin-top:.25in;
+	margin-right:0in;
+	margin-bottom:4.0pt;
+	margin-left:0in;
+	text-align:center;
+	line-height:105%;
+	page-break-after:avoid;
+	font-size:28.0px;
+	font-family:"Roboto Condensed Light";
+	font-weight:normal;}
+span.Heading1Char
+	{mso-style-name:"Heading 1 Char";
+	mso-style-link:"Heading 1";
+	font-family:"Times New Roman",serif;}
+p.auto-style4, li.auto-style4, div.auto-style4
+	{mso-style-name:auto-style4;
+	margin:0in;
+	text-align:justify;
+	text-indent:9.0pt;
+	font-size:16.0sp;
+	font-family:"Times New Roman",serif;
+	color:black;
+	font-style:italic;}
+p.auto-style3, li.auto-style3, div.auto-style3
+	{mso-style-name:auto-style3;
+	margin-top:0in;
+	margin-right:.25in;
+	margin-bottom:0in;
+	margin-left:.25in;
+	text-align:justify;
+	text-indent:9.0pt;
+	font-size:16.0sp;
+	font-family:"Roboto Condensed Light";
+	color:black;}
+p.auto-style8, li.auto-style8, div.auto-style8
+	{mso-style-name:auto-style8;
+	margin-top:0in;
+	margin-right:.25in;
+	margin-left:.25in;
+	text-align:justify;
+	text-indent:9.0pt;
+	font-size:16.0sp;
+	font-family:"Roboto Condensed Light";
+	color:black;}
+span.auto-style11
+	{mso-style-name:auto-style11;
+	font-family:"Roboto Condensed Light";}
+.MsoChpDefault
+	{font-size:10.0pt;
+	font-family:"Roboto Condensed Light";}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:.5in .5in .4in .5in;}
+div.WordSection1
+	{page:WordSection1;}
+.auto-style1 {
+	text-align: left;
+}
+.auto-style2 {
+	font-size: 16sp;
+}
+-->
+</style>
+
+</head>
+<body lang=EN-IN style='word-wrap:break-word'>
+
+<div class=WordSection1 style="text-align: left">
+
+<h1 style='margin-top:.25in;margin-right:.25in;margin-bottom:4.0pt;margin-left:
+.25in'><a name="_Hlk210125208"></a><a name=3JnR><span class=auto-style11><span
+lang=EN-GB>Ahumshuba John</span></span></a></h1>
+
+<p class=auto-style4 style='margin-top:0in;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;margin-bottom:.0001pt; text-align: left;'><span style='font-family:"Roboto Condensed Light"'>P&#257;khon
+chatpa John na iba l&#257;irikni. Anishuba amasung ahumshuba John na iba
+l&#257;irikki ah&#257;nba w&#257;hei mang&#257;da l&#257;irik asi p&#257;khon
+chatpa John na ibani h&#257;ina t&#257;k’i. L&#257;irik asisu ah&#257;nba
+amasung anishuba John na ikhiba l&#257;irik ikhiba matam aduw&#257;ida
+ahumshuba John gi l&#257;irik asisu irambani h&#257;ina th&#257;janei.</span></p>
+
+<p class=auto-style4 style='margin-top:0in;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;margin-bottom:.0001pt; text-align: left;'><span style='font-family:"Roboto Condensed Light"'>Anishuba
+John gi l&#257;irik ibagi matamda leiramba phibham aduga ahumshuba l&#257;irik
+asi ibagi matamda leiramba phibhamga m&#257;nnei. John na th&#257;khiba
+shint&#257;k purelshing Asia gi manungda leiba shinglupki anam kanba luchingba,
+Diotrephes kouba amana loushinkhide. John na th&#257;rakpa meeshingbu
+tar&#257;mna loushinba shinglupki meeoishing mah&#257;kna t&#257;nthokkhi. John
+na Diotrephes bu chekshinnaba ikhi.</span></p>
+
+<p class=auto-style8 style="text-align: left">&nbsp;</p>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; line-height:normal'><a name=3JnR1></a><span
+class=auto-style11><span style='font-size:22.0pt;color:black'>1</span><sup><span
+style='color:black'>&nbsp;1&nbsp;</span></sup><span style='color:black'>Shinglupki
+ahal,</span></span></p>
+
+<p class=auto-style3 style="text-align: left">eina achumbada nungshijaba, eigi nungshiba marup Gaius.</p>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=3JnR2></a><span class=auto-style11><sup><span style='color:black'>2</span></sup><span
+style='color:black'>&nbsp;Ach&#257;nba marup, nah&#257;k hakch&#257;ng phana
+nungng&#257;inaba amasung atei atoppa pumnamak nah&#257;kka loinana
+y&#257;iphaba oinaba, nah&#257;kki thaw&#257;isu punna y&#257;iphaba oinaba,
+eina h&#257;ijei.&nbsp;<a name=3JnR3></a><sup>3&nbsp;</sup>Kan&#257;gumba khara
+l&#257;ktuna achumbada nangna chetna th&#257;jaduna leiriba adugi maramda
+tamlaba matamda maduna eingonda y&#257;mna ch&#257;oba har&#257;oba purak’i,
+nangna matou karamna maduda leppa leitana hingli h&#257;ina tamkhi.&nbsp;<a
+name=3JnR4></a><sup>4&nbsp;</sup>Eigi ich&#257;shingna achumba aduda hingliba
+h&#257;ina t&#257;ba asidagi henba achouba har&#257;oba eigi leite.</span></span></p>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=3JnR5></a><span class=auto-style11><sup><span style='color:black'>5&nbsp;</span></sup><span
+style='color:black'>Ach&#257;nba marupsha, ichin-in&#257;oshing adu nangonda
+laml&#257;nba meeshing oirabasu, nangna makhoigidamakta touriba aduna mapung
+ph&#257;halle.&nbsp;<a name=3JnR6></a><sup>6</sup>&nbsp;Nanggi nungshibagi
+mat&#257;ngda makhoina shinglupta p&#257;o tamale. Makhoibu makhoina chatliba
+lambi aduda Mapurenbu ik&#257;i khumnagadaba ma’ongda th&#257;bikho.&nbsp;<a
+name=3JnR7></a><sup>7&nbsp;</sup>Ming adugi maramgidamak makhoina chatkhibani,
+l&#257;i l&#257;tpa phurupshingdagi makhoina mateng amatta loude.&nbsp;<a
+name=3JnR8></a><sup>8&nbsp;</sup>Maram asina, eikhoi punna achumba adugidamak
+punna thabak shuminnaba y&#257;naba asigumba meeshingda eikhoi pija-pithak
+tougadabani.</span></span></p>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=3JnR9></a><span class=auto-style11><sup><span style='color:black'>9</span></sup><span
+style='color:black'>&nbsp;Eina shinglupta ikhibani, adubu makok thongningba,
+Diotrephes na eikhoibu tar&#257;mna okloi.&nbsp;<a name=3JnR10></a><sup>10&nbsp;</sup>Aduna
+eina l&#257;kpa matamda, mah&#257;kna touriba, eikhoigi maramda louba
+y&#257;daba khujil thour&#257;ng adugi mat&#257;ngda khannanaba eina
+khanghalkkani. Asi ph&#257;oba pendaduna, atoppa th&#257;jabashing tar&#257;mna
+ok’u h&#257;iba y&#257;de. Atei thabak touningbashingsu mah&#257;kna thing’i
+amasung makhoibu shinglupki map&#257;nda thammi.</span></span></p>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=3JnR11></a><span class=auto-style11><sup><span style='color:black'>11&nbsp;</span></sup><span
+style='color:black'>Ach&#257;nba marupsha, phattaba adugi matou tamganu adubu
+aphaba adugi matou tammu. Aphaba adu touba mee khuding Mapurendagini. Phattaba
+adu touba mee adu Mapuren udri.&nbsp;<a name=3JnR12></a><sup>12&nbsp;</sup>Demetrius
+ki mat&#257;ngda mee khudingna phajana ng&#257;ng’i – achumba aduna
+ph&#257;oba. Eikhoinasu mah&#257;kki maramda phajana ng&#257;ng’i, eikhoina
+h&#257;iba asi achumbani h&#257;iba nakhoina khang’i.</span></span></p>
+
+<p class=MsoNormal style='margin: 0in .25in; text-align:left; text-indent:9.0pt; line-height:normal'><a
+name=3JnR13></a><span class=auto-style11><sup><span style='color:black'>13&nbsp;</span></sup><span
+style='color:black'>Eina nangonda iningba y&#257;mna lei, adubu eina khorjei
+amasung muk shijinnaduna iba p&#257;mde.&nbsp;<a name=3JnR14></a><sup>14&nbsp;</sup>Nangbu
+y&#257;mna thuna unaba eina tarang tarangna ningjari amasung eikhoi
+shak-m&#257;i unaduna w&#257;ri tougani.</span></span></p>
+
+<p class=auto-style3 style="text-align: left">Nangonda ingthaba leisanu. Asida leiriba marupshingna
+khurumli. Marupshingbu&nbsp;ming&nbsp;panduna khurumjari.</p>
+
+<p class=auto-style3 style="text-align: left">&nbsp;</p>
+
+	<div class="auto-style1">
+
+<span style='font-size:11.0pt;font-family:"Roboto Condensed Light"'><br
+clear=all style='page-break-before:always'>
+</span>
+
+	</div>
+
+<p class=MsoNormal style='margin: 0in .25in; line-height:normal; text-align: left;'>
+&nbsp;</p>
+
+</div>
+
+</body>
+
+</html>

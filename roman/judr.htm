@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Anouba Meeteilon Bible</title>
+
+<style>
+
+/* BODY */
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    padding-top:115px;
+    background:#ffffff;
+}
+
+/* TOP MENU BAR */
+.top-menu{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:#ffffff;
+    z-index:9999;
+    box-shadow:0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* MENU HEADER */
+.menu-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 12px 10px;
+    background:#ffffff;}
+}
+
+/* TITLE */
+.menu-title{
+    color:#0038b8;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* MENU BUTTON */
+.menu-toggle{
+    font-size:28px;
+    color:#0038b8;
+    cursor:pointer;
+    user-select:none;
+    display:none;
+}
+
+/* TOP LINKS */
+.menu-links{
+    text-align:center;
+    padding:8px 0;
+}
+
+.menu-links a{
+    color:#0038b8;
+    text-decoration:none;
+    padding:8px 12px;
+    display:inline-block;
+    font-size:15px;
+}
+
+.menu-links a:hover{
+    background:#f0f0f0;
+    border-radius:5px;
+}
+
+/* BIBLE MENU */
+.bible-menu{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:5px;
+    padding:8px;
+    background:#ffffff;
+    border-top:1px solid #ddd;
+}
+
+/* THREE COLUMNS */
+.nav-col{
+    flex:1;
+}
+
+/* DROPDOWN */
+.nav-col select{
+    width:100%;
+    padding:8px;
+    font-size:14px;
+    border-radius:5px;
+    border:1px solid #999;
+    box-sizing:border-box;
+    background:#ffffff;
+}
+
+/* CONTENT */
+.content{
+    padding:15px;
+}
+
+/* MOBILE */
+@media screen and (max-width:700px){
+
+    /* SHOW HAMBURGER */
+    .menu-toggle{
+        display:block;
+    }
+
+    /* HIDE MENU */
+    .menu-body{
+        display:none;
+    }
+
+    /* SHOW MENU WHEN ACTIVE */
+    .menu-body.active{
+        display:block;
+    }
+
+    /* KEEP 3 COLUMNS */
+    .bible-menu{
+        flex-direction:row;
+    }
+
+    .nav-col select{
+        font-size:12px;
+        padding:6px;
+    }
+
+    .menu-links a{
+        display:block;
+        border-top:1px solid #eee;
+    }
+}
+
+.auto-style1 {
+	color: #0038b8;
+	font-size: 20px;
+	font-weight: bold;
+	text-align: center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- FIXED TOP MENU -->
+<div class="top-menu">
+
+    <!-- HEADER -->
+    <div class="menu-header">
+
+        <div class="auto-style1">
+            Anouba Meeteilon Bible
+        </div>
+
+        <!-- MENU BUTTON -->
+        <div class="menu-toggle" onclick="toggleMenu()">
+            &#9776;
+        </div>
+
+    </div>
+
+    <!-- AUTO SHOW/HIDE MENU -->
+    <div class="menu-body" id="menuBody">
+
+
+        <!-- THREE COLUMN DROPDOWN -->
+        <div class="bible-menu">
+
+
+            <!-- BOOK -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+                
+                    <option value="">Select</option>
+                    
+            <option value="../index.html">Home</option>
+            <option value="../contentr.html">Roman</option>
+            <option value="../contentb.html">Bengali</option>
+            <option value="../contentm.html">Meetei</option>
+            <option value="../biblestudy.html">Bible Study</option>            
+            
+                </select>
+
+            </div>
+            
+
+            <!-- BOOK -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+
+                    <option value="">Book</option>
+
+            <option value="genr-content.htm">Meihou</option>
+            <option value="exor-content.htm">Khong</option>
+            <option value="levir-content.htm">Lichat</option>
+            <option value="numr-content.htm">Shing</option>
+            <option value="deutr-content.htm">2 W&#257;</option>
+            <option value="joshr-content.htm">Josh</option>
+            <option value="judgr-content.htm">W&#257;yel</option>
+            <option value="ruthr-content.htm">Ruth</option>
+            <option value="1samr-content.htm">1 Sam</option>
+            <option value="2samr-content.htm">2 Sam</option>
+            <option value="1kingr-content.htm">1 Ning</option>
+            <option value="2kingr-content.htm">2 Ning</option>
+            <option value="1chror-content.htm">1 Mee</option>
+            <option value="2chror-content.htm">2 Mee</option>
+            <option value="ezrar-content.htm">Ezra</option>
+            <option value="nehr-content.htm">Neh</option>
+            <option value="esthr-content.htm">Esth</option>
+            <option value="jobr-content.htm">Job</option>
+            <option value="psalmsr-content.htm">Eshei</option>
+            <option value="proverbsr-content.htm">P&#257;o</option>
+            <option value="ecclr-content.htm">P&#257;o Shan</option>
+            <option value="songr-content.htm">Solomon</option>
+            <option value="isar-content.htm">Isaiah</option>
+            <option value="jerr-content.htm">Jer</option>
+            <option value="lamr-content.htm">Teng</option>
+            <option value="ezer-content.htm">Ezek</option>
+            <option value="danr-content.htm">Dan</option>
+            <option value="hosr-content.htm">Hosea</option>
+            <option value="joelr-content.htm">Joel</option>
+            <option value="amosr-content.htm">Amos</option>
+            <option value="obar-content.htm">Oba</option>
+            <option value="jonar-content.htm">Jonah</option>
+            <option value="micr-content.htm">Mic</option>
+            <option value="nahr-content.htm">Nah</option>
+            <option value="habr-content.htm">Hab</option>
+            <option value="zepr-content.htm">Zeph</option>
+            <option value="hagr-content.htm">Hag</option>
+            <option value="zecr-content.htm">Zech</option>
+            <option value="malr-content.htm">Mal</option>
+            <option value="matr-content.html">Mat</option>
+            <option value="mkr-content.html">Mark</option>
+            <option value="lkr-content.html">Luke</option>
+            <option value="jnr-content.html">John</option>
+            <option value="actr-content.html">P&#257;khon</option>
+            <option value="romr-content.html">Rom</option>
+            <option value="1corr-content.html">1 Cor</option>
+            <option value="2corr-content.html">2 Cor</option>
+            <option value="galr-content.html">Gal</option>
+            <option value="ephr-content.html">Eph</option>
+            <option value="philr-content.html">Phil</option>
+            <option value="colr-content.html">Colo</option>
+            <option value="1thesr-content.html">1 Thes</option>
+            <option value="2thesr-content.html">2 Thes</option>
+            <option value="1timr-content.html">1 Tim</option>
+            <option value="2timr-content.html">2 Tim</option>
+            <option value="titr-content.html">Titus</option>
+            <option value="philer-content.htm">Phile</option>
+            <option value="hebr-content.html">Heb</option>
+            <option value="jamr-content.html">Jam</option>
+            <option value="1petr-content.html">1 Pet</option>
+            <option value="2petr-content.html">2 Pet</option>
+            <option value="1jnr-content.html">1 Jn</option>
+            <option value="2jnr-content.htm">2 Jn</option>
+            <option value="3jnr-content.htm">3 Jn</option>
+            <option value="judr-content.htm">Jud</option>
+            <option value="revr-content.html">Phong</option>
+
+                </select>
+
+            </div>
+
+            <!-- CHAPTER -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+
+                    <option value="">Chapter</option>
+
+                    <option value="psalmsr.htm#PsR1">1</option>
+                    <option value="psalmsr.htm#PsR2">2</option>
+                    <option value="psalmsr.htm#PsR3">3</option>
+                    <option value="psalmsr.htm#PsR4">4</option>
+                    <option value="psalmsr.htm#PsR5">5</option>
+                    <option value="psalmsr.htm#PsR6">6</option>
+                    <option value="psalmsr.htm#PsR7">7</option>
+                    <option value="psalmsr.htm#PsR8">8</option>
+                    <option value="psalmsr.htm#PsR9">9</option>
+                    <option value="psalmsr.htm#PsR10">10</option>
+                    <option value="psalmsr.htm#PsR11">11</option>
+                    <option value="psalmsr.htm#PsR12">12</option>
+                    <option value="psalmsr.htm#PsR13">13</option>
+                    <option value="psalmsr.htm#PsR14">14</option>
+                    <option value="psalmsr.htm#PsR15">15</option>
+                    <option value="psalmsr.htm#PsR16">16</option>
+                    <option value="psalmsr.htm#PsR17">17</option>
+                    <option value="psalmsr.htm#PsR18">18</option>
+                    <option value="psalmsr.htm#PsR19">19</option>
+                    <option value="psalmsr.htm#PsR20">20</option>
+                    <option value="psalmsr.htm#PsR21">21</option>
+                    <option value="psalmsr.htm#PsR22">22</option>
+                    <option value="psalmsr.htm#PsR23">23</option>
+                    <option value="psalmsr.htm#PsR24">24</option>
+                    <option value="psalmsr.htm#PsR25">25</option>
+                    <option value="psalmsr.htm#PsR26">26</option>
+                    <option value="psalmsr.htm#PsR27">27</option>
+                    <option value="psalmsr.htm#PsR28">28</option>
+                    <option value="psalmsr.htm#PsR29">29</option>
+                    <option value="psalmsr.htm#PsR30">30</option>
+                    <option value="psalmsr.htm#PsR31">31</option>
+                    <option value="psalmsr.htm#PsR32">32</option>
+                    <option value="psalmsr.htm#PsR33">33</option>
+                    <option value="psalmsr.htm#PsR34">34</option>
+                    <option value="psalmsr.htm#PsR35">35</option>
+                    <option value="psalmsr.htm#PsR36">36</option>
+                    <option value="psalmsr.htm#PsR37">37</option>
+                    <option value="psalmsr.htm#PsR38">38</option>
+                    <option value="psalmsr.htm#PsR39">39</option>
+                    <option value="psalmsr.htm#PsR40">40</option>
+                    <option value="psalmsr.htm#PsR41">41</option>
+                    <option value="psalmsr.htm#PsR42">42</option>
+                    <option value="psalmsr.htm#PsR43">43</option>
+                    <option value="psalmsr.htm#PsR44">44</option>
+                    <option value="psalmsr.htm#PsR45">45</option>
+                    <option value="psalmsr.htm#PsR46">46</option>
+                    <option value="psalmsr.htm#PsR47">47</option>
+                    <option value="psalmsr.htm#PsR48">48</option>
+                    <option value="psalmsr.htm#PsR49">49</option>
+                    <option value="psalmsr.htm#PsR50">50</option>
+                    <option value="psalmsr.htm#PsR51">51</option>
+                    <option value="psalmsr.htm#PsR52">52</option>
+                    <option value="psalmsr.htm#PsR53">53</option>
+                    <option value="psalmsr.htm#PsR54">54</option>
+                    <option value="psalmsr.htm#PsR55">55</option>
+                    <option value="psalmsr.htm#PsR56">56</option>
+                    <option value="psalmsr.htm#PsR57">57</option>
+                    <option value="psalmsr.htm#PsR58">58</option>
+                    <option value="psalmsr.htm#PsR59">59</option>
+                    <option value="psalmsr.htm#PsR60">60</option>
+                    <option value="psalmsr.htm#PsR61">61</option>
+                    <option value="psalmsr.htm#PsR62">62</option>
+                    <option value="psalmsr.htm#PsR63">63</option>
+                    <option value="psalmsr.htm#PsR64">64</option>
+                    <option value="psalmsr.htm#PsR65">65</option>
+                    <option value="psalmsr.htm#PsR66">66</option>
+                </select>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* MENU SHOW / HIDE */
+function toggleMenu(){
+
+    var menu = document.getElementById("menuBody");
+
+    menu.classList.toggle("active");
+}
+
+/* AUTO HIDE ON TOUCH / SCROLL */
+let lastScrollTop = 0;
+
+window.addEventListener("scroll", function(){
+
+    let menuBar = document.querySelector(".top-menu");
+    let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+    if(scrollTop > lastScrollTop){
+
+        /* HIDE MENU */
+        menuBar.style.top = "-130px";
+
+    } else {
+
+        /* SHOW MENU */
+        menuBar.style.top = "0";
+    }
+
+    lastScrollTop = scrollTop;
+});
+
+</script>
+
+</body>
+</html>
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--p.MSONORMAL
+	{font-size:16.0sp;}
+li.MSONORMAL
+	{font-size:16.0sp;}
+div.MSONORMAL
+	{font-size:16.0sp;}
+p.AUTO-STYLE4
+	{font-size:16.0sp;}
+li.AUTO-STYLE4
+	{font-size:16.0sp;}
+div.AUTO-STYLE4
+	{font-size:16.0sp;}
+p.AUTO-STYLE3
+	{font-size:16.0sp;}
+li.AUTO-STYLE3
+	{font-size:16.0sp;}
+div.AUTO-STYLE3
+	{font-size:16.0sp;}
+.AUTO-STYLE2
+	{font-size: 16sp;}
+
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Roboto Condensed Light";
+	panose-1:2 0 0 0 0 0 0 0 0 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:105%;
+	font-size:12.0pt;
+	font-family:"Roboto Condensed Light";}
+h1
+	{mso-style-link:"Heading 1 Char";
+	margin-top:.25in;
+	margin-right:0in;
+	margin-bottom:4.0pt;
+	margin-left:0in;
+	text-align:center;
+	line-height:105%;
+	page-break-after:avoid;
+	font-size:21.0pt;
+	font-family:"Roboto Condensed Light";
+	font-weight:normal;}
+h2
+	{mso-style-link:"Heading 2 Char";
+	margin-top:8.0pt;
+	margin-right:.25in;
+	margin-bottom:0in;
+	margin-left:.25in;
+	line-height:16.5pt;
+	page-break-after:avoid;
+	font-size:15.0pt;
+	font-family:"Roboto Condensed Light";
+	color:#002060;
+	font-weight:normal;}
+span.Heading1Char
+	{mso-style-name:"Heading 1 Char";
+	mso-style-link:"Heading 1";
+	font-family:"Times New Roman",serif;}
+span.Heading2Char
+	{mso-style-name:"Heading 2 Char";
+	mso-style-link:"Heading 2";
+	color:#002060;}
+p.auto-style4, li.auto-style4, div.auto-style4
+	{mso-style-name:auto-style4;
+	margin:0in;
+	text-align:justify;
+	text-indent:9.0pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	color:black;
+	font-style:italic;}
+p.auto-style3, li.auto-style3, div.auto-style3
+	{mso-style-name:auto-style3;
+	margin-top:0in;
+	margin-right:.25in;
+	margin-bottom:0in;
+	margin-left:.25in;
+	text-align:justify;
+	text-indent:9.0pt;
+	font-size:12.0pt;
+	font-family:"Roboto Condensed Light";
+	color:black;}
+span.auto-style11
+	{mso-style-name:auto-style11;
+	font-family:"Roboto Condensed Light";}
+.MsoChpDefault
+	{font-size:10.0pt;
+	font-family:"Roboto Condensed Light";}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:.5in .5in .4in .5in;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-IN style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<h1 style='margin-top:.25in;margin-right:.25in;margin-bottom:4.0pt;margin-left:
+.25in'><a name=JudR></a><a name="_Hlk210125208"></a><span class=auto-style11><span
+lang=EN-GB>Jude</span></span></h1>
+
+<p class=auto-style4 align=left style='margin-top:0in;margin-right:.25in;
+margin-bottom:0in;margin-left:.25in;margin-bottom:.0001pt;text-align:left'><span
+style='font-family:"Roboto Condensed Light";color:windowtext'>Jude mash&#257;na
+ibani h&#257;ina h&#257;ijei. Mah&#257;kki maming asi Jews londani, Greek londa
+Judah h&#257;ina koui. Mah&#257;k Jishu gi man&#257;oni h&#257;ina pande adubu
+ay&#257;mbana Jishu gi man&#257;oni h&#257;ina th&#257;janei. L&#257;irik asi
+anishuba Peter gi l&#257;irik ikhiba matam Khrista kumja 65 aduw&#257;ida
+iramgani th&#257;jei, nattrabadi 80 aduw&#257;ida oiramgani.</span></p>
+
+<p class=auto-style4 align=left style='margin-top:0in;margin-right:.25in;
+margin-bottom:0in;margin-left:.25in;margin-bottom:.0001pt;text-align:left'><span
+style='font-family:"Roboto Condensed Light";color:windowtext'>L&#257;irik&nbsp;asi&nbsp;Jude
+na may&#257;mgi oina ikhibani, maru oina Jews Christian, Jew nattaba
+phurupshingna Christian ollakkhibashingda nattraga makhoi animakta oiramgani.</span></p>
+
+<p class=auto-style4 align=left style='margin-top:0in;margin-right:.25in;
+margin-bottom:0in;margin-left:.25in;margin-bottom:.0001pt;text-align:left'><span
+style='font-family:"Roboto Condensed Light";color:windowtext'>Jude na
+mah&#257;kki l&#257;irik asi p&#257;gadaba meeshingda ar&#257;n-khubhamgi
+maramda pukning changna ikhi. Makhoigi marakta Mapuren’gi thouj&#257;lbu
+sher&#257;nnana shijinnaduna makhoigi phattaba lichat adugi maramda ikhi.
+L&#257;nna tambiba meeshingna Mapuren’gi thouj&#257;lna kanbiba phangle,
+thouj&#257;l asina ayol-ar&#257;n toubagi ay&#257;ba pi h&#257;ina
+sher&#257;nnana tambibashingdagi ng&#257;kthoknaba Judah na ikhi.</span></p>
+
+<p class=auto-style4 align=left style='margin-top:0in;margin-right:.25in;
+margin-bottom:0in;margin-left:.25in;margin-bottom:.0001pt;text-align:left'><span
+style='font-family:"Roboto Condensed Light";color:windowtext'>&nbsp;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=JudR1></a><span
+class=auto-style11><span style='font-size:22.0pt'>1</span><sup>&nbsp;1</sup>&nbsp;Jishu
+Khrista gi man&#257;i amasung James ki man&#257;o, Jude,</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>Koubiraba, Mapuren Ip&#257;da nungshibiraba amasung Jishu Khrista
+gidamak kh&#257;ktuna thamlaba makhoida:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JudR2></a><span
+class=auto-style11><sup>2&nbsp;</sup>Ch&#257;nbiba, ingthaba amasung nungshiba
+nakhoida mar&#257;ng khomba oisanu.</span></p>
+
+<h2><span lang=EN-US>Ayol-ar&#257;n amasung Mapuren’gi mee Oidabashingna
+Nanggadaba Aw&#257;ba</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JudR3></a><span
+class=auto-style11><sup>3&nbsp;</sup>Ach&#257;nba marupsha, eikhoina sharuk
+y&#257;riba ar&#257;n-khubhamgi maramda eina nakhoida iba p&#257;mlamlabasu,
+Mapuren’gi ashengba meeshingda matam amada shinnaramba th&#257;jaba adugi
+maramda nakhoina Phirep lounaba eina iba t&#257;khi.&nbsp;<a name=JudR4></a><sup>4&nbsp;</sup>Maramdi
+kan&#257;gumba mee kharana phanggadaba mar&#257;lgi maramda mam&#257;ngngeida
+ikhiba adu lonna nakhoigi narakta changlakkhre. Makhoi th&#257;jadaba meeni,
+makhoina Mapuren’gi thouj&#257;lbu amotpa thabak tounaba ay&#257;ba piba oina
+onthokle aduga eikhoigi amatta ng&#257;iraba Ingam-Ngamba amasung Ipuren Jishu
+Khrista makhoina y&#257;de.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JudR5></a><span
+class=auto-style11><sup>5&nbsp;</sup>Nakhoina h&#257;iribashing asi
+khanglabasu, Ipurenna matam amada mah&#257;kki meeshingbu Egypt tagi kanbikhi
+h&#257;iba nakhoida amuk hanna ningshinghanba p&#257;mmi, adubu
+th&#257;jakhidaba makhoibu tumna m&#257;nghankhi.&nbsp;<a name=JudR6></a><sup>6&nbsp;</sup>amasung<sup>&nbsp;</sup>nongmadon’gi
+p&#257;okholloishingna makhoigi angambagi pham ng</span><span
+class=auto-style11><span lang=EN-US>&#257;</span>kkhide, aduna tungda nakhoina
+leiramba mapham adu th&#257;dokkhi – mah&#257;kna makhoishing adubu amambada
+thamkhi, achouba numit aduda w&#257;yen touba lomba n&#257;idaba yotlingna
+punduna thamkhi.&nbsp;<a name=JudR7></a><sup>7&nbsp;</sup>Masiga m&#257;nnana,
+Sodom amasung Gomorrah amasung akoibada leiriba </span><span lang=EN-US>&nbsp;&nbsp;</span><span
+class=auto-style11>na lamchat n&#257;idaba haktinnabagi thabak amasung phattaba
+thabak toukhi. Lomba n&#257;idaba meigi cheir&#257;k phanggadaba
+meeshinggidamak makhoi p&#257;ndam oiri.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JudR8></a><span
+class=auto-style11><sup>8&nbsp;</sup>Masiga chap m&#257;nnaba ma’ongda,
+Mapuren’gi nattaba meeshing asina makhoigi mang mangbagi p&#257;nggalda
+makhoigi hakch&#257;ng mot’halli, angam-athougi h&#257;iba t&#257;de amasung
+nongmadon’gi mapu oibashingbu t&#257;thina toui.&nbsp;<a name=JudR9></a><sup>9</sup>&nbsp;Adubu
+athoiba nongmadon’gi p&#257;okholloi Michael na Moses ki hakch&#257;nggi
+maramda phattaba mapu aduga marei yetnabada, thina ng&#257;ngkhiba adugidamak
+mah&#257;kna mah&#257;kpu mar&#257;l shiba ngamkhide adubu, “Ipurenna nangbu
+w&#257;rakkani!” H&#257;ina h&#257;irammi.&nbsp;<a name=JudR10></a><sup>10&nbsp;</sup>Adubu
+meeshing asina makhoina khangdaba adu mar&#257;l shiduna, amasung mahoush&#257;dagi
+makhoina khangba – w&#257;khal khanba ngamdaba sh&#257;shingna toubagum-meewa
+ng&#257;ngduna – makhoi mash&#257;bu m&#257;nghalli.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JudR11></a><span
+class=auto-style11><sup>11&nbsp;</sup>Makhoigidamak aw&#257;ba nanggani!
+Makhoina Cain na toukhiba thabak adu toui; Balaam gi ashoiba aduda khudong
+ch&#257;ba lounaba makhoi khong y&#257;ngna th&#257;ngjilli; Korah gi
+h&#257;iba indaba aduna makhoibu tumna m&#257;nghankhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JudR12></a><span
+class=auto-style11><sup>12&nbsp;</sup>H&#257;iriba meeshing asina nakhoigi
+nungshibagi ch&#257;kkh&#257;ngda, ik&#257;iba khangdana nakhoiga loinana
+ch&#257;i – masha khakta mabuk thanna ch&#257;ba y&#257;o shenbani. Makhoi nong
+y&#257;odaba, nungshitna koihum humduna puba leichinni; n&#257;ken th&#257;gi
+up&#257;mbini, mahei p&#257;mde amasung maru phuktoklaba – anirak shiraba
+ashibani.&nbsp;<a name=JudR13></a><sup>13&nbsp;</sup>Makhoi ch&#257;ngjourelgi
+tamthiraba ithakni, konggoldouna makhoigi ik&#257;iba peikhatli; koip&#257;i
+p&#257;iba thaw&#257;nmich&#257;kshingni, makhoigidamak khw&#257;idagi amamba
+adu matam apumbagi oina kh&#257;ktuna thamle.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JudR14></a><span
+class=auto-style11><sup>14&nbsp;</sup>Adam dagi mashing thibada taret shuba,
+Noah na makhoigi maramda wa h&#257;idokkhi, “Ipuren’gi ashengba mashing
+lishinggi mathakta lishingga loinana l&#257;kli&nbsp;<a name=JudR15></a><sup>15&nbsp;</sup>Mee
+khudingbu w&#257;yen touba, amasung Mapuren’gi mee nattabashingna Mapuren’gi
+nattaba ma’ongda toukhiba mee pumnamakpu mar&#257;l shinaba, amasung Mapuren’gi
+mee oidaba ayol-ar&#257;n chenba meeshingna mah&#257;kki m&#257;yokta
+ng&#257;ngkhiba meeshingbu mar&#257;l shinaba.&quot;&nbsp;<a name=JudR16></a><sup>16&nbsp;</sup>H&#257;iriba
+meeshing asi murum shonba amasung meegi mar&#257;l thiba meeshingni; makhoina
+makhoigi phattaba w&#257;khal adugi matung illi; makhoi mash&#257;gi maramda
+n&#257;pal toui amasung makhoi mash&#257;gi khudong ch&#257;ba phangba ngamnaba
+atoppa meebu namthei.</span></p>
+
+<h2><span lang=EN-US>Kuina Kh&#257;ngnaba Kouba</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JudR17></a><span
+class=auto-style11><sup>17&nbsp;</sup>Adubu, ach&#257;nba marupsha, eikhoigi
+Ipuren Jishu Khrista gi p&#257;khon chatpashingna m&#257;ngjounana kari
+h&#257;irammi h&#257;iba ningshing’u.&nbsp;<a name=JudR18></a><sup>18&nbsp;</sup>Makhoina
+nakhoida h&#257;irammi, “Aroiba matamda Mapuren’gi mee nattabashingna makhoigi
+ap&#257;mbagi matung inba meebu noknaba mee l&#257;kkani.&quot;&nbsp;<a
+name=JudR19></a><sup>19&nbsp;</sup>Asigumba mee asina nakhoibu tangkh&#257;i
+t&#257;halli, makhoi mash&#257;da mahoush&#257;dagi y&#257;orakpa aningba adugi
+matung illi amasung makhoida thaw&#257;i y&#257;ode.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JudR20></a><span
+class=auto-style11><sup>20&nbsp;</sup>Adubu, ach&#257;nba marupsha, nakhoigi
+khw&#257;idagi shengba th&#257;jaba adu nakhoi nash&#257;na
+shemgat-sh&#257;gattuna amasung Thaw&#257;i Ashengbada h&#257;ijaduna,&nbsp;<a
+name=JudR21></a><sup>21&nbsp;</sup>nakhoibu lomba n&#257;idaba hingbada
+puraknaba eikhoigi Ipuren Jishu Khrista gi ch&#257;nbiba nakhoina
+ng&#257;iringeida nakhoi nash&#257;bu Mapuren’gi nungshibada leiyu.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JudR22></a><span
+class=auto-style11><sup>22&nbsp;</sup>Chingnaba meeshingda ch&#257;nbiyu;&nbsp;<a
+name=JudR23></a><sup>23&nbsp;</sup>meidagi chingthoktuna atoppashing kanbiyu;
+atoppa meeshingda ch&#257;nbiba utlu, akibaga loinana – phattaba
+hakch&#257;ngna shetluraba phi ph&#257;oba tukkachou.</span></p>
+
+<h2><span lang=EN-US>Thouj&#257;l Niba</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JudR24></a><span
+class=auto-style11><sup>24&nbsp;</sup>Nakhoibu khudi thibadagi kanbiba ngamba
+amasung mah&#257;kki matik mang&#257;lgi m&#257;ngda ashoiba y&#257;odana
+amasung mapung ph&#257;raba har&#257;obaga loinana nakhoibu khudol tamba ngamba
+–&nbsp;<a name=JudR25></a><sup>25&nbsp;</sup>amata ng&#257;iraba Mapuren
+eikhoigi Kanbiba Mapuda matik mang&#257;l, ik&#257;i khumnaba, p&#257;nggal
+amasung ingam angamba, Jishu Khrista eikhoigi Ipuren’gi map&#257;nna, houkhiba
+chahi kay&#257;gi mam&#257;ngdagi, houjik amasung lomba n&#257;idana oirasanu.</span></p>
+
+<p class=auto-style3 align=left style='text-align:left'><span style='color:
+windowtext'>&nbsp;</span></p>
+
+<span style='font-size:11.0pt;font-family:"Roboto Condensed Light"'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'>&nbsp;</p>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,2672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Anouba Meeteilon Bible</title>
+
+<style>
+
+/* BODY */
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    padding-top:115px;
+    background:#ffffff;
+}
+
+/* TOP MENU BAR */
+.top-menu{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:#ffffff;
+    z-index:9999;
+    box-shadow:0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* MENU HEADER */
+.menu-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 12px 10px;
+    background:#ffffff;}
+}
+
+/* TITLE */
+.menu-title{
+    color:#0038b8;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* MENU BUTTON */
+.menu-toggle{
+    font-size:28px;
+    color:#0038b8;
+    cursor:pointer;
+    user-select:none;
+    display:none;
+}
+
+/* TOP LINKS */
+.menu-links{
+    text-align:center;
+    padding:8px 0;
+}
+
+.menu-links a{
+    color:#0038b8;
+    text-decoration:none;
+    padding:8px 12px;
+    display:inline-block;
+    font-size:15px;
+}
+
+.menu-links a:hover{
+    background:#f0f0f0;
+    border-radius:5px;
+}
+
+/* BIBLE MENU */
+.bible-menu{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:5px;
+    padding:8px;
+    background:#ffffff;
+    border-top:1px solid #ddd;
+}
+
+/* THREE COLUMNS */
+.nav-col{
+    flex:1;
+}
+
+/* DROPDOWN */
+.nav-col select{
+    width:100%;
+    padding:8px;
+    font-size:14px;
+    border-radius:5px;
+    border:1px solid #999;
+    box-sizing:border-box;
+    background:#ffffff;
+}
+
+/* CONTENT */
+.content{
+    padding:15px;
+}
+
+/* MOBILE */
+@media screen and (max-width:700px){
+
+    /* SHOW HAMBURGER */
+    .menu-toggle{
+        display:block;
+    }
+
+    /* HIDE MENU */
+    .menu-body{
+        display:none;
+    }
+
+    /* SHOW MENU WHEN ACTIVE */
+    .menu-body.active{
+        display:block;
+    }
+
+    /* KEEP 3 COLUMNS */
+    .bible-menu{
+        flex-direction:row;
+    }
+
+    .nav-col select{
+        font-size:12px;
+        padding:6px;
+    }
+
+    .menu-links a{
+        display:block;
+        border-top:1px solid #eee;
+    }
+}
+
+.auto-style1 {
+	color: #0038b8;
+	font-size: 20px;
+	font-weight: bold;
+	text-align: center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- FIXED TOP MENU -->
+<div class="top-menu">
+
+    <!-- HEADER -->
+    <div class="menu-header">
+
+        <div class="auto-style1">
+            Anouba Meeteilon Bible
+        </div>
+
+        <!-- MENU BUTTON -->
+        <div class="menu-toggle" onclick="toggleMenu()">
+            &#9776;
+        </div>
+
+    </div>
+
+    <!-- AUTO SHOW/HIDE MENU -->
+    <div class="menu-body" id="menuBody">
+
+
+        <!-- THREE COLUMN DROPDOWN -->
+        <div class="bible-menu">
+
+
+            <!-- BOOK -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+                
+                    <option value="">Select</option>
+                    
+            <option value="../index.html">Home</option>
+            <option value="../contentr.html">Roman</option>
+            <option value="../contentb.html">Bengali</option>
+            <option value="../contentm.html">Meetei</option>
+            <option value="../biblestudy.html">Bible Study</option>            
+            
+                </select>
+
+            </div>
+            
+
+            <!-- BOOK -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+
+                    <option value="">Book</option>
+
+            <option value="genr-content.htm">Meihou</option>
+            <option value="exor-content.htm">Khong</option>
+            <option value="levir-content.htm">Lichat</option>
+            <option value="numr-content.htm">Shing</option>
+            <option value="deutr-content.htm">2 W&#257;</option>
+            <option value="joshr-content.htm">Josh</option>
+            <option value="judgr-content.htm">W&#257;yel</option>
+            <option value="ruthr-content.htm">Ruth</option>
+            <option value="1samr-content.htm">1 Sam</option>
+            <option value="2samr-content.htm">2 Sam</option>
+            <option value="1kingr-content.htm">1 Ning</option>
+            <option value="2kingr-content.htm">2 Ning</option>
+            <option value="1chror-content.htm">1 Mee</option>
+            <option value="2chror-content.htm">2 Mee</option>
+            <option value="ezrar-content.htm">Ezra</option>
+            <option value="nehr-content.htm">Neh</option>
+            <option value="esthr-content.htm">Esth</option>
+            <option value="jobr-content.htm">Job</option>
+            <option value="psalmsr-content.htm">Eshei</option>
+            <option value="proverbsr-content.htm">P&#257;o</option>
+            <option value="ecclr-content.htm">P&#257;o Shan</option>
+            <option value="songr-content.htm">Solomon</option>
+            <option value="isar-content.htm">Isaiah</option>
+            <option value="jerr-content.htm">Jer</option>
+            <option value="lamr-content.htm">Teng</option>
+            <option value="ezer-content.htm">Ezek</option>
+            <option value="danr-content.htm">Dan</option>
+            <option value="hosr-content.htm">Hosea</option>
+            <option value="joelr-content.htm">Joel</option>
+            <option value="amosr-content.htm">Amos</option>
+            <option value="obar-content.htm">Oba</option>
+            <option value="jonar-content.htm">Jonah</option>
+            <option value="micr-content.htm">Mic</option>
+            <option value="nahr-content.htm">Nah</option>
+            <option value="habr-content.htm">Hab</option>
+            <option value="zepr-content.htm">Zeph</option>
+            <option value="hagr-content.htm">Hag</option>
+            <option value="zecr-content.htm">Zech</option>
+            <option value="malr-content.htm">Mal</option>
+            <option value="matr-content.html">Mat</option>
+            <option value="mkr-content.html">Mark</option>
+            <option value="lkr-content.html">Luke</option>
+            <option value="jnr-content.html">John</option>
+            <option value="actr-content.html">P&#257;khon</option>
+            <option value="romr-content.html">Rom</option>
+            <option value="1corr-content.html">1 Cor</option>
+            <option value="2corr-content.html">2 Cor</option>
+            <option value="galr-content.html">Gal</option>
+            <option value="ephr-content.html">Eph</option>
+            <option value="philr-content.html">Phil</option>
+            <option value="colr-content.html">Colo</option>
+            <option value="1thesr-content.html">1 Thes</option>
+            <option value="2thesr-content.html">2 Thes</option>
+            <option value="1timr-content.html">1 Tim</option>
+            <option value="2timr-content.html">2 Tim</option>
+            <option value="titr-content.html">Titus</option>
+            <option value="philer-content.htm">Phile</option>
+            <option value="hebr-content.html">Heb</option>
+            <option value="jamr-content.html">Jam</option>
+            <option value="1petr-content.html">1 Pet</option>
+            <option value="2petr-content.html">2 Pet</option>
+            <option value="1jnr-content.html">1 Jn</option>
+            <option value="2jnr-content.htm">2 Jn</option>
+            <option value="3jnr-content.htm">3 Jn</option>
+            <option value="judr-content.htm">Jud</option>
+            <option value="revr-content.html">Phong</option>
+
+                </select>
+
+            </div>
+
+            <!-- CHAPTER -->
+            <div class="nav-col">
+
+                <select onchange="if(this.value) window.location.href=this.value;">
+
+                    <option value="">Chapter</option>
+
+                    <option value="jonar.htm#JonaR1">1</option>
+                    <option value="jonar.htm#JonaR2">2</option>
+                    <option value="jonar.htm#JonaR3">3</option>
+                    <option value="jonar.htm#JonaR4">4</option>
+                </select>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* MENU SHOW / HIDE */
+function toggleMenu(){
+
+    var menu = document.getElementById("menuBody");
+
+    menu.classList.toggle("active");
+}
+
+/* AUTO HIDE ON TOUCH / SCROLL */
+let lastScrollTop = 0;
+
+window.addEventListener("scroll", function(){
+
+    let menuBar = document.querySelector(".top-menu");
+    let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+    if(scrollTop > lastScrollTop){
+
+        /* HIDE MENU */
+        menuBar.style.top = "-130px";
+
+    } else {
+
+        /* SHOW MENU */
+        menuBar.style.top = "0";
+    }
+
+    lastScrollTop = scrollTop;
+});
+
+</script>
+
+</body>
+</html>
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--p.MSONORMAL
+	{font-size:16.0sp;}
+li.MSONORMAL
+	{font-size:16.0sp;}
+div.MSONORMAL
+	{font-size:16.0sp;}
+
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Roboto Condensed Light";
+	panose-1:2 0 0 0 0 0 0 0 0 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:105%;
+	font-size:12.0pt;
+	font-family:"Roboto Condensed Light";}
+h1
+	{mso-style-link:"Heading 1 Char";
+	margin-top:.25in;
+	margin-right:0in;
+	margin-bottom:4.0pt;
+	margin-left:0in;
+	text-align:center;
+	line-height:105%;
+	page-break-after:avoid;
+	font-size:21.0pt;
+	font-family:"Roboto Condensed Light";
+	font-weight:normal;}
+h2
+	{mso-style-link:"Heading 2 Char";
+	margin-top:8.0pt;
+	margin-right:.25in;
+	margin-bottom:0in;
+	margin-left:.25in;
+	line-height:16.5pt;
+	page-break-after:avoid;
+	font-size:15.0pt;
+	font-family:"Roboto Condensed Light";
+	color:#002060;
+	font-weight:normal;}
+span.Heading1Char
+	{mso-style-name:"Heading 1 Char";
+	mso-style-link:"Heading 1";
+	font-family:"Times New Roman",serif;}
+span.Heading2Char
+	{mso-style-name:"Heading 2 Char";
+	mso-style-link:"Heading 2";
+	color:#002060;}
+.MsoChpDefault
+	{font-size:10.0pt;
+	font-family:"Roboto Condensed Light";}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:.5in .5in .4in .5in;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-IN style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<h1 style='margin-top:.25in;margin-right:.25in;margin-bottom:4.0pt;margin-left:
+.25in'><a name=JonaR></a><a name="_Hlk210125208"></a><span lang=EN-GB>Jonah</span></h1>
+
+<h2><a name=JonaR1><span lang=EN-US>Jonah L&#257;iningthoudagi Chenba</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>1</span><span
+lang=EN-GB>&nbsp;<a name=JonaR1v1><sup>1</sup></a><sup>&nbsp;</sup>L&#257;iningthougi
+y&#257;wa Amittai gi Jonah da l&#257;klammi:&nbsp;<a name=JonaR1v2><sup>2</sup></a>&nbsp;“Y&#257;mna
+ch&#257;oba achouba khullen Nineveh da chatlu aduga madugi m&#257;yokta p&#257;o
+shandoklu, maramdi madugi phattaba thabakshing eigi m&#257;ngda
+l&#257;kle.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JonaR1v3><sup><span
+lang=EN-GB>3</span></sup></a><span lang=EN-GB>&nbsp;Adubu Jonah na
+L&#257;iningthoudagi chenduna, Tarshish t&#257;na chatlammi. Mah&#257;k Joppa
+da chatlammi, mapham aduda mah&#257;kna hith&#257;ngpham aduda chatkadaba
+hij&#257;o ama leiba urammi.&nbsp;Hi adugi atongmal piraba matungda
+mah&#257;kna hij&#257;o aduda tongduna L&#257;iningthoudagi n&#257;nthoknaba
+Tarshish ta chatlammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JonaR1v4><sup><span
+lang=EN-GB>4</span></sup></a><span lang=EN-GB>&nbsp;Adudagi L&#257;iningthouna
+ch&#257;ngjourelda achouba nonglei-nungshit ama th&#257;raklammi, aduga akanba
+nonglei nungshit amana yeiduna hij&#257;o adu k&#257;irammi.&nbsp;<a
+name=JonaR1v5><sup>5</sup></a>&nbsp;Hi honbashing y&#257;mna kiraduna makhoi
+khudingmak makhoigi l&#257;ishingda l&#257;oduna h&#257;ijarammi. Aduga
+hij&#257;o adu lumdanaba, makhoina puriba pot-cheishing ch&#257;ngjourelda
+th&#257;darammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Adubu
+Jonah di hij&#257;o adugi makha thangba maphamda chattuna, mapham aduda
+y&#257;mna kanna tumduna leirammi.&nbsp;<a name=JonaR1v6><sup>6</sup></a>&nbsp;Makok
+thongba aduna mah&#257;kki man&#257;kta chattuna h&#257;irammi, “Nah&#257;k
+matou karamna tumduna leiribano? Hougatlo aduga nah&#257;kki l&#257;ida kouduna
+h&#257;ijou! Eikhoi tumna m&#257;ngdanaba, mah&#257;kna eikhoigi aw&#257;ba
+ubiba y&#257;i.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JonaR1v7><sup><span
+lang=EN-GB>7</span></sup></a><span lang=EN-GB>&nbsp;Adudagi hi honbashing aduna
+amaga-amaga h&#257;inarammi, “L&#257;k’u, aw&#257;ba asi kan&#257;gi maramna
+thoklibano h&#257;iba khangba ngamnaba eikhoi shel k&#257;ptuna yengsi.&quot;
+Makhoina shel k&#257;plammi aduga shel adu Jonah gi mathakta t&#257;rammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JonaR1v8><sup><span
+lang=EN-GB>8</span></sup></a><span lang=EN-GB>&nbsp;Maram aduna makhoina
+mangonda hanglammi, “Eikhoina nangliba aw&#257;bashing asi kan&#257;na
+thok’hallibano h&#257;ibadu eikhoida h&#257;ibiyu? Nah&#257;k karamba makhalgi
+thabak touribage? Nah&#257;k kad&#257;idagi l&#257;kpano? Nah&#257;kki leib&#257;k
+kad&#257;ida leibage? Nah&#257;k karamba phuruptagi l&#257;kpano?”</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JonaR1v9><sup><span
+lang=EN-GB>9</span></sup></a><span lang=EN-GB>&nbsp;Mah&#257;kna p&#257;okhum
+pirakkhi, “Ei Hebrew ni amasung eina ch&#257;ngjourel amasung m&#257;lem
+leikangbu shembiba nongmadon’gi Mapuren L&#257;iningthoubu khurumjei.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JonaR1v10><sup><span
+lang=EN-GB>10</span></sup></a><span lang=EN-GB>&nbsp;Masina makhoida
+meep&#257;iba pokladuna makhoina hanglammi, “Nah&#257;kna kari
+tourure?”&nbsp;(Makhoina mah&#257;k L&#257;iningthoudagi l&#257;pna chelle
+h&#257;iba makhoi khanglammi, maramdi mah&#257;kna makhoida h&#257;nna
+h&#257;irammi.)</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JonaR1v11><sup><span
+lang=EN-GB>11</span></sup></a><span lang=EN-GB>&nbsp;Ch&#257;ngjourel ithak
+kanba hen’gatlammi. Maram aduna makhoina mangonda hanglammi, “Eikhoigidamak
+ch&#257;ngjourel nemthakhinaba nah&#257;kna eikhoibu kari tou h&#257;ibage?”</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JonaR1v12><sup><span
+lang=EN-GB>12</span></sup></a><span lang=EN-GB>&nbsp;Mah&#257;kna p&#257;okhum
+pirakkhi, “Eibu th&#257;nggattuna ch&#257;ngjourelda th&#257;dou, aduga
+nemthakhigani. Achouba nonglei nungshit asi nakhoigi nathakta nanghalliba asi
+eigi ashoibani h&#257;iba ei khang’i.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JonaR1v13><sup><span
+lang=EN-GB>13</span></sup></a><span lang=EN-GB>&nbsp;Madugi mahutta hi
+honbashing aduna khongb&#257;nda honjinnaba makhoigi ngamjaba hotnarammi. Adubu
+makhoi honjinba ngamlamde, maramdi ch&#257;ngjourelgi ithak tamthiba maongda
+hen’gatlammi.&nbsp;<a name=JonaR1v14><sup>14</sup></a>&nbsp;Adudagi makhoina
+L&#257;iningthouda kaptuna h&#257;ijarammi, “He L&#257;iningthou,
+ch&#257;nbiduna nipa asigi punsi loubagidamak eikhoigi thaw&#257;i
+th&#257;hanbiganu. Mar&#257;l leitraba nipa asi h&#257;tpagidamak laman
+eikhoida pibiganu, maramdi He L&#257;iningthou, nah&#257;kki aningba adu
+nah&#257;kna toubire.&quot;<a name=JonaR1v15>&nbsp;<sup>15</sup></a>&nbsp;Adudagi
+makhoina Jonah bu puduna ch&#257;ngjourelda th&#257;dakhi, aduga ithak kanna
+houramba ch&#257;ngjourel adu nemthakhi.&nbsp;<a name=JonaR1v16><sup>16</sup></a>&nbsp;Mat&#257;ng
+asida meeshing aduna L&#257;iningthoubu y&#257;mna kirammi, aduga makhoina
+L&#257;iningthouda katnapot katladuna, mah&#257;kki m&#257;ngda w&#257;shak
+lourammi.</span></p>
+
+<h2><span lang=EN-US>Jonah gi H&#257;ijaba</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><sup><span lang=EN-GB>17</span></sup><span
+lang=EN-GB>&nbsp;Mat&#257;ng asida L&#257;iningthouna Jonah bu yotnaba achouba
+nga ama pirammi, aduga Jonah nga adugi mabuk manungda numit humni amasung ahing
+ahum leirammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=JonaR2><span lang=EN-GB
+style='font-size:22.0pt'>2</span></a><span lang=EN-GB>&nbsp;<a name=JonaR2v1><sup>1</sup></a><sup>&nbsp;</sup>Nga
+adugi mabuk manungdagi Jonah na mah&#257;kki Mapuren L&#257;iningthouda
+h&#257;ijarammi.&nbsp;<a name=JonaR2v2><sup>2</sup></a>&nbsp;Mah&#257;kna
+h&#257;irammi:</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;line-height:normal'><span lang=EN-GB>“Eina aw&#257;ba
+t&#257;raba matamda eina L&#257;iningthouda kourammi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mah&#257;kna eingonda
+p&#257;okhum pirakkhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Ashibagi
+phamp&#257;ktagi iteng phangnaba eina kourammi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>aduga nah&#257;kna eigi
+kaptuna h&#257;ijaba t&#257;bikhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=JonaR2v3><sup><span lang=EN-GB>3</span></sup></a><span
+lang=EN-GB>&nbsp;Nah&#257;kna eibu khw&#257;idagi luraba mapham,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>ch&#257;ngjourelgi
+may&#257;i chabukta langthabire,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung eibu akanba
+ishing ichelna iroinana purammi;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nah&#257;kki
+ithak-ipomna eigi ithakta chenkhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=JonaR2v4><sup><span lang=EN-GB>4</span></sup></a><span
+lang=EN-GB>&nbsp;Eina h&#257;irammi, ‘Nah&#257;kki mityengdagi eigi punsi
+loire;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>adum oinamak eina
+nah&#257;kki ningnashang</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>p&#257;ngna amuk hanna
+yengjagani.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=JonaR2v5><sup><span lang=EN-GB>5</span></sup></a><span
+lang=EN-GB>&nbsp;Ithak-irelna eibu kihalle,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>luraba irelna eibu
+koishille;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>ch&#257;ngjourelgi
+koun&#257;na eigi kokta yetshille.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=JonaR2v6><sup><span lang=EN-GB>6</span></sup></a><span
+lang=EN-GB>&nbsp;Chingj&#257;oshinggi makhong makha ph&#257;oba ei luple;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makh&#257;da leiriba
+m&#257;lemna eibu matam chuppa ph&#257;jinduna thamle.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:.25in;line-height:normal'><span lang=EN-GB>Adubu
+L&#257;iningthou eigi Mapuren, nah&#257;kna</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eigi punsibu komphuttagi
+loukhatpire.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;line-height:normal'><a name=JonaR2v7><sup><span
+lang=EN-GB>7</span></sup></a><span lang=EN-GB>&nbsp;Eigi punsi leikha
+t&#257;rakpa matamda,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eina L&#257;iningthou,
+nah&#257;kpu ningshinglammi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung eigi
+h&#257;ijaba nah&#257;kki naphamda</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nah&#257;kki
+ningnashangda l&#257;kkhi.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;line-height:normal'><a name=JonaR2v8><sup><span
+lang=EN-GB>8</span></sup></a><span lang=EN-GB>&nbsp;Mamal y&#257;odraba
+ash&#257;ba l&#257;ishingda</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mam&#257;i onkhiba
+makhoi L&#257;iningthoudagi m&#257;i onduna chatkhre.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=JonaR2v9><sup><span lang=EN-GB>9</span></sup></a><span
+lang=EN-GB>&nbsp;Adubu eidi th&#257;gatpagi esheiga loinana</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nah&#257;kki naphamda
+katnapot katkani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Eina w&#257;shakkhiba
+adu eina aphaba oihan’gani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>‘Ar&#257;n-khubham
+L&#257;iningthoudagi l&#257;k’i, eina h&#257;igani.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;line-height:normal'><a name=JonaR2v10><sup><span
+lang=EN-GB>1</span></sup></a><sup><span lang=EN-GB>0&nbsp;</span></sup><span
+lang=EN-GB>Aduga L&#257;iningthouna nga aduda y&#257;thang pirakkhi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>aduga nga aduna Jonah bu
+akangba kangph&#257;lda othoklammi.</span></p>
+
+<h2><a name=JonaR3><span lang=EN-US>Jonah Nineveh da Chatpa&nbsp;</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>3</span><span
+lang=EN-GB>&nbsp;<a name=JonaR3v1><sup>1</sup></a><sup>&nbsp;</sup>Adudagi
+L&#257;iningthougi y&#257;wa Jonah da anishuba oina l&#257;klammi:&nbsp;<a
+name=JonaR3v2><sup>2</sup></a>&nbsp;“Y&#257;mna ch&#257;oba achouba khullen Nineveh
+da chatlu aduga eina nangonda pikhiba w&#257;p&#257;o adu shandoklu.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JonaR3v3><sup><span
+lang=EN-GB>3</span></sup></a><span lang=EN-GB>&nbsp;Jonah na L&#257;iningthougi
+y&#257;wa t&#257;raduna Nineveh da chatlammi. Houjik Nineveh asi y&#257;mna
+maru oiba achouba khullen ama oirammi; madugi manung ph&#257;</span>o<span
+lang=EN-GB>duna chatpada numit humni khongchat oirammi.&nbsp;<a name=JonaR3v4><sup>4</sup></a>&nbsp;Achouba
+khullen manungda nongmagi khongchat chattuna, p&#257;o shandokpa hourammi.
+“Numit niphunigi manungda Nineveh asi m&#257;nghan’gadra.&quot;&nbsp;<a
+name=JonaR3v5><sup>5</sup></a>&nbsp;Nineveh gi meeshingna Mapurenbu
+th&#257;jarammi. Makhoina chara hennaba l&#257;othoklammi, aduga makhoi
+pumnamak, athoubadagi atonba ph&#257;oba bora kh&#257;ona shetlammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JonaR3v6><sup><span
+lang=EN-GB>6</span></sup></a><span lang=EN-GB>&nbsp;Jonah na chekshinnaba
+p&#257;o shandokpa adu Nineveh gi ningthougi man&#257;kta youba matamda,
+mah&#257;kna mah&#257;kki phamb&#257;ldagi hougattuna, mah&#257;kki konunggi
+phijolshing adu hongdoktuna, mas&#257;bu bora kh&#257;o shettuna uphul marakta
+phamlammi.&nbsp;<a name=JonaR3v7><sup>7</sup></a>&nbsp;Adudagi mah&#257;kna
+Nineveh da l&#257;othoklammi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>“Ningthou
+amasung mah&#257;kki phamn&#257;ibashinggi y&#257;thang matung inna:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>Meeshing
+nattraga sha-shan, y&#257;oshing nattraga hamengshing, kana amatta karigumba
+amatta ch&#257;ba nattra thakpa y&#257;de.&nbsp;<a name=JonaR3v8><sup>8</sup></a>&nbsp;Adubu
+meeshing amasung sha-shanshing bora kh&#257;o shetkadabani. Mee khudingna
+L&#257;iningthouda khudakta h&#257;ijagadabani. Makhoina makhoigi phattaba
+thabakshing amasung makhoigi meeh&#257;t-meepul th&#257;dokkadabani.&nbsp;<a
+name=JonaR3v9><sup>9</sup></a>&nbsp;Kan&#257;na
+khanggani?&nbsp;L&#257;iningthouna aw&#257;ba nanghandana amasung meenungshiga
+loinana mah&#257;kki akanba ash&#257;oba adudagi theidokpiba y&#257;i, maram
+aduna eikhoi am&#257;ng-ata nanghalloi.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JonaR3v10><sup><span
+lang=EN-GB>10</span></sup></a><span lang=EN-GB>&nbsp;Mapurenna makhoina touriba
+thabakshing amasung makhoina makhoigi phattaba lambidagi matou karamna m&#257;i
+ollakkhi h&#257;ibadu ubada, mah&#257;kna meenungshi pokkhi&nbsp;</span><span
+lang=EN-GB style='font-family:"Times New Roman",serif'>&#8203;&#8203;</span><span
+lang=EN-GB>amasung mah&#257;kna tumna m&#257;nghan’gani h&#257;ibadu makhoida
+purakkhide.</span></p>
+
+<h2><a name=JonaR4><span lang=EN-US>L&#257;iningthouna Meenungshi Utpada Jonah
+na Sh&#257;oba</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>4</span><span
+lang=EN-GB>&nbsp;<a name=JonaR4v1><sup>1</sup></a><sup>&nbsp;</sup>Adubu Jonah
+y&#257;mna nungng&#257;itaba ph&#257;orammi amasung y&#257;mna
+sh&#257;orammi.&nbsp;<a name=JonaR4v2><sup>2</sup></a>&nbsp;Mah&#257;kna
+L&#257;iningthouda h&#257;ijakhi, “He L&#257;iningthou, eina yumda leiringeida
+h&#257;ikhiba adu nattra? Maram aduna eina Tarshish ta chenduna theidoknaba
+hotnakhi. Nah&#257;k thouj&#257;l heiba amasung meenungshi leiba Mapurenni h&#257;iba
+eina khang’i, ash&#257;oba y&#257;mna tappi, y&#257;mna chetna nungshi, awa-ana
+th&#257;rakpa p&#257;mdaba Mapurenni.&nbsp;<a name=JonaR4v3><sup>3</sup></a>&nbsp;Houjik,
+He L&#257;iningthou, eigi punsi loubiyu, maramdi eina hingbadagi shibana henna
+phei.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JonaR4v4><sup><span
+lang=EN-GB>4</span></sup></a><span lang=EN-GB>&nbsp;Adubu L&#257;iningthouna
+p&#257;okhum pirammi, “Nangna sh&#257;oriba adu maram ch&#257;bra?”</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JonaR4v5><sup><span
+lang=EN-GB>5</span></sup></a><span lang=EN-GB>&nbsp;Jonah map&#257;nda chattuna
+achouba khullen’gi nongpok thangba mapham amada phamduna leirammi. Mapham aduda
+mah&#257;kna masa matomta phishang ama shemlammi, madugi urum makh&#257;da
+phamduna achouba khullen aduda kari thoklabage h&#257;iba yengnaba
+ng&#257;iduna leirammi.&nbsp;<a name=JonaR4v6><sup>6</sup></a>&nbsp;Adudagi
+L&#257;iningthou Mapurenna mana p&#257;nba p&#257;mbi ama pirammi aduga Jonah
+gi aw&#257;ba koknaba mah&#257;kki makok urum l&#257;ngnaba p&#257;mbi adu
+houhallammi, adubu Jonah p&#257;mbi adugi mat&#257;ngda y&#257;mna
+har&#257;orammi.&nbsp;<a name=JonaR4v7><sup>7</sup></a>&nbsp;Adubu mathang
+numitki ayuk anganbada Mapurenna til ama piraduna p&#257;mbi adu ch&#257;duna
+khuitharammi.&nbsp;<a name=JonaR4v8><sup>8</sup></a>&nbsp;Numitna
+w&#257;nglakpa matamda, Mapurenna nongpoktagi ash&#257;ba nungshit
+shit’hallakkhi, aduga Jonah gi makokta numitki meish&#257;na kanna phuduna,
+mah&#257;k pangtharammi. Mah&#257;k shiba p&#257;mkhi, aduga asumna
+h&#257;irammi, “Ei hingbagi mahutta shibana henna phagani.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JonaR4v9><sup><span
+lang=EN-GB>9</span></sup></a><span lang=EN-GB>&nbsp;Adubu Mapurenna Jonah da
+h&#257;irammi, “Nangna p&#257;mbi adugi maramda sh&#257;oba maram ch&#257;bra?”
+“Maram ch&#257;i,” h&#257;ina mah&#257;kna khumlakkhi. “Ei y&#257;mna
+sh&#257;oning’i, ei shikhibana henna pharamgani.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=JonaR4v10><sup><span
+lang=EN-GB>10</span></sup></a><span lang=EN-GB>&nbsp;Adubu L&#257;iningthouna
+h&#257;irammi, “Nangna p&#257;mbi asigidamak y&#257;mna khalli, madu nangna
+makhong chombasu natte nattraga ch&#257;ohanbasu natte, masi ahing amada
+hourakpani&nbsp;</span><span lang=EN-GB style='font-family:"Times New Roman",serif'>&#8203;&#8203;</span><span
+lang=EN-GB>amasung ahing amada shikhibani.&nbsp;<a name=JonaR4v11><sup>11</sup></a>&nbsp;Adubu
+y&#257;mna ch&#257;oba achouba khullen Nineveh da mee lishing ch&#257;ma
+y&#257;ngkhei lei – sha may&#257;m amasu lei, makhoigi yet thangba makhutna oi
+thangba makhutta kari amatta h&#257;iba ngamde eina makhoigidamak luna
+khalloidra?”</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'>&nbsp;</p>
+
+<span style='font-size:11.0pt;font-family:"Roboto Condensed Light"'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'>&nbsp;</p>
+
+<h1 align=left style='margin-top:.25in;margin-right:.25in;margin-bottom:4.0pt;
+margin-left:.25in;text-align:left'><a name=MicR><span lang=EN-GB>Micah</span></a></h1>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR1><span lang=EN-GB
+style='font-size:22.0pt'>1</span></a><span lang=EN-GB>&nbsp;<a name=MicR1v1><sup>1</sup></a><sup>&nbsp;</sup>Judah
+gi ningthoushing Jotham, Ahaz amasung Hezekiah na p&#257;llingei matamda
+Moresheth ki Micah da L&#257;iningthougi y&#257;wa l&#257;klammi-Samaria
+amasung Jerusalem gi maramda mangonda uhankhiba uhouba.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=MicR1v2><sup><span
+lang=EN-GB>2</span></sup></a><span lang=EN-GB>&nbsp;He meeshing, nakhoi
+pumnamak t&#257;biyu,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>he
+m&#257;lem amasung maduda leiriba pumnamak t&#257;biyu,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>madugi
+maramna L&#257;iningthou mah&#257;kki ningnashangdagi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>nakhoigi
+m&#257;yokta Ingam-Ngamba L&#257;iningthougi sh&#257;khi asi lei.</span></p>
+
+<h2><span lang=EN-US>Samaria amasung Jerusalem gi M&#257;yokta W&#257;yen</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=MicR1v3><sup><span
+lang=EN-GB>3</span></sup></a><span lang=EN-GB>&nbsp;Yeng’u! L&#257;iningthou
+mah&#257;kki leiphamdagi l&#257;kli;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mah&#257;kna
+m&#257;lemgi aw&#257;ngba maphamshingda chatnaba makh&#257;da kumlakle.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR1v4><sup><span lang=EN-GB>4</span></sup></a><span
+lang=EN-GB>&nbsp;Mah&#257;kki makh&#257;da leiriba chingj&#257;oshing shoudokle</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung tamp&#257;kshing
+machet t&#257;re,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>akutpa maphamda ishing
+chenbagum chelle.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR1v5><sup><span lang=EN-GB>5</span></sup></a><span
+lang=EN-GB>&nbsp;Masi pumnamak asi Jacob ki langjakhiba adugi maramnani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Israel gi meeshinggi
+ayol-ar&#257;nshinggi maramni.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Jacob ki
+langjakhibashing adu karino?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Madu Samaria nattra?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Judah gi aw&#257;ngba
+mapham adu karino?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Madu Jerusalem nattra?</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=MicR1v6><sup><span
+lang=EN-GB>6</span></sup></a><span lang=EN-GB>&nbsp;Maram aduna drakha
+p&#257;mbi th&#257;pham Samaria bu,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eina am&#257;ng-ata
+hundokpham oihan’gani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Eina mah&#257;kki
+nungj&#257;oshing tamp&#257;kta heithagani</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung mah&#257;kki
+phamp&#257;kshing lamh&#257;ng oihan’gani.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR1v7><sup><span lang=EN-GB>7</span></sup></a><span
+lang=EN-GB>&nbsp;Mah&#257;kki ash&#257;ba l&#257;i pumnamak machet t&#257;na
+k&#257;igani;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mah&#257;kki
+ningnashanggi khudol pumnamak meina ch&#257;kkani;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eina mah&#257;kki mami
+apumba m&#257;nghan’gani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Mah&#257;kna
+mah&#257;kki khudolshing masha yonba oktabi thabaktagi phanglakkhiba,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Maram aduna masa yonba
+oktabigi khushumal oina shijinnagani.&quot;</span></p>
+
+<h2><span lang=EN-US>Kappa amasung Aw&#257;ba Phongdokpa</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=MicR1v8><sup><span
+lang=EN-GB>8</span></sup></a><span lang=EN-GB>&nbsp;Asina maram oiduna ei
+tength&#257;duna kaplammi;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>ei khongda kari amatta
+tongdana amasung phi thokna chatkani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Ei keish&#257;l amagumna
+khonglammi</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung maku amagum
+pukning shokna kaplammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR1v9><sup><span lang=EN-GB>9</span></sup></a><span
+lang=EN-GB>&nbsp;Maramdi Samaria gi l&#257;ichat phaba ngamde;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>l&#257;ichat adu Judah
+da shandokle.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>L&#257;ichat aduna eigi
+meeshinggi konthong yourakle,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Jerusalem ph&#257;oba
+yourakle.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR1v10><sup><span lang=EN-GB>10</span></sup></a><span
+lang=EN-GB>&nbsp;Gath ta masi h&#257;iganu;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amata kapkanu.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Beth Ophrah da</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>uphul mathakta
+tharo-tharo ollu.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR1v11><sup><span lang=EN-GB>11</span></sup></a><span
+lang=EN-GB>&nbsp;Shaphir da leiriba nang</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>naphi thoktuna amasung
+ik&#257;iba nanggani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Zaanan da leiriba
+meeshing</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhoi map&#257;nda
+thoklakloi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Beth Ezel pukning shokna
+kapli;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>maduna nakhoibu kanbiba
+ngamdre.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR1v12><sup><span lang=EN-GB>12</span></sup></a><span
+lang=EN-GB>&nbsp;L&#257;iningthoudagi l&#257;kpa aw&#257;ba</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Maroth ta leiriba
+meeshinggi mathakta l&#257;kle,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Jerusalem gi konthong
+ph&#257;oba yourakle,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>maram aduna aw&#257;ba
+koknaba ng&#257;iduna leiri.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR1v13><sup><span lang=EN-GB>13</span></sup></a><span
+lang=EN-GB>&nbsp;Lachish ta leiba nang,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>shagol t&#257;ngbalda
+makhong y&#257;ngba shagolshing punshillu.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Nang Zion gi
+mach&#257;nupigi ayol-ar&#257;n hourakphamda leirammi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>maramdi Israel gi
+ar&#257;nba thabakshing nangonda leirammi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR1v14><sup><span lang=EN-GB>14</span></sup></a><span
+lang=EN-GB>&nbsp;Maram aduna nangna Moresheth Gath ta</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>kh&#257;inabagi khudol
+pigani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Akzib ki khunj&#257;ona
+Israel gi ningthoushingda</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>meenamba ng&#257;ngkhiba
+adu utkani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR1v15><sup><span lang=EN-GB>15</span></sup></a><span
+lang=EN-GB>&nbsp;Mareshah da leiriba nanggi m&#257;yokta</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eina m&#257;ithiba
+pinaba l&#257;k’han’gani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Israel gi
+shakn&#257;irabashing Adullam da chenkhigani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR1v16><sup><span lang=EN-GB>16</span></sup></a><span
+lang=EN-GB>&nbsp;Nangna khoid&#257;jaba ang&#257;ngshing makhoigidamak</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nanggi nakok lomthok’u,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makok t&#257;ngba
+langjr&#257;gumna, nanggi nakok lomthok’u,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>maramdi makhoi loida
+th&#257;gani.</span></p>
+
+<h2><a name=MicR2><span lang=EN-US>Meeoibagi Thour&#257;ng amasung Mapuren’gi
+Thour&#257;ng</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>2</span><span
+lang=EN-GB>&nbsp;<a name=MicR2v1><sup>1</sup></a><sup>&nbsp;</sup>Ayol-ar&#257;n
+tounaba thour&#257;ng touriba,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>phamungda tumduna
+phattaba sh&#257;rou shilliba makhoi aw&#257;ba nanggani!</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Ayukki mang&#257;lda
+makhoina masi p&#257;ngthok’i</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>maramdi makhoigi
+makhutta masi tounaba p&#257;nggal lei.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR2v2><sup><span lang=EN-GB>2</span></sup></a><span
+lang=EN-GB>&nbsp;Makhoina loubuk may&#257;m meehouduna loui,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung yum may&#257;m
+meehouduna loui.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Makhoina meegi mayum
+ar&#257;nba p&#257;mbei shijinnaduna loui,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhoigi ch&#257;kthung
+sharuk munduna loui.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=MicR2v3><sup><span
+lang=EN-GB>3</span></sup></a><span lang=EN-GB>&nbsp;Maram aduna
+L&#257;iningthouna h&#257;iri:</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;line-height:normal'><span lang=EN-GB>“Eina eigi
+meeshinggi m&#257;yokta awa-ana puraknaba thour&#257;ng touri,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>madudagi nang
+nas&#257;bu kanba ngamloi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Nakhoi n&#257;pal
+touduna chatpa ngamloi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>maramdi madu awa-ana
+nangbagi matam oigani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR2v4><sup><span lang=EN-GB>4</span></sup></a><span
+lang=EN-GB>&nbsp;Numit aduda meeshingna nakhoibu ik&#257;iba pigani;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhoina nakhoibu
+ik&#257;iba pinaba pukning shoklaba eshei asi shakkani:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>‘Eikhoi pumm&#257;ng
+m&#257;ngle;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eigi meeshinggi
+ch&#257;kthung sharuk yenthokle.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Mah&#257;kna madu
+eingondagi loui!</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Mah&#257;kna eikhoigi
+lou may&#257;m sh&#257;rou shinba makhoida shinnare.&quot;”</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=MicR2v5><sup><span
+lang=EN-GB>5</span></sup></a><span lang=EN-GB>&nbsp;Maram aduna nangna
+L&#257;iningthougi tinnabada leib&#257;k adu shel k&#257;ptuna yenthoknaba kana
+amatta leiroi.</span></p>
+
+<h2><span lang=EN-US>Ar&#257;nba M&#257;ichoushing</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=MicR2v6><sup><span
+lang=EN-GB>6</span></sup></a><span lang=EN-GB>&nbsp;Makhoigi
+m&#257;ichoushingna h&#257;i, “Wa t&#257;kthokkanu.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>“H&#257;iribashing asigi
+maramda wa t&#257;kthokkanu;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eikhoi ik&#257;iba
+nanggani.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR2v7><sup><span lang=EN-GB>7</span></sup></a><span
+lang=EN-GB>&nbsp;He Jacob ki ch&#257;rolshing, masi h&#257;iroidra,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>“L&#257;iningthou,
+kh&#257;ngba ngamdaba L&#257;iningthou oirabra?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Mah&#257;kna asigumba
+thabak toubra?”</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><span lang=EN-GB>“Eigi
+w&#257;heina y&#257;irol chenbashingda</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>aphaba thabak toudabra?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR2v8><sup><span lang=EN-GB>8</span></sup></a><span
+lang=EN-GB>&nbsp;Akonba matamda eigi meeshing</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>yeknaba meegumna
+leplare.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>‘L&#257;ndagi m&#257;i
+onduna chenba meegumna</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nakhoina chekshindaba
+makhoidagi</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mamal y&#257;mlaba
+shetliba phijol chingthokle.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR2v9><sup><span lang=EN-GB>9</span></sup></a><span
+lang=EN-GB>&nbsp;Nakhoina eigi meeshinggi nupishingbu</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhoina nungng&#257;ina
+leiriba mayumdagi t&#257;nthok’i.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Nakhoina makhoigi
+mach&#257;shingdagi</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eigi thouj&#257;l matam
+chuppagi oina louthokle.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR2v10><sup><span lang=EN-GB>10</span></sup></a><span
+lang=EN-GB>&nbsp;Hougattuna, chatkhro!</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Maramdi mapham asi
+nakhoigi potth&#257;pham natte,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>maramdi mapham asi
+m&#257;ngthokle,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mapham asi pumloi loire,
+amuk phahanba ngamlaroi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR2v11><sup><span lang=EN-GB>11</span></sup></a><span
+lang=EN-GB>&nbsp;Oidaba ng&#257;ngba amasung marou heiba ama l&#257;ktuna
+asumna h&#257;irabadi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>‘Eina nanggidamak drakha
+mahi</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung atingba mahi
+mar&#257;ng k&#257;ina pigani’</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>h&#257;ina wa
+t&#257;kthoklabadi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mah&#257;k khunja adugi
+m&#257;ichou khakta oigani!</span></p>
+
+<h2><span lang=EN-US>Kanbigani W&#257;shakpa</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=MicR2v12><sup><span
+lang=EN-GB>12</span></sup></a><span lang=EN-GB>&nbsp;“He Jacob, eina nakhoi
+pumnamak th&#257;ngeishengna khomjin’gani;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eina Israel gi hinghouba
+meeshing shoidana punna purakkani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Eina makhoibu
+y&#257;oshingna makon amada leibagum,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>y&#257;oshingna makhoigi
+shanj&#257;bungda punna leibagum, purakkani;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mapham aduda meeshingna
+pik than’gani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR2v13><sup><span lang=EN-GB>13</span></sup></a><span
+lang=EN-GB>&nbsp;Lambi h&#257;ngdokpa mee amana makhoigi m&#257;ngda chatkani;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhoina konthong
+h&#257;ngdoktuna map&#257;nda chatkani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Makhoigi ningthouna
+makhoigi m&#257;ngda chatkani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>L&#257;iningthouna
+makhoigi makok thongba oigani.&quot;</span></p>
+
+<h2><a name=MicR3><span lang=EN-US>Luchingbashing amasung M&#257;ichoushing
+Cheiba&nbsp;</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>3</span><span
+lang=EN-GB>&nbsp;<a name=MicR3v1><sup>1</sup></a><sup>&nbsp;</sup>Adudagi eina
+h&#257;irammi,</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;line-height:normal'><span lang=EN-GB>“Jacob ki
+luchingbashing, nakhoi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Israel gi leing&#257;k
+mapushing, nakhoi, t&#257;biyu.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR3v2><sup><span lang=EN-GB>2</span></sup></a><span
+lang=EN-GB>&nbsp;Eigi meeshinggi ma’un shetpa,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhoigi sharudagi
+matong sheg&#257;iba,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>aphababu t&#257;thiba
+amasung phattababu p&#257;mba nakhoi;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR3v3><sup><span lang=EN-GB>3</span></sup></a><span
+lang=EN-GB>&nbsp;eigi meeshinggi ma’un sheg&#257;iba,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhoigi ma’un khokpa</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung makhoigi sharu
+machet t&#257;na sheg&#257;iba;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>kh&#257;ngda ngounaba
+sh&#257;gum machet-machet kakpa,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>chaphuda thongnaba
+sh&#257;gum kakpa,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nakhoi chumna
+w&#257;yenba loushilloidra?”</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=MicR3v4><sup><span
+lang=EN-GB>4</span></sup></a><span lang=EN-GB>&nbsp;Adudagi makhoina
+L&#257;iningthouda kaptuna kourakkani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>adubu mah&#257;kna
+makhoida p&#257;okhum piroi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Matam aduda makhoina
+toukhiba phattabashing adugi maramna</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mah&#257;kna makhoidagi
+mah&#257;kki m&#257;ithong lottuna leigani.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=MicR3v5><sup><span
+lang=EN-GB>5</span></sup></a><span lang=EN-GB>&nbsp;L&#257;iningthouna masi
+h&#257;iri,</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;line-height:normal'><span lang=EN-GB>“Eigi meeshingbu
+sher&#257;nnana lamjingba</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>m&#257;ichoushinggi
+mat&#257;ngda,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>kan&#257;gumbana
+makhoida ch&#257;naba pirabadi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhoina ‘ingthaba’
+h&#257;ina wa t&#257;kthok’i;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>karigumba makhoina
+pidrabadi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhoina makhoigi
+m&#257;yokta l&#257;n shoknaba hem-sh&#257;i.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR3v6><sup><span lang=EN-GB>6</span></sup></a><span
+lang=EN-GB>&nbsp;Maram aduna nakhoigi nathakta numit l&#257;kkani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amambana pik than’gani,
+l&#257;ib&#257;o piba amatta leiroi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>M&#257;ichoushing
+adugidamak numit t&#257;khigani</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung makhoigidamak
+numit mamlagani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR3v7><sup><span lang=EN-GB>7</span></sup></a><span
+lang=EN-GB>&nbsp;Am&#257;ibashing ik&#257;iba nanggani</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung l&#257;ib&#257;o
+h&#257;idokpashing thina ng&#257;ngnagani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Makhoigi m&#257;ithong
+khumjin’gani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>maramdi
+L&#257;iningthoudagi p&#257;okhum amatta phanglaroi.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR3v8><sup><span lang=EN-GB>8</span></sup></a><span
+lang=EN-GB>&nbsp;Adubu eigidamaktadi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eina Jacob ta
+mah&#257;kki ayol-ar&#257;nshing,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Israel da mah&#257;kki
+ayol-ar&#257;nshing l&#257;othoknaba</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>L&#257;iningthougi
+thaw&#257;ina, chumna w&#257;yenba</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung p&#257;nggalga
+loinana thouna h&#257;ppire.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=MicR3v9><sup><span
+lang=EN-GB>9</span></sup></a><span lang=EN-GB>&nbsp;Jacob ki luchingbashing
+nakhoi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Israel gi leing&#257;k
+mapushing nakhoi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Israel gi imunggi
+leing&#257;kpashing nakhoi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>achumba w&#257;yen
+pidaba</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung achumba apumba
+sher&#257;nnana touba,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nakhoi masi t&#257;biyu;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR3v10><sup><span lang=EN-GB>10</span></sup></a><span
+lang=EN-GB>&nbsp;nakhoina Zion bu meeh&#257;t-meepulna pik thalhalle,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung Jerusalem
+phattaba thabakshingna pik thalhalle.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR3v11><sup><span lang=EN-GB>11</span></sup></a><span
+lang=EN-GB>&nbsp;Mah&#257;kki luchingbashingna shel ch&#257;duna w&#257;yen
+toui,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mah&#257;kki
+am&#257;ibashingna mamal louduna tambi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung mah&#257;kki
+m&#257;ichoushingna shel t&#257;nduna wa t&#257;kthok’i.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Adum oinamak makhoina
+L&#257;iningthoudagi </span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mateng louduna asumna
+h&#257;i,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>“L&#257;iningthou
+eikhoigi irakta leitabra?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Eikhoigi ithakta
+awa-anang amatta l&#257;kloi.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR3v12><sup><span lang=EN-GB>12</span></sup></a><span
+lang=EN-GB>&nbsp;Maram aduna nakhoigi maramna</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Zion asi lou khoibagum
+khoigani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Jerusalem
+phatta-h&#257;odi peipham oigani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'>Ningnashanggi ching shukna manglaba umang
+ama oiragani.</p>
+
+<h2><a name=MicR4><span lang=EN-US>L&#257;iningthougi Chingj&#257;o</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>4</span><span
+lang=EN-GB>&nbsp;<a name=MicR4v1><sup>1</sup></a><sup>&nbsp;</sup>Aroiba
+numitshingda</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>L&#257;iningthougi
+ningnashanggi chingj&#257;o</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>chingj&#257;oshinggi
+marakta khw&#257;idagi w&#257;ngna lingkhatkani;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>masi chingshinggi
+mathakta w&#257;ngna leihan’gani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung mee may&#257;m
+mapham aduda l&#257;kkani.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=MicR4v2><sup><span
+lang=EN-GB>2</span></sup></a><span lang=EN-GB>&nbsp;Leib&#257;k may&#257;m
+l&#257;ktuna h&#257;igani,</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;line-height:normal'><span lang=EN-GB>“L&#257;k’u,
+eikhoina L&#257;iningthougi chingj&#257;o,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Jacob ki Mapuren’gi
+ningnashangda k&#257;rusi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Mah&#257;kna eikhoida
+mah&#257;kki lambi t&#257;kpigani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>maram aduna eikhoina
+mah&#257;kki lambida chatpa ngamgani.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>W&#257;yen-k&#257;nglon
+Zion dagi l&#257;kkani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>L&#257;iningthougi
+y&#257;wa Jerusalem dagi l&#257;kkani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR4v3><sup><span lang=EN-GB>3</span></sup></a><span
+lang=EN-GB>&nbsp;Mah&#257;kna mee may&#257;mgi marakta w&#257;yen tougani</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung ar&#257;ppa
+amasung anakpada leiba</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>akanba
+leib&#257;kshinggi w&#257;thokshing w&#257;temgani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Makhoina makhoigi
+th&#257;ngsh&#257;ng longkhum sh&#257;bada shijinnagani</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung makhoigi t&#257;shing
+usha sh&#257;nnaba th&#257;nggol sh&#257;bada shijinnagani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Leib&#257;k amana
+leib&#257;k amagi m&#257;yokta th&#257;ngsh&#257;ng th&#257;nggatloi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nattraga makhoi l&#257;n
+shoknanaba tambiba amatta leiraroi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR4v4><sup><span lang=EN-GB>4</span></sup></a><span
+lang=EN-GB>&nbsp;Mee khudingmak masa-mas&#257;gi drakha p&#257;mbi</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung heiyit
+p&#257;mbi makh&#257;da phamgani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>aduga kana amattana
+makhoibu kihanba leiraroi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>maramdi Ingam-Ngamba
+L&#257;iningthouna h&#257;ibire.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR4v5><sup><span lang=EN-GB>5</span></sup></a><span
+lang=EN-GB>&nbsp;Leib&#257;k pumnamakna makhoigi l&#257;ishinggi</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mingda chatpa y&#257;i;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>adubu eikhoidi matam
+leiba khibikta</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>L&#257;iningthou
+eikhoigi Mapuren’gi mingda chatkani.</span></p>
+
+<h2><span lang=EN-US>L&#257;iningthougi Thour&#257;ng</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=MicR4v6><sup><span
+lang=EN-GB>6</span></sup></a><span lang=EN-GB>&nbsp;Numit aduda,”
+L&#257;iningthouna l&#257;othokli,</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;line-height:normal'><span lang=EN-GB>“Eina makhong
+tekpashing khomjin’gani;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eina loida
+th&#257;khibashing</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung eina aw&#257;ba
+nanghankhiba meeshingbu khomjin’gani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR4v7><sup><span lang=EN-GB>7</span></sup></a><span
+lang=EN-GB>&nbsp;Eina makhong tekpashing hinghouba meeshing oihan’gani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Langthokpiramlaba
+makhoibu map&#257;nggal kanba leib&#257;k ama oihan’gani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Aduga L&#257;iningthouna
+makhoigi mathakta numit asidagi houduna</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>matam chuppa Zion
+Chingj&#257;o mathakta mapu oina p&#257;n’gani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR4v8><sup><span lang=EN-GB>8</span></sup></a><span
+lang=EN-GB>&nbsp;He y&#257;oshing ng&#257;k-shenpham shag&#257;i, nang,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>he Zion gi
+mach&#257;nupigi ching,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>h&#257;nna leing&#257;k
+mapu oiramba aduna;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Jerusalem gi
+mach&#257;nupida ningthou leib&#257;k l&#257;kkani.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=MicR4v9><sup><span
+lang=EN-GB>9</span></sup></a><span lang=EN-GB>&nbsp;Nanggi ningthou leite
+h&#257;ina</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>karigi nang khonjel
+houna kaplibano?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Ch&#257;bokpina
+n&#257;oyek kh&#257;ngbagum kh&#257;ngliba</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nanggi
+leing&#257;kpashing m&#257;ngkhrabra?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR4v10><sup><span lang=EN-GB>10</span></sup></a><span
+lang=EN-GB>&nbsp;He Zion gi mach&#257;nupi, ch&#257;bokpi nupina n&#257;oyek
+kh&#257;ngbagum</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>tharo-tharo onduna
+aw&#257;ba kh&#257;ngli,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>maramdi houjikti nang
+achouba khullen th&#257;doktuna</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>ah&#257;ngba loubukta
+leipham shemduna leinaba chatkadabani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Nang Babylon da
+chatkani;&nbsp;mapham aduda nang kanbigani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Mapham aduda
+L&#257;iningthouna nangbu</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nanggi yeknabashinggi
+khuttagi kanbigani.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=MicR4v11><sup><span
+lang=EN-GB>11</span></sup></a><span lang=EN-GB>&nbsp;Adubu houjik leib&#257;k
+may&#257;mna</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nanggi m&#257;yokta
+punna leplare.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Makhoina h&#257;iri,
+“Mah&#257;k shengdaba oisanu,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eikhoigi mit l&#257;ona
+Zion gi mathakta yengsi!”</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR4v12><sup><span lang=EN-GB>12</span></sup></a><span
+lang=EN-GB>&nbsp;Adubu makhoina L&#257;iningthouna</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>kari khalli h&#257;iba
+khangba ngamde;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhoina mah&#257;kki
+thour&#257;ng loushinba ngamde,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhoina makhoibu
+phoubom</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>khomjinbagumna
+khomjilli.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR4v13><sup><span lang=EN-GB>13</span></sup></a><span
+lang=EN-GB>&nbsp;He Zion gi mach&#257;nupi, hougattuna makhoibu loishillo,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>maramdi eina nangonda
+yotna sh&#257;ba machi pigani;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eina nangonda
+pithr&#257;ina sh&#257;ba longkhum pigani</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung nangna
+leib&#257;k may&#257;m machet t&#257;na thudekkani.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Nangna makhoigi
+l&#257;nna loukhi mahei-marongshing adu</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>L&#257;iningthouda
+katkani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhoigi lan-thumshing
+m&#257;lem pumnamakki L&#257;iningthouda katkani.</span></p>
+
+<h2><a name=MicR5><span lang=EN-US>Bethlehem dagi Leing&#257;k Mapu ama
+L&#257;kkani H&#257;ina W&#257;shakpa</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>5</span><span
+lang=EN-GB>&nbsp;<a name=MicR5v1><sup>1</sup></a><sup>&nbsp;</sup>He
+l&#257;nmeeshinggi achouba khullen,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nanggi l&#257;nmeeshing
+shem-sh&#257;duna leihallo,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>maramdi eikhoibu
+l&#257;n’goi chanduna leire.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Makhoina Israel gi
+leing&#257;k mapugi</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhaj&#257;ida
+khub&#257;kna th&#257;gani.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=MicR5v2><sup><span
+lang=EN-GB>2</span></sup></a><span lang=EN-GB>&nbsp;“Adubu Bethlehem Ephrathah,
+nang</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Judah gi sh&#257;gei
+manungda apikpa oirabasu,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nanggi naraktagi
+eigidamak</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Israel gi mathakta
+p&#257;n’gadaba leing&#257;k mapu ama l&#257;kkani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mah&#257;kki hourakpham
+th&#257;ina mam&#257;nggeidagini.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=MicR5v3><sup><span
+lang=EN-GB>3</span></sup></a><span lang=EN-GB>&nbsp;Maram aduna Israel
+mah&#257;kna mach&#257;shing poktri ph&#257;oba,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung mah&#257;kki
+atoppa machin-man&#257;oshing</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Israel mach&#257;shingga
+punna leiminnadri ph&#257;oba</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Israel bu langthoktuna
+thanamgani.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:9.0pt;line-height:normal'><a name=MicR5v4><sup><span
+lang=EN-GB>4</span></sup></a><span lang=EN-GB>&nbsp;Mah&#257;kna
+L&#257;iningthou mah&#257;kki p&#257;nggalga loinana,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mah&#257;kki Mapuren
+L&#257;iningthougi minggi matik-may&#257;iga loinana</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mah&#257;kki
+y&#257;oshing ng&#257;k-shenduna thamgani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Aduga makhoina
+ashoi-ang&#257;m y&#257;odana leigani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>maramdi matam aduda
+mah&#257;kki matik-mang&#257;l</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>m&#257;lemgi aroiba
+mapham ph&#257;oba shandokkani.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:.25in;line-height:normal'><sup><span
+lang=EN-GB>5&nbsp;</span></sup><span lang=EN-GB>Aduga Assyria mach&#257;shingna
+eikhoida l&#257;nd&#257;rakpa,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung eikhoigi
+chekpalna koishillaba l&#257;nbanshing</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>ph&#257;oduna l&#257;kpa
+matamda,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mah&#257;kna makhoigi
+tangdu-leit&#257;ba oigani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Eikhoina makhoigi
+m&#257;yokta y&#257;o shenba taret,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>l&#257;nmee makok
+nip&#257;n th&#257;raktuna.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR5v6><sup><span lang=EN-GB>6</span></sup></a><span
+lang=EN-GB>&nbsp;Makhoina Assyria gi leib&#257;k mathakta th&#257;ngsh&#257;ng
+amaga loinana</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>leing&#257;k mapu oina
+p&#257;n’gani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Nimrod ki leib&#257;k
+mathakta th&#257;ngsh&#257;ng th&#257;nggatkani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Makhoina eikhoigi
+leib&#257;kta l&#257;nd&#257;rakpa matamda</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung eikhoigi
+ngamkhei l&#257;nshillakpa matamda</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mah&#257;kna eikhoibu
+Assyria mach&#257;shinggi khuttagi kanbigani.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:.25in;line-height:normal'><a name=MicR5v7><sup><span
+lang=EN-GB>7</span></sup></a><span lang=EN-GB>&nbsp;Jacob ki hinghouba
+meeshing, khunja may&#257;mgi marakta</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>L&#257;iningthoudagi
+l&#257;kpa likl&#257;gum,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>naphi mathakta
+t&#257;riba ishing marikka m&#257;nnagani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhoina kana amattabu
+ng&#257;iduna leite,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nattraga mee kana
+amatagi makha ponde.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR5v8><sup><span lang=EN-GB>8</span></sup></a><span
+lang=EN-GB>&nbsp;Jacob ki hinghouba meeshing leib&#257;kshinggi marakta
+leigani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>khunja may&#257;mgi
+marakta leigani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>umangda leiba
+sha-shanshinggi marakta leiba nongsh&#257;ga m&#257;nnagani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>y&#257;o mapei marakta
+leiba nongsha macha amaga m&#257;nnagani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhoi ashok-apan
+nangduna koichat chattuna lei,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>aduga kana amattana
+kanbiba ngamloi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR5v9><sup><span lang=EN-GB>9</span></sup></a><span
+lang=EN-GB>&nbsp;Nanggi yeknabashing m&#257;ithiba piba maramda</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nanggi nakhut
+th&#257;nggatkani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung nanggi yeknaba
+pumnamak tumna m&#257;nghan’gani.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;text-indent:.25in;line-height:normal'><a name=MicR5v10><sup><span
+lang=EN-GB>10</span></sup></a><span lang=EN-GB>&nbsp;“Numit aduda, eina nanggi
+naraktagi nanggi shagolshing</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung nanggi shagolgi
+t&#257;ngbalshing tumna m&#257;nghan’gani,”</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>h&#257;ina
+L&#257;iningthouna l&#257;othokli.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR5v11><sup><span lang=EN-GB>11</span></sup></a><span
+lang=EN-GB>&nbsp;Eina nanggi leib&#257;kta leiriba achouba khullenshing
+m&#257;nghan’gani</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung nanggi kallaba
+yum matholshing chingthagani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR5v12><sup><span lang=EN-GB>12</span></sup></a><span
+lang=EN-GB>&nbsp;Eina nanggi l&#257;iwa sh&#257;nnaba m&#257;nghan’gani</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung nang makha
+t&#257;na shel hunba ngamlaroi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR5v13><sup><span lang=EN-GB>13</span></sup></a><span
+lang=EN-GB>&nbsp;Eina nanggi narakta leiriba ash&#257;ba l&#257;ishing</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung nanggi ashengba
+nungshing thug&#257;igani;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nangna nanggi khutna
+sh&#257;ba potshingda</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amuk hanna khurumba
+ngamlaroi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR5v14><sup><span lang=EN-GB>14</span></sup></a><span
+lang=EN-GB>&nbsp;Eina nakhoigi naraktagi Asherah gi yumbishing phuktokkani</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung nakhoigi achouba
+khullenshing m&#257;nghan’gani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR5v15><sup><span lang=EN-GB>15</span></sup></a><span
+lang=EN-GB>&nbsp;Eigi h&#257;iba inkhidaba leib&#257;kshing mathakta</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eigi mei houna
+sh&#257;oba ash&#257;obana</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhoigi mathakta laman
+khumgani.&quot;</span></p>
+
+<h2><a name=MicR6v1></a><a name=MicR6></a><span lang=EN-US>Israel gi
+M&#257;yokta L&#257;iningthougi W&#257;kat</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>6</span><span
+lang=EN-GB>&nbsp;<sup>1&nbsp;</sup>L&#257;iningthouna h&#257;iba t&#257;biyu:</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Hougatlu,
+chingj&#257;oshing asigi m&#257;ngda eigi w&#257;kat asigi maramda
+h&#257;ibiyu,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nangna h&#257;iba
+p&#257;mliba w&#257;pham adu chingshing asina t&#257;sanu.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR6v2><sup><span lang=EN-GB>2</span></sup></a><span
+lang=EN-GB>&nbsp;He Chingj&#257;oshing, nakhoi L&#257;iningthouna shiriba
+nar&#257;l asi t&#257;biyu;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Lomba n&#257;idana
+leiriba m&#257;lemgi yumphamshing, nakhoi t&#257;biyu.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Maramdi
+L&#257;iningthouna mah&#257;kki meeshinggi m&#257;yokta w&#257;katli;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mah&#257;kna Israel gi
+mathakta mar&#257;l ama shiri.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR6v3><sup><span lang=EN-GB>3</span></sup></a><span
+lang=EN-GB>&nbsp;“Eigi meeshing, eina nangonda kari toukhiba leibage?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Eina nangonda matou
+karamna potlum pikhibage?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Eingonda p&#257;okhum
+piyu.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR6v4><sup><span lang=EN-GB>4</span></sup></a><span
+lang=EN-GB>&nbsp;Eina nangbu Egypt tagi purakkhi</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung nangbu
+meen&#257;i oiduna leiramba leib&#257;ktagi kanbikhi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Eina nangbu luchingnaba
+Moses,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Aron amasung Miriam ga
+loinana th&#257;rakkhi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR6v5><sup><span lang=EN-GB>5</span></sup></a><span
+lang=EN-GB>&nbsp;Eigi meeshing, Moab ki ningthou Balak na sh&#257;rou shinkhiba</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung Beor gi
+mach&#257;nipa Balaam na pirakkhiba p&#257;okhum ningshingbiyu.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Nakhoina
+L&#257;iningthougi y&#257;irol chenba thabakshing khangba ngamnaba</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Shittim dagi Gilgal
+ph&#257;oba chatkhiba nah&#257;kki khongchat ningshingbiyu.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR6v6><sup><span lang=EN-GB>6</span></sup></a><span
+lang=EN-GB>&nbsp;Ei kari puduna L&#257;iningthougi m&#257;ngda l&#257;ktuna</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>w&#257;ngthoiraba
+Mapuren’gi m&#257;ngda khurumba l&#257;kpa t&#257;bra?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Ei mei th&#257;duna
+katnaba chahi ama khakta ng&#257;iriba</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>shan&#257;o ama puduna
+mah&#257;kki m&#257;ngda l&#257;kpa t&#257;bra?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR6v7><sup><span lang=EN-GB>7</span></sup></a><span
+lang=EN-GB>&nbsp;Y&#257;o l&#257;ba lishing kaya purakpada,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>chorophon th&#257;o
+turel lishing tara purakpada L&#257;iningthouna pen’gadra?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Eigi
+ayol-ar&#257;n’gidamak eigi ah&#257;nba pokpa icha,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eigi thaw&#257;ina
+toukhiba ayol-ar&#257;n’gidamak</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eigi hakch&#257;nggi
+mahei ei katlu h&#257;ibra?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR6v8><sup><span lang=EN-GB>8</span></sup></a><span
+lang=EN-GB>&nbsp;He t&#257;ibang mee, mah&#257;kna nangonda aphaba adu utpire.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Aduga L&#257;iningthouna
+nangondagi kari mathou t&#257;ribage?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Achumba thabak touduna,
+meenungshi heiba thabak touduna</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Mapuren’ga loinana
+pukning nemna chatminnou.</span></p>
+
+<h2><span lang=EN-US>Israel gi Mar&#257;l amasung Cheir&#257;k</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR6v9><sup><span lang=EN-GB>9</span></sup></a><span
+lang=EN-GB>&nbsp;T&#257;biyu! L&#257;iningthouna achouba khullenda kouri –</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>aduga loushing leiba
+meena nah&#257;kki ming uba phanggani –</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>“W&#257;yen chei
+thoush&#257;daba touganu</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>W&#257;yen chei adubu
+pham h&#257;ppiba Mah&#257;kpu kiyu.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR6v10><sup><span lang=EN-GB>10</span></sup></a><span
+lang=EN-GB>&nbsp;He phattaba imung, nakhoigi ar&#257;nba p&#257;mbei
+shijinnaduna</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>phangkhiba lan-thumshing</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung sh&#257;p
+phanggadaba thabak,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>ephah mashing shudana
+pot onba adu eina k&#257;othokkadra?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR6v11><sup><span lang=EN-GB>11</span></sup></a><span
+lang=EN-GB>&nbsp;Pot onnaba nung arumba mashing ph&#257;dana</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>onba mee adubu eina
+mar&#257;l leite l&#257;othokkadra?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR6v12><sup><span lang=EN-GB>12</span></sup></a><span
+lang=EN-GB>&nbsp;Nakhoigi in&#257;k khunba meeoishing y&#257;mna tamthiba
+meeni;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nakhoigi meeshing oidaba
+wa ng&#257;ngba meeni,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhoigi machinna
+meenamba wa ng&#257;ng’i.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR6v13><sup><span lang=EN-GB>13</span></sup></a><span
+lang=EN-GB>&nbsp;Maram aduna eina nangbu m&#257;nghanba houre,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nanggi
+ayol-ar&#257;nshinggi maramna nangbu m&#257;nghanba houre.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR6v14><sup><span lang=EN-GB>14</span></sup></a><span
+lang=EN-GB>&nbsp;Nang ch&#257;gani adubu penba leiroi;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nanggi nabuk ih&#257;ng
+h&#257;nggani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Nangna peishin’gani
+adubu kari amatta tungshinba ngamloi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>maramdi nangna
+tungshinduna thamba adu</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eina
+th&#257;ngsh&#257;ngda pithokkani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR6v15><sup><span lang=EN-GB>15</span></sup></a><span
+lang=EN-GB>&nbsp;Nangna maru hun’gani adubu mahei lokloi;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nangna chorophon
+shunggani adubu th&#257;o shijinnaba phangloi</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nangna drakha shunggani
+adubu drakha mahi thakpa phangloi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR6v16><sup><span lang=EN-GB>16</span></sup></a><span
+lang=EN-GB>&nbsp;Nangna Omri gi chatnarolshing ng&#257;k’i</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung Ahab ki imunggi
+chatnabishing ng&#257;k’i,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhoigi chatnabishing
+nangna ng&#257;k’i.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Maram aduna eina nangbu
+m&#257;ng-t&#257;knaba shinnare</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung nanggi meeshing
+ik&#257;iba nanghan’gani;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nang leib&#257;kshinggi
+noknapham oigani.&quot;</span></p>
+
+<h2><a name=MicR7><span lang=EN-US>Israel gi Ningba K&#257;iba</span></a></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB style='font-size:22.0pt'>7</span><span
+lang=EN-GB>&nbsp;<a name=MicR7v1><sup>1</sup></a><sup>&nbsp;</sup>Eigi
+l&#257;ibak kay&#257;da thiribano!</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Drakha mahei chaman
+khunba chatpada,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>ei k&#257;len th&#257;da
+mahei khomjinbaga m&#257;nnare;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>ch&#257;naba
+drakh&#257;gi masha amatta p&#257;ndre,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>ei nganna p&#257;nba
+heiyit amatta hekpa phangdre.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR7v2><sup><span lang=EN-GB>2</span></sup></a><span
+lang=EN-GB>&nbsp;Leib&#257;k asidagi th&#257;jaba y&#257;ba meeshing
+louthokkhre;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>achumba touba mee amatta
+leitre.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Mee khudingmak mee
+h&#257;tnaba ng&#257;iduna lei;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhoina l&#257;ng
+th&#257;ktuna amaga-amaga ph&#257;naba thiri.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR7v3><sup><span lang=EN-GB>3</span></sup></a><span
+lang=EN-GB>&nbsp;Makhoigi makhut phattaba touba y&#257;mna hei-shing’i;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>leing&#257;k mapuna
+khudol pinaba h&#257;i,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>w&#257;yen mapuna shel
+ch&#257;i,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>p&#257;nggal leiba
+meeshingna makhoina</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>p&#257;mba adu phangnaba
+lambi thi –</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhoi pumnamak
+sh&#257;rou shilli.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR7v4><sup><span lang=EN-GB>4</span></sup></a><span
+lang=EN-GB>&nbsp;Makhoigi manungda khw&#257;idagi phaba adu tingkhang
+p&#257;mbiga m&#257;nnei,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>khw&#257;idagi achumba
+touba mee adu tingkhang matondagi tumba helli.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Mapurenna nang unaba
+l&#257;kkadaba numit adu l&#257;kle,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>thongng&#257;kpana
+chekshillu h&#257;iramba numit adu l&#257;kle</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>houjik makhoi
+chamamnabagi matam oire.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR7v5><sup><span lang=EN-GB>5</span></sup></a><span
+lang=EN-GB>&nbsp;Nakhoi Yumlonnaba amatta th&#257;jaganu;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Nakhoi marup amatta
+th&#257;jaba thamganu.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Nangna konduna
+tumminnariba nupi ph&#257;oba</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nanggi nachindagi
+thoklakliba w&#257;heishing chekshillu.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR7v6><sup><span lang=EN-GB>6</span></sup></a><span
+lang=EN-GB>&nbsp;Maramdi mach&#257;nipa amana map&#257;bu ik&#257;i khumnade,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mach&#257;nupina
+mam&#257;gi m&#257;yokta lei,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mamou nupina manempokki
+m&#257;yokta lei –</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nipa amagi yeknabadi
+mas&#257;gi imunggi meeoishingni.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;line-height:normal'><a name=MicR7v7><sup><span
+lang=EN-GB>7</span></sup></a><span lang=EN-GB>&nbsp;Adubu eigidamaktadi, eina
+L&#257;iningthoubu</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>tarang-tarang ningna
+yengduna leiri,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eigi Kanbiba Mapu
+Mapurenbu ng&#257;ijari;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eigi Mapurenna eigi
+t&#257;bigani.</span></p>
+
+<h2><span lang=EN-US>Israel Amuk Hougatlakkani</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:.25in;line-height:normal'><a name=MicR7v8><sup><span
+lang=EN-GB>8</span></sup></a><span lang=EN-GB>&nbsp;Eigi yeknaba, eibu
+karemnaganu!</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Ei leikha
+t&#257;rurabasu ei amuk hougatlakkani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Eina amambada
+phamlabasu,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>L&#257;iningthouna eigi
+mang&#257;l oigani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR7v9><sup><span lang=EN-GB>9</span></sup></a><span
+lang=EN-GB>&nbsp;Eina L&#257;iningthougi m&#257;yokta ayol-ar&#257;n toukhiba
+maramna,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mah&#257;kna eigi
+w&#257;katki maramda ng&#257;ngdri ph&#257;oba,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung eigi
+w&#257;katki leptri ph&#257;oba,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>ei L&#257;iningthougi
+ash&#257;oba nanggani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Mah&#257;kna eibu
+mang&#257;lda purakkani;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eina mah&#257;kki
+y&#257;irol chenba uba phanggani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR7v10><sup><span lang=EN-GB>10</span></sup></a><span
+lang=EN-GB>&nbsp;Adudagi eigi yeknaba madu uraduna</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>ik&#257;iba nangduna
+mam&#257;i khumjin’gani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>“Nah&#257;kki Mapuren
+L&#257;iningthou kad&#257;ida lei?”</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>h&#257;ina&nbsp;eingonda
+h&#257;ikhiba nupi adu</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eigi mitna mah&#257;k
+leikha t&#257;ba ugani;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>houjiksu lambi mathakta
+leikhom khongna netpagum</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>khongna nettuna chatli.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;line-height:normal'><a name=MicR7v11><sup><span
+lang=EN-GB>11</span></sup></a><span lang=EN-GB>&nbsp;Nanggi chekpal
+sh&#257;gatnaba numit l&#257;kkani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nanggi leib&#257;kki
+ngamkhei ch&#257;othoknaba numit l&#257;kkani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR7v12><sup><span lang=EN-GB>12</span></sup></a><span
+lang=EN-GB>&nbsp;Numit aduda Assyria dagi</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung Egypt ki achouba
+khullenshingdagi,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Egypt tagi Euphrates
+ph&#257;oba,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>ch&#257;ngjoureldagi
+ch&#257;ngjourel amada,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>chingj&#257;o amadagi
+chingj&#257;o amada,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>meeshing nanggi
+nan&#257;kta l&#257;kkani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR7v13><sup><span lang=EN-GB>13</span></sup></a><span
+lang=EN-GB>&nbsp;M&#257;lem asi makhoigi thabakshinggi mahei oina</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>m&#257;lemda leiriba
+meeshinggi maramna</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>m&#257;lem asi
+m&#257;ng-t&#257;ktuna t&#257;duna leiragani.</span></p>
+
+<h2><span lang=EN-US>H&#257;ijaba amasung Th&#257;gatpa</span></h2>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;text-indent:.25in;line-height:normal'><a name=MicR7v14><sup><span
+lang=EN-GB>14</span></sup></a><span lang=EN-GB>&nbsp;Umang marakta leiriba,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>leih&#257;o leiba
+shanj&#257;bungda leiriba,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nanggi khunja
+y&#257;oshing, nanggi meeshingbu</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nanggi w&#257;yen cheina
+y&#257;o shenbagum shellu.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Th&#257;ina
+mam&#257;ngngeida oirambagumna,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhoibu Bashan amasung
+Gilead da</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mabuk thanna
+machinj&#257;k pijou.</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;line-height:normal'><a name=MicR7v15><sup><span
+lang=EN-GB>15</span></sup></a><span lang=EN-GB>&nbsp;“Nangna Egypt tagi
+l&#257;kpa matamda oiramba adugumna,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>eina makhoida eigi
+angakpa thabakshing utkani.&quot;</span></p>
+
+<p class=MsoNormal style='margin-top:6.0pt;margin-right:.25in;margin-bottom:
+0in;margin-left:.25in;line-height:normal'><a name=MicR7v16><sup><span
+lang=EN-GB>16</span></sup></a><span lang=EN-GB>&nbsp;Leib&#257;kshingna
+makhoigi p&#257;nggal apumba</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>ubada ik&#257;iba
+nanggani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Makhoina makhoigi machin
+makhutna menshin’gani</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung makhoigi mana
+phanggani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR7v17><sup><span lang=EN-GB>17</span></sup></a><span
+lang=EN-GB>&nbsp;Makhoi lilgumna mareina uphul lekkani,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>leim&#257;ida mabukna
+shittuna chatpa</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>mathaw&#257;i
+p&#257;nbashingna chatpagum chatkani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Makhoina makhoigi
+makondagi thaw&#257;i w&#257;na l&#257;kkani;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>makhoina eikhoigi
+Mapuren L&#257;iningthouda</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>akibaga lonna
+l&#257;ktuna nangbu kigani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR7v18><sup><span lang=EN-GB>18</span></sup></a><span
+lang=EN-GB>&nbsp;Nah&#257;kki hinghouba meeshinggi</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>ayol-ar&#257;n kokpiba
+ngamba,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung ar&#257;nbashing
+kokpiba ngamba,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nah&#257;kka
+m&#257;nnaba Mapuren kana leibage?</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>Nah&#257;k matam chuppa
+sh&#257;oba leite</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>adubu meenungshi utpa
+p&#257;mmi.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR7v19><sup><span lang=EN-GB>19</span></sup></a><span
+lang=EN-GB>&nbsp;Nah&#257;kna eikhoibu amuk hanna nungshibigani;</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nah&#257;kna eikhoigi
+ayol-ar&#257;nshing khuy&#257;da makh&#257;da leihan’gani</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung eikhoigi
+ar&#257;nba pumnamak</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>ch&#257;ngjourelgi
+irelda langthokkhigani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><a name=MicR7v20><sup><span lang=EN-GB>20</span></sup></a><span
+lang=EN-GB>&nbsp;Nah&#257;kna th&#257;ina mam&#257;ngngeida eikhoigi
+ipa-ipushingda</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>w&#257;shakkhiba
+adugumna</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>nah&#257;kna Jacob ta
+th&#257;jaba thamkhiba m&#257;nghande,</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span lang=EN-GB>amasung Abraham da
+meenungshi utkani.</span></p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'><span style='font-size:13.5pt'>&nbsp;</span></p>
+
+<span style='font-size:11.0pt;font-family:"Roboto Condensed Light"'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:.25in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'>&nbsp;</p>
+
+</div>
+
+</body>
+
+</html>
